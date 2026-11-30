@@ -1,13 +1,9 @@
 # robots.txt for Pass Your NASCLA Exam Prep (https://passyournasclaexam.com)
-# Search engines and AI assistants are both welcome. Internal search, raw data and build files are held back.
+# Every crawler may fetch every URL. Pages that should stay out of search results
+# (search, thank you, tag pages) say so with a noindex meta tag, which crawlers can only see if they are allowed in.
 
 User-agent: *
 Allow: /
-Disallow: /search/
-Disallow: /store/
-Disallow: /data/
-Disallow: /tools/
-Disallow: /*?q=
 
 # Named so the allow is explicit for AI crawlers.
 User-agent: GPTBot

@@ -1,13 +1,13 @@
 ---
 title: NASCLA Books & Courses Rental Package | NASCLA Commercial GC
 url: https://passyournasclaexam.com/national/commercial-general-building-contractor/books-and-courses-rental-package/
-updated: 2026-11-27
+updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
 description: NASCLA Commercial General Building Contractor Exam – Book Rental The NASCLA Commercial General Building Contractor Exam – Book Rental offered through Pass.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Commercial General Building Contractor](https://passyournasclaexam.com/national/commercial-general-building-contractor/) Books & Courses Rental Package
-Updated November 27, 2026 · prices checked against the 1 Exam Prep store
+Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Commercial GC](https://passyournasclaexam.com/national/commercial-general-building-contractor/)
 

@@ -309,7 +309,7 @@ Alabama · Master Electrical
 
 Prepare for the Alabama NASCLA Master Electrical Contractor Exam with a comprehensive highlighted and tabbed book package designed around the references used for the…
 
-$1,755.00 (was $1,955.00) Save 10% options to $2,150.00
+$1,755.00 (was $1,955.00) Save 10% options to $2,215.00
 [Buy now](https://1examprep.com/cart/46480607510585:1) · [Details](https://passyournasclaexam.com/alabama/master-electrical-contractor/highlighted-and-tabbed-book-package/)
 
 ### Alabama Journeyman Electrician packages

@@ -3,7 +3,7 @@ title: Arizona NASCLA Master Electrical FAQ
 url: https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: 21 answers about the Arizona master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
+description: 25 answers about the Arizona master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Arizona Master Electrical
@@ -11,13 +11,13 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # Arizona Master Electrical Contractor exam: frequently asked questions
 
-21 answers about the Arizona master electrical contractor exam and license, compiled from our product descriptions for this exam.
+25 answers about the Arizona master electrical contractor exam and license, compiled from our product descriptions for this exam.
 
-The exam 9Licensing 4More questions 8
+The exam 13Licensing 4More questions 8
 
 ## Key takeaways
 
-- 21 answers about the Arizona master electrical contractor exam and license, compiled from our product descriptions.
+- 25 answers about the Arizona master electrical contractor exam and license, compiled from our product descriptions.
 - 7 Arizona master electrical contractor prep products, from $79.99 to $3,515.00.
 - Packages are listed state by state, because each board names its own references and rules.
 - Books ship from our fulfillment center, 1 Exam Prep; online courses arrive by email.
@@ -40,17 +40,33 @@ The exam contains 100 scored questions and 10 non-scored experimental questions.
 
 Yes. Approved references may be highlighted, underlined, and indexed before the exam. Permanent tabs are allowed. Temporary tabs, loose papers, attached papers, and writing in the references are not allowed.
 
-### How much time is allowed for the exam?
+### How much time is allowed?
 
-Candidates are allowed 270 minutes to complete the NASCLA Accredited Trade Examination for Electrical Contractors.
+Candidates have 270 minutes to complete the examination.
 
-### What is the passing score?
+### What is the minimum passing score?
 
-The minimum passing score is 75.
+The minimum passing score is 75 out of 100 .
 
-### Can I use temporary tabs in my books during the exam?
+### Which subjects have the most questions?
 
-No. Temporary tabs are not allowed. Approved references may be tabbed or indexed with permanent tabs only, and removable notes or temporary tabs must be removed before the exam begins.
+General Code Requirements and Wiring and Protection each contribute 17 questions , followed by Wiring Methods and Materials with 16 questions.
+
+### Which NEC edition is listed for this examination?
+
+The approved reference list includes the National Electrical Code (NEC), 2020 .
+
+### How many reference publications are approved for examination-room use?
+
+Nine reference publications are listed as approved for examination-room use.
+
+### Does passing the NASCLA examination automatically grant an Arizona contractor license?
+
+No. Applicants must complete the applicable Arizona Registrar of Contractors licensing requirements in addition to the examination.
+
+### Does 1 Exam Prep guarantee a passing score?
+
+No. The course supports organized electrical study, code familiarity, reference-navigation skills, and examination preparation. Results depend on individual knowledge, experience, and preparation.
 
 ### Does passing the NASCLA electrical exam automatically issue an Arizona license?
 
@@ -72,11 +88,11 @@ Candidates should study NEC code application, electrical theory, wiring methods,
 
 ### What is the NASCLA Accredited Trade Examination for Electrical Contractors?
 
-The NASCLA Accredited Trade Examination for Electrical Contractors is an electrical contractor exam for candidates who conduct business in the installation, maintenance, and repair of electrical work conforming to applicable standards and codes.
+It is an electrical contractor trade examination covering code requirements, wiring, protection, electrical theory, equipment, workplace safety, project management, and special electrical installations.
 
 ### Can Arizona C-11 and CR-11 applicants take the NASCLA electrical contractor exam?
 
-Yes. Arizona applicants applying for the C-11 or CR-11 electrical classifications may elect to take the NASCLA Accredited Trade Examination for Electrical Contractors instead of the AZ ROC Electrical Commercial exam.
+Yes. Arizona applicants pursuing C-11 or CR-11 may choose the NASCLA Accredited Trade Examination for Electrical Contractors instead of the AZ ROC Electrical Commercial examination.
 
 ## More questions
 
@@ -104,9 +120,9 @@ Arizona applicants pursuing C-11 or CR-11 electrical licensing may have the NASC
 
 Yes. Candidates may use a silent, nonprinting, non-programmable calculator in the examination center.
 
-### What subjects are covered on the exam?
+### Can temporary tabs be used during the examination?
 
-The exam covers Project Design and Management, Safety, Electrical Theory and Principles, General Code Requirements, Wiring and Protection, Wiring Methods and Materials, Equipment for General Use, Special Occupancies, Special Equipment and Special Conditions, and Communication Systems.
+No. Temporary removable tabs are prohibited. Permanent tabs may be used when they comply with examination requirements.
 
 ### How long do I get access?
 
@@ -136,7 +152,7 @@ This product includes 3 months of access. During that period, you can work throu
 
 ### Questions
 
-- [Arizona Master Electrical FAQ (21 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
+- [Arizona Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

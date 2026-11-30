@@ -3,7 +3,7 @@ title: Nationwide NASCLA Business & Law FAQ
 url: https://passyournasclaexam.com/faq/national/business-and-law/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: 6 answers about the Nationwide business and law exam: open-book rules, reference books, licensing steps, the business and law exam and more.
+description: 11 answers about the Nationwide business and law exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Nationwide Business & Law
@@ -11,14 +11,14 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # Nationwide Business and Law exam: frequently asked questions
 
-6 answers about the Nationwide business and law exam and license, compiled from our product descriptions for this exam.
+11 answers about the Nationwide business and law exam and license, compiled from our product descriptions for this exam.
 
-The exam 6
+The exam 9Licensing 1More questions 1
 
 ## Key takeaways
 
-- 6 answers about the Nationwide business and law exam and license, compiled from our product descriptions.
-- 9 Nationwide business and law prep products, from $19.95 to $399.99.
+- 11 answers about the Nationwide business and law exam and license, compiled from our product descriptions.
+- 10 Nationwide business and law prep products, from $19.95 to $399.99.
 - Each state has its own edition of the guide; use the one your state names.
 - Books ship from our fulfillment center, 1 Exam Prep; online courses arrive by email.
 
@@ -36,6 +36,18 @@ A highlighted and tabbed book helps candidates study important material and loca
 
 No. Contractor licensing requirements vary by state, license classification, and testing provider. Some programs use the Basic NASCLA guide, while others may require state-specific NASCLA business and law references or additional materials.
 
+### Does NASCLA administer the Business and Law examination?
+
+No. Business and Law examinations are administered according to individual state licensing requirements. NASCLA works with licensing authorities to publish applicable contractor reference guides.
+
+### How many questions are on the NASCLA Business and Law Contractor exam?
+
+Question counts, time limits, and passing scores depend on the state and contractor examination being administered.
+
+### Can I use these flash cards alongside a state-specific NASCLA reference book?
+
+Yes. These flash cards and cram sheet can complement your applicable state-specific NASCLA contractor guide and other examination preparation materials.
+
 ### Is the NASCLA Basic 14th Edition an approved examination reference?
 
 Yes. The publication is identified for several NASCLA Accredited Examinations and contractor or trade licensing examination programs, including commercial general building and electrical contractor examinations.
@@ -47,6 +59,18 @@ The NASCLA Accredited Commercial General Building Contractor examination permits
 ### What subjects does the NASCLA Basic 14th Edition cover?
 
 The guide covers business planning, licensing, insurance, estimating, contracts, project management, scheduling, workplace safety, financial administration, taxation fundamentals, and lien laws.
+
+## Licensing
+
+### Is the NASCLA Business and Law exam the same as the NASCLA Commercial General Building Contractor exam?
+
+No. State Business and Law examinations are separate from the NASCLA Accredited Examination for Commercial General Building Contractors. Passing the accredited trade examination does not automatically satisfy individual state Business and Law requirements.
+
+## More questions
+
+### What does NASCLA stand for?
+
+NASCLA stands for the National Association of State Contractors Licensing Agencies.
 
 ### Ready to study?
 
@@ -73,7 +97,7 @@ The guide covers business planning, licensing, insurance, estimating, contracts,
 
 ### Questions
 
-- [Nationwide Business & Law FAQ (6 answers)](https://passyournasclaexam.com/faq/national/business-and-law/)
+- [Nationwide Business & Law FAQ (11 answers)](https://passyournasclaexam.com/faq/national/business-and-law/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

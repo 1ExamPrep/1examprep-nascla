@@ -227,7 +227,7 @@ Online courses are delivered by email after purchase. Books ship from our fulfil
 No. NASCLA approves you to sit the exam and your state board decides on your license. This package gets you ready for the test itself.
 
 ### Other Tennessee Journeyman options
-[Ultimate Exam Prep Rental Package Journeyman**$1,795.00**](https://passyournasclaexam.com/tennessee/journeyman-electrician/ultimate-exam-prep-rental-package/) · [Books & Courses Rental Package Journeyman**$1,370.00**](https://passyournasclaexam.com/tennessee/journeyman-electrician/books-and-courses-rental-package/) · [Highlighted & Tabbed Book Package Journeyman**$1,145.00**](https://passyournasclaexam.com/tennessee/journeyman-electrician/highlighted-and-tabbed-book-package/) · [Online Exam Prep Course Journeyman**$295.00**](https://passyournasclaexam.com/tennessee/journeyman-electrician/online-exam-prep-course/)
+[Ultimate Exam Prep Rental Package Journeyman**$1,795.00**](https://passyournasclaexam.com/tennessee/journeyman-electrician/ultimate-exam-prep-rental-package/) · [Books & Courses Rental Package Journeyman**$1,370.00**](https://passyournasclaexam.com/tennessee/journeyman-electrician/books-and-courses-rental-package/) · [Highlighted & Tabbed Book Package Journeyman**$1,145.00**](https://passyournasclaexam.com/tennessee/journeyman-electrician/highlighted-and-tabbed-book-package/) · [Online Exam Prep Course Journeyman**$295.00**](https://passyournasclaexam.com/tennessee/journeyman-electrician/online-exam-prep-course/) · [Book Journeyman**$0.00**](https://passyournasclaexam.com/tennessee/journeyman-electrician/book/)
 
 ### Other Tennessee exams
 
@@ -246,6 +246,11 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 - [Virginia](https://passyournasclaexam.com/virginia/journeyman-electrician/)
 - [Washington DC](https://passyournasclaexam.com/washington-dc/journeyman-electrician/)
 - [All states for this exam](https://passyournasclaexam.com/journeyman-electrician/)
+
+### Questions
+
+- [Tennessee Journeyman FAQ (13 answers)](https://passyournasclaexam.com/faq/tennessee/journeyman-electrician/)
+- [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---
 

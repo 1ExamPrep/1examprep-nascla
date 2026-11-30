@@ -13,7 +13,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # Idaho NASCLA Master Electrical Contractor - Highlighted and Tabbed Book Package
 
-$1,890.00 (was $2,090.00) Save 10%[Buy now](https://1examprep.com/cart/46440577499193:1)
+$1,890.00 (was $2,090.00) Save 10%Choose an option[Buy now](https://1examprep.com/cart/51347193069625:1)
 
 - Secure checkout at 1 Exam Prep, our fulfillment center
 - Online courses delivered by email after purchase
@@ -22,6 +22,7 @@ $1,890.00 (was $2,090.00) Save 10%[Buy now](https://1examprep.com/cart/464405774
 ## Key takeaways
 
 - Idaho Master Electrical Contractor, Highlighted & Tabbed Book Package: $1,890.00, down from $2,090.00.
+- 3 options to choose from at checkout; the price updates when you pick one.
 - Online courses arrive by email; books ship from our fulfillment center, 1 Exam Prep.
 - Buying does not grant exam eligibility; NASCLA approves you to test and your state board issues the license.
 

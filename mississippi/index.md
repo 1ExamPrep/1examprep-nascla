@@ -275,7 +275,7 @@ Mississippi · Commercial GC
 
 Prepare for the Mississippi Law and Business Management examination and the NASCLA Accredited Examination for Commercial General Building Contractors with a complete reference package…
 
-$2,949.00 (was $3,250.00) Save 9% options to $3,809.00
+$2,949.00 (was $3,250.00) Save 9% options to $3,424.00
 [Buy now](https://1examprep.com/cart/46240390512697:1) · [Details](https://passyournasclaexam.com/mississippi/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 ### Mississippi Master Electrical Contractor packages
@@ -306,7 +306,7 @@ Mississippi · Master Electrical
 
 Prepare for the NASCLA Accredited Trade Examination for Electrical Contractors with a complete collection of professionally highlighted and tabbed electrical, safety, energy, project-management, and…
 
-$1,695.00 (was $1,895.00) Save 11% options to $1,990.00
+$1,695.00 (was $1,895.00) Save 11% options to $2,065.00
 [Buy now](https://1examprep.com/cart/46277152178233:1) · [Details](https://passyournasclaexam.com/mississippi/master-electrical-contractor/highlighted-and-tabbed-book-package/)
 
 ### Mississippi Residential Electrical Contractor packages

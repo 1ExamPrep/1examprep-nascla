@@ -13,7 +13,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 Contractor's Guide to Business, Law and Project Management for Tennessee. Choose how much help you want, from a single tabbed guide to the all-inclusive package.
 
-[Commercial GC 8](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [Master Electrical 6](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [Journeyman 5](https://passyournasclaexam.com/tennessee/journeyman-electrician/) · [Business & Law 4](https://passyournasclaexam.com/tennessee/business-and-law/)
+[Commercial GC 9](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [Master Electrical 7](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [Journeyman 6](https://passyournasclaexam.com/tennessee/journeyman-electrician/) · [Business & Law 4](https://passyournasclaexam.com/tennessee/business-and-law/)
 
 ## Quick answers
 

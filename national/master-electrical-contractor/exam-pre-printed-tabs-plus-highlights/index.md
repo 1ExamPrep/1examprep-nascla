@@ -97,7 +97,7 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 
 ### Questions
 
-- [Nationwide Master Electrical FAQ (12 answers)](https://passyournasclaexam.com/faq/national/master-electrical-contractor/)
+- [Nationwide Master Electrical FAQ (17 answers)](https://passyournasclaexam.com/faq/national/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

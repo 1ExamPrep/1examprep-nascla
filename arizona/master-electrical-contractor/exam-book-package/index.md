@@ -232,7 +232,7 @@ Study the exam outline, organize each reference, focus heavily on NEC navigation
 
 ### Questions
 
-- [Arizona Master Electrical FAQ (21 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
+- [Arizona Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

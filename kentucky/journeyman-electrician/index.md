@@ -13,7 +13,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 NASCLA accredited journeyman exam for Kentucky. Choose how much help you want, from a single tabbed guide to the all-inclusive package.
 
-[Master Electrical 6](https://passyournasclaexam.com/kentucky/master-electrical-contractor/) · [Journeyman 4](https://passyournasclaexam.com/kentucky/journeyman-electrician/)
+[Master Electrical 7](https://passyournasclaexam.com/kentucky/master-electrical-contractor/) · [Journeyman 4](https://passyournasclaexam.com/kentucky/journeyman-electrician/)
 
 ## Quick answers
 

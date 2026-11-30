@@ -73,7 +73,7 @@ Alabama · Commercial GC
 
 Prepare for the Alabama Business and Law examination and the NASCLA Accredited Examination for Commercial General Building Contractors with a complete set of highlighted…
 
-$2,949.00 (was $3,150.00) Save 6% options to $3,414.00
+$2,949.00 (was $3,150.00) Save 6% options to $3,424.00
 [Buy now](https://1examprep.com/cart/46240303939641:1) · [Details](https://passyournasclaexam.com/alabama/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 Alabama · Commercial GC

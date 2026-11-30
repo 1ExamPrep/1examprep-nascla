@@ -3,7 +3,7 @@ title: Arizona NASCLA Residential Electrical FAQ
 url: https://passyournasclaexam.com/faq/arizona/residential-electrical-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: 36 answers about the Arizona residential electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
+description: 38 answers about the Arizona residential electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Arizona Residential Electrical
@@ -11,13 +11,13 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # Arizona Residential Electrical Contractor exam: frequently asked questions
 
-36 answers about the Arizona residential electrical contractor exam and license, compiled from our product descriptions for this exam.
+38 answers about the Arizona residential electrical contractor exam and license, compiled from our product descriptions for this exam.
 
-The exam 16Licensing 7More questions 13
+The exam 19Licensing 6More questions 13
 
 ## Key takeaways
 
-- 36 answers about the Arizona residential electrical contractor exam and license, compiled from our product descriptions.
+- 38 answers about the Arizona residential electrical contractor exam and license, compiled from our product descriptions.
 - 8 Arizona residential electrical contractor prep products, from $79.99 to $4,020.00.
 - Packages are matched to the residential electrical exam in each state that offers it.
 - Books ship from our fulfillment center, 1 Exam Prep; online courses arrive by email.
@@ -64,35 +64,43 @@ No. Candidates must also satisfy the Arizona Registrar of Contractors' applicabl
 
 Visit the Live Class Schedule to view current training information.
 
-### How many questions are on the NASCLA residential electrical contractor exam?
+### How much time is allowed?
 
-The exam contains 100 questions.
+Candidates have 270 minutes to complete the examination.
 
-### How much time is allowed for the exam?
+### What is the minimum passing score?
 
-Candidates are allowed 270 minutes to complete the NASCLA Accredited Trade Examination for Residential Electrical Contractors.
+The minimum passing score is 70 out of 100 .
 
-### What is the passing score?
+### Which subject has the most questions?
 
-The minimum passing score is 70.
+Wiring Methods and Practices is the largest category, accounting for 17 questions .
 
-### Which books are approved for the exam room?
+### Which NEC edition is listed for the examination?
 
-The exam-room-approved references include National Electrical Code, 2023; Code of Federal Regulations – 29 CFR Part 1926; NASCLA Contractors Guide to Business, Law and Project Management, 14th Edition; NFPA 70E, 2024; Ugly’s Electrical References; NFPA 72, 2022; Understanding Electrical Theory for NEC Applications; ANSI Z535.4-2023; and International Residential Code, 2024.
+The approved reference list includes the National Electrical Code (NEC), 2023 .
 
-### Can I use temporary tabs in my books during the exam?
+### How many reference publications are approved for the exam room?
 
-No. Temporary tabs are not allowed. Approved references may be tabbed or indexed with permanent tabs only, and removable notes or temporary tabs must be removed before the exam begins.
+Nine reference publications are listed as approved for examination-room use.
+
+### Can temporary tabs be used in approved books?
+
+No. Removable temporary tabs are prohibited. Permanent tabs may be used when they comply with examination requirements.
+
+### Does passing the NASCLA examination automatically grant an Arizona R-11 license?
+
+No. Applicants must complete the applicable Arizona Registrar of Contractors licensing requirements in addition to the trade examination.
+
+### Does 1 Exam Prep guarantee a passing score?
+
+No. The course supports organized electrical study, code navigation, and examination preparation. Results depend on individual knowledge, experience, and preparation.
 
 ### Can online practice questions help with an open-book residential electrical contractor exam?
 
 Yes. Practice questions can help improve code navigation, topic recognition, calculation confidence, timing, reference use, and comfort with contractor exam wording before test day.
 
 ## Licensing
-
-### Can Arizona R-11 applicants take the NASCLA residential electrical contractor exam?
-
-Yes. Arizona applicants applying for the R-11 Electrical residential classification may elect to take the NASCLA Accredited Trade Examination for Residential Electrical Contractors instead of the AZ ROC Electrical Residential exam.
 
 ### Can Arizona R-11 applicants use the NASCLA Residential Electrical Contractors exam?
 
@@ -112,7 +120,7 @@ No. This program focuses on the NASCLA Residential Electrical Contractor examina
 
 ### What is the NASCLA Accredited Trade Examination for Residential Electrical Contractors?
 
-The NASCLA Accredited Trade Examination for Residential Electrical Contractors is a trade exam for candidates preparing to demonstrate knowledge of residential electrical installation and repair, code requirements, electrical theory, safety, wiring methods, grounding and bonding, tools, equipment, and project-related topics.
+It is a residential electrical contractor trade examination covering electrical theory, installation methods, code requirements, grounding, bonding, wiring, safety, equipment, and project-related knowledge.
 
 ### What subjects should I study for the NASCLA residential electrical contractor exam?
 
@@ -131,6 +139,10 @@ Pass Your NASCLA Exam Prep supports candidates with an Ultimate preparation pack
 ### What does the R-11 classification cover?
 
 The R-11 Electrical classification is a residential contractor classification connected to electrical work performed within the residential license scope.
+
+### Can Arizona R-11 applicants take the NASCLA residential electrical exam?
+
+Yes. Arizona R-11 Electrical Residential applicants may elect to take the NASCLA Accredited Trade Examination for Residential Electrical Contractors instead of the AZ ROC Electrical Residential exam.
 
 ### What topics are covered on the NASCLA residential electrical exam?
 
@@ -164,10 +176,6 @@ NASCLA examination results can be transmitted to participating jurisdictions for
 
 Yes. Arizona's contractor licensing process includes a Statutes and Rules Training Course and Examination requirement.
 
-### What subjects are covered on the exam?
-
-The exam covers Theory, Personal Jobsite Safety, Project Design, Estimating, and Measurement, Grounding and Bonding, Special System and Special Equipment Installations, Tools and Equipment, Circuit Protection and Installation, Wiring Methods and Practices, Equipment for General Use, and Energy Efficiency/Management.
-
 ### How long do I get access?
 
 This product includes 3 months of access. During that period, you can work through online practice questions, review missed topics, and continue studying at your own pace.
@@ -194,7 +202,7 @@ This product includes 3 months of access. During that period, you can work throu
 
 ### Questions
 
-- [Arizona Residential Electrical FAQ (36 answers)](https://passyournasclaexam.com/faq/arizona/residential-electrical-contractor/)
+- [Arizona Residential Electrical FAQ (38 answers)](https://passyournasclaexam.com/faq/arizona/residential-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

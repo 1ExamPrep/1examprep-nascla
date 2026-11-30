@@ -143,7 +143,6 @@ faq/new-mexico/master-electrical-contractor
 faq/north-carolina/business-and-law
 faq/north-carolina/commercial-general-building-contractor
 faq/north-carolina/master-electrical-contractor
-faq/north-carolina/residential-electrical-contractor
 faq/ohio/business-and-law
 faq/oklahoma/business-and-law
 faq/oregon/business-and-law
@@ -152,6 +151,7 @@ faq/south-carolina/business-and-law
 faq/south-carolina/commercial-general-building-contractor
 faq/tennessee/business-and-law
 faq/tennessee/commercial-general-building-contractor
+faq/tennessee/journeyman-electrician
 faq/tennessee/master-electrical-contractor
 faq/utah/business-and-law
 faq/utah/commercial-general-building-contractor
@@ -253,6 +253,7 @@ kentucky/journeyman-electrician/online-exam-prep-course
 kentucky/master-electrical-contractor
 kentucky/master-electrical-contractor/books-and-courses-rental-package
 kentucky/master-electrical-contractor/exam-book-package
+kentucky/master-electrical-contractor/highlighted-and-tabbed-book-package
 kentucky/master-electrical-contractor/live-virtual-plus-self-study-training
 kentucky/master-electrical-contractor/online-exam-prep-course
 kentucky/master-electrical-contractor/the-1-package-all-inclusive
@@ -336,6 +337,7 @@ missouri/master-electrical-contractor/ultimate-exam-prep-rental-package
 national
 national/business-and-law
 national/business-and-law/business-and-law-flash-cards
+national/business-and-law/business-and-law-flash-cards-2
 national/business-and-law/business-and-law-guide-14th-ed
 national/business-and-law/business-and-law-guide-highlighted-and-tabbed-14th-ed
 national/business-and-law/business-and-law-guide-highlighted-and-tabbed-plus-flash-cards-14th-ed
@@ -348,6 +350,7 @@ national/commercial-general-building-contractor
 national/commercial-general-building-contractor/books-and-courses-rental-package
 national/commercial-general-building-contractor/complete-book-set
 national/commercial-general-building-contractor/exam-flash-cards
+national/commercial-general-building-contractor/exam-flash-cards-2
 national/commercial-general-building-contractor/exam-pre-printed-tabs
 national/commercial-general-building-contractor/highlighted-and-tabbed-book-package
 national/commercial-general-building-contractor/multi-state-application-bundle
@@ -361,6 +364,7 @@ national/master-electrical-contractor
 national/master-electrical-contractor/books-and-courses-rental-package
 national/master-electrical-contractor/exam-book-package
 national/master-electrical-contractor/exam-flash-cards
+national/master-electrical-contractor/exam-flash-cards-2
 national/master-electrical-contractor/exam-pre-printed-tabs
 national/master-electrical-contractor/exam-pre-printed-tabs-plus-highlights
 national/master-electrical-contractor/highlighted-and-tabbed-book-package
@@ -474,7 +478,6 @@ north-carolina/master-electrical-contractor/online-exam-prep-course
 north-carolina/master-electrical-contractor/the-1-package-all-inclusive
 north-carolina/master-electrical-contractor/ultimate-exam-prep-rental-package
 north-carolina/residential-electrical-contractor
-north-carolina/residential-electrical-contractor/book
 north-carolina/residential-electrical-contractor/books-and-courses-rental-package
 north-carolina/residential-electrical-contractor/exam-book-package
 north-carolina/residential-electrical-contractor/highlighted-and-tabbed-book-package
@@ -549,6 +552,7 @@ tennessee/business-and-law/business-and-law-guide-highlighted-and-tabbed-4th-ed
 tennessee/business-and-law/business-and-law-guide-highlighted-and-tabbed-plus-flash-cards-4th-ed
 tennessee/business-and-law/business-and-law-guide-plus-tabs-4th-ed
 tennessee/commercial-general-building-contractor
+tennessee/commercial-general-building-contractor/book
 tennessee/commercial-general-building-contractor/books-and-courses-rental-package
 tennessee/commercial-general-building-contractor/complete-book-set
 tennessee/commercial-general-building-contractor/exam-book-package
@@ -558,12 +562,14 @@ tennessee/commercial-general-building-contractor/online-exam-prep-course
 tennessee/commercial-general-building-contractor/the-1-package-all-inclusive
 tennessee/commercial-general-building-contractor/ultimate-exam-prep-rental-package
 tennessee/journeyman-electrician
+tennessee/journeyman-electrician/book
 tennessee/journeyman-electrician/books-and-courses-rental-package
 tennessee/journeyman-electrician/exam-book-package
 tennessee/journeyman-electrician/highlighted-and-tabbed-book-package
 tennessee/journeyman-electrician/online-exam-prep-course
 tennessee/journeyman-electrician/ultimate-exam-prep-rental-package
 tennessee/master-electrical-contractor
+tennessee/master-electrical-contractor/book
 tennessee/master-electrical-contractor/books-and-courses-rental-package
 tennessee/master-electrical-contractor/exam-book-package
 tennessee/master-electrical-contractor/highlighted-and-tabbed-book-package

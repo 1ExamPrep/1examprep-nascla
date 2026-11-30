@@ -225,7 +225,7 @@ This rental package is a good fit for contractors preparing for the Arizona NASC
 
 ### Questions
 
-- [Arizona Master Electrical FAQ (21 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
+- [Arizona Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

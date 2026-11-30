@@ -186,7 +186,7 @@ No. This package is for exam preparation. Candidates must still complete the lic
 Use the online course to move through the material in an organized way, review the highlighted and tabbed book as you study each topic, and use the flash cards for repeated concept review. Practice locating information in the book so the reference becomes familiar before exam day.
 
 ### Other Nationwide Business & Law options
-[Online Exam Prep Course Business & Law**$79.99**](https://passyournasclaexam.com/national/business-and-law/online-exam-prep-course/) · [Business & Law Guide Tabs (13th Ed.) Business & Law**$19.95**](https://passyournasclaexam.com/national/business-and-law/business-and-law-guide-tabs-13th-ed/) · [Business & Law Guide Tabs (14th Ed.) Business & Law**$19.95**](https://passyournasclaexam.com/national/business-and-law/business-and-law-guide-tabs-14th-ed/) · [Business & Law Flash Cards Business & Law**$55.00**](https://passyournasclaexam.com/national/business-and-law/business-and-law-flash-cards/) · [Business & Law Guide (14th Ed.) Business & Law**$124.99**](https://passyournasclaexam.com/national/business-and-law/business-and-law-guide-14th-ed/) · [Business & Law Guide + Tabs (14th Ed.) Business & Law**$149.99**](https://passyournasclaexam.com/national/business-and-law/business-and-law-guide-plus-tabs-14th-ed/)
+[Online Exam Prep Course Business & Law**$79.99**](https://passyournasclaexam.com/national/business-and-law/online-exam-prep-course/) · [Business & Law Guide Tabs (13th Ed.) Business & Law**$19.95**](https://passyournasclaexam.com/national/business-and-law/business-and-law-guide-tabs-13th-ed/) · [Business & Law Guide Tabs (14th Ed.) Business & Law**$19.95**](https://passyournasclaexam.com/national/business-and-law/business-and-law-guide-tabs-14th-ed/) · [Business & Law Flash Cards Business & Law**$55.00**](https://passyournasclaexam.com/national/business-and-law/business-and-law-flash-cards/) · [Business & Law Flash Cards Business & Law**$95.00**](https://passyournasclaexam.com/national/business-and-law/business-and-law-flash-cards-2/) · [Business & Law Guide (14th Ed.) Business & Law**$124.99**](https://passyournasclaexam.com/national/business-and-law/business-and-law-guide-14th-ed/)
 
 ### Other Nationwide exams
 
@@ -209,7 +209,7 @@ Use the online course to move through the material in an organized way, review t
 
 ### Questions
 
-- [Nationwide Business & Law FAQ (6 answers)](https://passyournasclaexam.com/faq/national/business-and-law/)
+- [Nationwide Business & Law FAQ (11 answers)](https://passyournasclaexam.com/faq/national/business-and-law/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

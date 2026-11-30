@@ -3,7 +3,7 @@ title: Tennessee NASCLA Commercial GC Exam Prep
 url: https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: Tennessee commercial general building contractor exam prep: 8 products from $199.99 to $4,529.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
+description: Tennessee commercial general building contractor exam prep: 9 products from $0.00 to $4,529.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Tennessee](https://passyournasclaexam.com/tennessee/) Commercial General Building Contractor
@@ -13,13 +13,13 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 NASCLA Commercial General Building Contractor exam prep for Tennessee. Choose how much help you want, from the online course to The 1 Package with licensing and business setup.
 
-[Commercial GC 8](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [Master Electrical 6](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [Journeyman 5](https://passyournasclaexam.com/tennessee/journeyman-electrician/) · [Business & Law 4](https://passyournasclaexam.com/tennessee/business-and-law/)
+[Commercial GC 9](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [Master Electrical 7](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [Journeyman 6](https://passyournasclaexam.com/tennessee/journeyman-electrician/) · [Business & Law 4](https://passyournasclaexam.com/tennessee/business-and-law/)
 
 ## Quick answers
 
 ### How much does Tennessee commercial general building contractor exam prep cost?
 
-Tennessee commercial general building contractor prep runs from $199.99 to $4,529.00 across 8 products: Exam Pre-Printed Tabs $199.99; Online Exam Prep Course $395.00; Exam Book Package $2,199.00; Complete Book Set $2,199.00; Highlighted & Tabbed Book Package $2,949.00; Books & Courses Rental Package $3,539.00; Ultimate Exam Prep Rental Package $3,964.00; The 1 Package: All-Inclusive $4,529.00.
+Tennessee commercial general building contractor prep runs from $0.00 to $4,529.00 across 9 products.
 
 ### Which Tennessee commercial general building contractor package should I choose?
 
@@ -31,7 +31,7 @@ Yes. Tennessee accepts the NASCLA commercial exam in place of its trade exam; th
 
 ## Key takeaways
 
-- 8 Tennessee commercial general building contractor products, from $199.99 to $4,529.00.
+- 9 Tennessee commercial general building contractor products, from $0.00 to $4,529.00.
 - Tennessee accepts the NASCLA commercial exam: 115 scored questions, 330 minutes, open book, 70% to pass.
 - The Ultimate Exam Prep Rental Package at $3,964.00 bundles the books with the online course.
 - The 1 Package: All-Inclusive at $4,529.00 is the most complete option.
@@ -73,7 +73,7 @@ Tennessee · Commercial GC
 
 Tennessee NASCLA Commercial Building Contractor Highlighted & Tabbed Book Package The Tennessee NASCLA Commercial Building Contractor Highlighted & Tabbed Book Package is designed for…
 
-$2,949.00 (was $3,149.00) Save 6% options to $3,414.00
+$2,949.00 (was $3,149.00) Save 6% options to $3,424.00
 [Buy now](https://1examprep.com/cart/46363990917177:1) · [Details](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 Tennessee · Commercial GC
@@ -105,7 +105,9 @@ $4,529.00 (was $5,029.00) Save 10%
 
 ## Books, tabs and flash cards
 
-1 item
+2 items
+
+[Book](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/book/) Tennessee · Commercial GC $0.00[Buy now](https://1examprep.com/cart/51365200298041:1)
 
 [Exam Pre-Printed Tabs](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/exam-pre-printed-tabs/) Tennessee · Commercial GC $199.99[Buy now](https://1examprep.com/cart/7227956133945:1)
 

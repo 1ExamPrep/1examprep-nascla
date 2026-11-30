@@ -13,7 +13,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 NASCLA Commercial General Building Contractor exam prep for North Carolina. Choose how much help you want, from the online course to The 1 Package with licensing and business setup.
 
-[Commercial GC 9](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/) · [Master Electrical 8](https://passyournasclaexam.com/north-carolina/master-electrical-contractor/) · [Residential Electrical 7](https://passyournasclaexam.com/north-carolina/residential-electrical-contractor/) · [Business & Law 11](https://passyournasclaexam.com/north-carolina/business-and-law/)
+[Commercial GC 9](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/) · [Master Electrical 8](https://passyournasclaexam.com/north-carolina/master-electrical-contractor/) · [Residential Electrical 6](https://passyournasclaexam.com/north-carolina/residential-electrical-contractor/) · [Business & Law 11](https://passyournasclaexam.com/north-carolina/business-and-law/)
 
 ## Quick answers
 
@@ -73,7 +73,7 @@ North Carolina · Commercial GC
 
 Prepare for the North Carolina NASCLA Commercial General Building Contractor exam with a complete reference book set organized specifically for open-book exam preparation. This…
 
-$3,144.00 (was $3,344.00) Save 6% options to $3,609.00
+$3,144.00 (was $3,344.00) Save 6% options to $3,619.00
 [Buy now](https://1examprep.com/cart/46240402767929:1) · [Details](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 North Carolina · Commercial GC

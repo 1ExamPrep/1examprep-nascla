@@ -3,7 +3,7 @@ title: NASCLA Master Electrical Contractor Exam Prep
 url: https://passyournasclaexam.com/master-electrical-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: NASCLA accredits trade examinations for electrical contractor licenses in participating states. Our master. 102 products across 15 states, from $0.00.
+description: NASCLA accredits trade examinations for electrical contractor licenses in participating states. Our master. 105 products across 15 states, from $0.00.
 ---
 
 [Home](https://passyournasclaexam.com/) Master Electrical Contractor
@@ -16,7 +16,7 @@ NASCLA accredits trade examinations for electrical contractor licenses in partic
 
 ## Key takeaways
 
-- 102 products for this exam across 15 states plus nationwide editions, from $0.00 to $3,905.00.
+- 105 products for this exam across 15 states plus nationwide editions, from $0.00 to $3,905.00.
 - Packages are listed state by state, because each board names its own references and rules.
 - Open-book exams reward fast navigation, so the highlighted and tabbed sets are the most popular way to prepare.
 - Your state board decides eligibility and licensing; the product pages explain each state's steps.
@@ -37,7 +37,7 @@ From $0.00 to $3,905.00, depending on whether you want a single book or tabs, a 
 - [Arizona](https://passyournasclaexam.com/arizona/master-electrical-contractor/) [7 products from $79.99](https://passyournasclaexam.com/arizona/master-electrical-contractor/)
 - [Idaho](https://passyournasclaexam.com/idaho/master-electrical-contractor/) [7 products from $295.00](https://passyournasclaexam.com/idaho/master-electrical-contractor/)
 - [Indiana](https://passyournasclaexam.com/indiana/master-electrical-contractor/) [7 products from $295.00](https://passyournasclaexam.com/indiana/master-electrical-contractor/)
-- [Kentucky](https://passyournasclaexam.com/kentucky/master-electrical-contractor/) [6 products from $295.00](https://passyournasclaexam.com/kentucky/master-electrical-contractor/)
+- [Kentucky](https://passyournasclaexam.com/kentucky/master-electrical-contractor/) [7 products from $295.00](https://passyournasclaexam.com/kentucky/master-electrical-contractor/)
 - [Louisiana](https://passyournasclaexam.com/louisiana/master-electrical-contractor/) [7 products from $295.00](https://passyournasclaexam.com/louisiana/master-electrical-contractor/)
 - [Mississippi](https://passyournasclaexam.com/mississippi/master-electrical-contractor/) [6 products from $395.00](https://passyournasclaexam.com/mississippi/master-electrical-contractor/)
 - [Missouri](https://passyournasclaexam.com/missouri/master-electrical-contractor/) [6 products from $395.00](https://passyournasclaexam.com/missouri/master-electrical-contractor/)
@@ -45,7 +45,7 @@ From $0.00 to $3,905.00, depending on whether you want a single book or tabs, a 
 - [New Mexico](https://passyournasclaexam.com/new-mexico/master-electrical-contractor/) [7 products from $295.00](https://passyournasclaexam.com/new-mexico/master-electrical-contractor/)
 - [North Carolina](https://passyournasclaexam.com/north-carolina/master-electrical-contractor/) [8 products from $0.00](https://passyournasclaexam.com/north-carolina/master-electrical-contractor/)
 - [South Carolina](https://passyournasclaexam.com/south-carolina/master-electrical-contractor/) [1 products from $1,995.00](https://passyournasclaexam.com/south-carolina/master-electrical-contractor/)
-- [Tennessee](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) [6 products from $395.00](https://passyournasclaexam.com/tennessee/master-electrical-contractor/)
+- [Tennessee](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) [7 products from $0.00](https://passyournasclaexam.com/tennessee/master-electrical-contractor/)
 - [Virginia](https://passyournasclaexam.com/virginia/master-electrical-contractor/) [7 products from $295.00](https://passyournasclaexam.com/virginia/master-electrical-contractor/)
 - [West Virginia](https://passyournasclaexam.com/west-virginia/master-electrical-contractor/) [7 products from $295.00](https://passyournasclaexam.com/west-virginia/master-electrical-contractor/)
 
@@ -77,7 +77,7 @@ Nationwide · Master Electrical
 
 Prepare for the NASCLA Accredited Examination for Electrical Contractors with a complete set of electrical code, safety, project management, energy, business, and theory references.…
 
-$1,695.00 (was $1,885.00) Save 10% options to $2,090.00
+$1,695.00 (was $1,885.00) Save 10% options to $2,165.00
 [Buy now](https://1examprep.com/cart/46241072283705:1) · [Details](https://passyournasclaexam.com/national/master-electrical-contractor/highlighted-and-tabbed-book-package/)
 
 Nationwide · Master Electrical
@@ -92,6 +92,8 @@ $1,995.00 (was $2,217.00) Save 10% options to $2,295.00
 [Exam Pre-Printed Tabs](https://passyournasclaexam.com/national/master-electrical-contractor/exam-pre-printed-tabs/) Nationwide · Master Electrical $80.99[Buy now](https://1examprep.com/cart/31324665380921:1)
 
 [Exam Flash Cards](https://passyournasclaexam.com/national/master-electrical-contractor/exam-flash-cards/) Nationwide · Master Electrical $95.00[Buy now](https://1examprep.com/cart/46455173906489:1)
+
+[Exam Flash Cards](https://passyournasclaexam.com/national/master-electrical-contractor/exam-flash-cards-2/) Nationwide · Master Electrical $125.00[Buy now](https://1examprep.com/cart/51346595807289:1)
 
 [Exam Pre-Printed Tabs + Highlights](https://passyournasclaexam.com/national/master-electrical-contractor/exam-pre-printed-tabs-plus-highlights/) Nationwide · Master Electrical $175.00[Buy now](https://1examprep.com/cart/39362413527097:1)
 

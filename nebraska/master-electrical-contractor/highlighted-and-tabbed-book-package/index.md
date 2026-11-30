@@ -13,7 +13,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # Nebraska NASCLA Master Electrical Contractor - Highlighted and Tabbed Book Package
 
-$1,695.00 (was $1,895.00) Save 11%[Buy now](https://1examprep.com/cart/46440582086713:1)
+$1,695.00 (was $1,895.00) Save 11%Choose an option[Buy now](https://1examprep.com/cart/51347275284537:1)
 
 - Secure checkout at 1 Exam Prep, our fulfillment center
 - Online courses delivered by email after purchase
@@ -22,6 +22,7 @@ $1,695.00 (was $1,895.00) Save 11%[Buy now](https://1examprep.com/cart/464405820
 ## Key takeaways
 
 - Nebraska Master Electrical Contractor, Highlighted & Tabbed Book Package: $1,695.00, down from $1,895.00.
+- 3 options to choose from at checkout; the price updates when you pick one.
 - Online courses arrive by email; books ship from our fulfillment center, 1 Exam Prep.
 - Buying does not grant exam eligibility; NASCLA approves you to test and your state board issues the license.
 

@@ -3,7 +3,7 @@ title: Tennessee NASCLA Journeyman Electrician Exam Prep
 url: https://passyournasclaexam.com/tennessee/journeyman-electrician/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: Tennessee journeyman electrician exam prep: 5 products from $295.00 to $1,795.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
+description: Tennessee journeyman electrician exam prep: 6 products from $0.00 to $1,795.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Tennessee](https://passyournasclaexam.com/tennessee/) Journeyman Electrician
@@ -13,13 +13,13 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 NASCLA accredited journeyman exam for Tennessee. Choose how much help you want, from a single tabbed guide to the all-inclusive package.
 
-[Commercial GC 8](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [Master Electrical 6](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [Journeyman 5](https://passyournasclaexam.com/tennessee/journeyman-electrician/) · [Business & Law 4](https://passyournasclaexam.com/tennessee/business-and-law/)
+[Commercial GC 9](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [Master Electrical 7](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [Journeyman 6](https://passyournasclaexam.com/tennessee/journeyman-electrician/) · [Business & Law 4](https://passyournasclaexam.com/tennessee/business-and-law/)
 
 ## Quick answers
 
 ### How much does Tennessee journeyman electrician exam prep cost?
 
-Tennessee journeyman electrician prep runs from $295.00 to $1,795.00 across 5 products: Online Exam Prep Course $295.00; Exam Book Package $795.00; Highlighted & Tabbed Book Package $1,145.00; Books & Courses Rental Package $1,370.00; Ultimate Exam Prep Rental Package $1,795.00.
+Tennessee journeyman electrician prep runs from $0.00 to $1,795.00 across 6 products: Book $0.00; Online Exam Prep Course $295.00; Exam Book Package $795.00; Highlighted & Tabbed Book Package $1,145.00; Books & Courses Rental Package $1,370.00; Ultimate Exam Prep Rental Package $1,795.00.
 
 ### Which Tennessee journeyman electrician package should I choose?
 
@@ -27,7 +27,7 @@ Pick by how much help you want: the online course at $295.00; the highlighted an
 
 ## Key takeaways
 
-- 5 Tennessee journeyman electrician products, from $295.00 to $1,795.00.
+- 6 Tennessee journeyman electrician products, from $0.00 to $1,795.00.
 - The Ultimate Exam Prep Rental Package at $1,795.00 bundles the books with the online course.
 - Buy now goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
 
@@ -80,23 +80,39 @@ Prepare for the Tennessee NASCLA Journeyman Electrician examination with a compl
 $1,795.00 (was $2,195.00) Save 18%
 [Buy now](https://1examprep.com/cart/46445129564217:1) · [Details](https://passyournasclaexam.com/tennessee/journeyman-electrician/ultimate-exam-prep-rental-package/)
 
-## Questions
+## Books, tabs and flash cards
 
-### Is the NASCLA exam open book?
+1 item
 
-Yes. You bring the approved reference books, so knowing where things are in the books matters as much as knowing the material.
+[Book](https://passyournasclaexam.com/tennessee/journeyman-electrician/book/) Tennessee · Journeyman $0.00[Buy now](https://1examprep.com/cart/51205036638265:1)
 
-### Are these the actual exam questions?
+## Tennessee Journeyman questions
 
-No. Real exam questions are confidential. Practice questions are original material written to the same subjects and format, with explanations.
+### What is the Tennessee NASCLA Journeyman Electrician Exam Prep Free Demo Personal AI Tutor?
 
-### When will I get it?
+It is a free demonstration of ACE, the personal AI exam coach from Pass Your NASCLA Exam Prep, introducing study support for the NASCLA Accredited Examination for Journeyman Electricians.
 
-Online courses are delivered by email after purchase. Books ship from our fulfillment center, 1 Exam Prep; shipping options are shown at checkout.
+### How many questions are on the examination?
 
-### Does buying make me eligible to test?
+The examination includes 100 scored multiple-choice questions and 10 unscored experimental questions.
 
-No. NASCLA approves you to sit the exam and your state board decides on your license. This package gets you ready for the test itself.
+### How long is the NASCLA Journeyman Electrician examination?
+
+Candidates have 300 minutes, or five hours, to complete the examination.
+
+### What score is required to pass?
+
+Candidates must answer at least 70 of the 100 scored questions correctly.
+
+### Who administers the examination?
+
+PSI administers the NASCLA Accredited Examination for Journeyman Electricians.
+
+### Which National Electrical Code editions are authorized?
+
+The examination references the 2020 or 2023 National Electrical Code or corresponding NEC Handbook.
+
+[All 13 answers for Tennessee Journeyman](https://passyournasclaexam.com/faq/tennessee/journeyman-electrician/)
 
 ### Other Tennessee exams
 
@@ -115,6 +131,11 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 - [Virginia](https://passyournasclaexam.com/virginia/journeyman-electrician/)
 - [Washington DC](https://passyournasclaexam.com/washington-dc/journeyman-electrician/)
 - [All states for this exam](https://passyournasclaexam.com/journeyman-electrician/)
+
+### Questions
+
+- [Tennessee Journeyman FAQ (13 answers)](https://passyournasclaexam.com/faq/tennessee/journeyman-electrician/)
+- [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---
 

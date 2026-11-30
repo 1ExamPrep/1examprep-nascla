@@ -285,7 +285,7 @@ New Mexico · Commercial GC
 
 Prepare for the New Mexico NASCLA Commercial General Building Contractor exam with a complete reference library designed for organized open-book study. This highlighted and…
 
-$3,144.00 (was $3,344.00) Save 6% options to $3,609.00
+$3,144.00 (was $3,344.00) Save 6% options to $3,619.00
 [Buy now](https://1examprep.com/cart/46240395427897:1) · [Details](https://passyournasclaexam.com/new-mexico/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 ### New Mexico Master Electrical Contractor packages
@@ -400,7 +400,7 @@ New Mexico · Business & Law
 
 New Mexico NASCLA Contractor's Guide to Business, Law and Project Management, Basic 14th Edition + Tabs Bundle Prepare for your New Mexico contractor licensing…
 
-$149.99 (was $199.99) Save 25% options to $309.99
+$149.99 (was $199.99) Save 25% options to $319.99
 [Buy now](https://1examprep.com/cart/50945307213881:1) · [Details](https://passyournasclaexam.com/new-mexico/business-and-law/business-and-law-guide-plus-tabs-14th-ed/)
 
 New Mexico · Business & Law
@@ -409,7 +409,7 @@ New Mexico · Business & Law
 
 New Mexico NASCLA Highlighted & Tabbed Contractor's Guide to Business, Law and Project Management, Basic 14th Edition Prepare for your New Mexico contractor licensing…
 
-$264.99 (was $325.00) Save 18% options to $459.99
+$264.99 (was $325.00) Save 18% options to $469.99
 [Buy now](https://1examprep.com/cart/50945330511929:1) · [Details](https://passyournasclaexam.com/new-mexico/business-and-law/business-and-law-guide-highlighted-and-tabbed-14th-ed/)
 
 New Mexico licensing

@@ -3,7 +3,7 @@ title: Arizona NASCLA Commercial GC FAQ
 url: https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: 11 answers about the Arizona commercial general building contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
+description: 21 answers about the Arizona commercial general building contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Arizona Commercial GC
@@ -11,13 +11,13 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # Arizona Commercial General Building Contractor exam: frequently asked questions
 
-11 answers about the Arizona commercial general building contractor exam and license, compiled from our product descriptions for this exam.
+21 answers about the Arizona commercial general building contractor exam and license, compiled from our product descriptions for this exam.
 
-The exam 5Licensing 1More questions 5
+The exam 10Licensing 3More questions 8
 
 ## Key takeaways
 
-- 11 answers about the Arizona commercial general building contractor exam and license, compiled from our product descriptions.
+- 21 answers about the Arizona commercial general building contractor exam and license, compiled from our product descriptions.
 - 6 Arizona commercial general building contractor prep products, from $395.00 to $4,669.00.
 - Arizona accepts the NASCLA commercial building exam in place of its state trade exam; the board's own rules still apply.
 - Accepted in 16 states and the U.S. Virgin Islands: Alabama, Arizona, Arkansas, Florida, Georgia, Louisiana, Mississippi, Nevada, New Mexico, North Carolina, Oregon, South Carolina, Tennessee, Utah, Virginia, West Virginia.
@@ -44,11 +44,39 @@ The exam contains 115 questions. Candidates are allowed 5-1/2 hours, and the min
 
 Yes. Approved references may be highlighted, underlined, and indexed before the exam. Permanent tabs are allowed. Temporary tabs, loose papers, attached papers, and writing in the books during the exam are not allowed.
 
+### How many questions are on the examination?
+
+The examination contains 115 questions .
+
+### What is the passing requirement?
+
+Candidates must answer at least 81 questions correctly .
+
+### Does passing the NASCLA examination automatically provide an Arizona contractor license?
+
+No. Applicants must complete the applicable Arizona Registrar of Contractors licensing requirements.
+
+### Why is reference navigation important?
+
+The examination covers many technical subjects using an extensive reference library. Knowing which publication to consult and how to locate information efficiently supports effective time management.
+
+### Does 1 Exam Prep guarantee a passing score?
+
+No. The course supports organized construction study, reference navigation, and examination preparation. Results depend on individual knowledge, experience, and preparation.
+
 ## Licensing
 
 ### Can Arizona commercial contractor applicants use the NASCLA exam?
 
 Yes. Arizona applicants applying for the B-1 or B-2 General Commercial classifications may choose the NASCLA Accredited Examination for Commercial General Building Contractors as an option instead of the Arizona ROC General Commercial trade exam.
+
+### What is the NASCLA Commercial General Building Contractor exam?
+
+It is an accredited contractor trade examination covering commercial building construction, planning, management, safety, codes, materials, and multiple construction disciplines.
+
+### What experience is required for Arizona B-1 and B-2 classifications?
+
+Arizona identifies four years of qualifying hands-on or managerial experience for these classifications.
 
 ## More questions
 
@@ -71,6 +99,18 @@ The exam covers general requirements, site construction, concrete, masonry, meta
 ### Can I use a calculator on the NASCLA commercial general building exam?
 
 Yes. Candidates may use a silent, non-printing, non-programmable calculator during the examination.
+
+### How long is the NASCLA examination?
+
+Candidates receive 330 minutes, or 5 hours and 30 minutes .
+
+### Does Arizona accept the NASCLA Commercial General Building examination?
+
+Yes. Arizona accepts the examination as an alternative trade examination for eligible B-1, B-2, KB-1, and KB-2 applicants.
+
+### Can NASCLA examination results be used in other states?
+
+Participating licensing agencies accept the NASCLA examination according to their individual requirements. Each jurisdiction issues its own contractor licenses.
 
 ### Ready to study?
 
@@ -96,7 +136,7 @@ Yes. Candidates may use a silent, non-printing, non-programmable calculator duri
 
 ### Questions
 
-- [Arizona Commercial GC FAQ (11 answers)](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/)
+- [Arizona Commercial GC FAQ (21 answers)](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

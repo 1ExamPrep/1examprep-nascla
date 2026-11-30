@@ -73,7 +73,7 @@ Virginia · Commercial GC
 
 Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with a complete Virginia reference package featuring highlighted and permanently tabbed books. This…
 
-$3,094.00 (was $3,295.00) Save 6% options to $3,559.00
+$3,094.00 (was $3,295.00) Save 6% options to $3,569.00
 [Buy now](https://1examprep.com/cart/46240734543929:1) · [Details](https://passyournasclaexam.com/virginia/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 Virginia · Commercial GC

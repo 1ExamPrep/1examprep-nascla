@@ -250,8 +250,8 @@ Missouri · Master Electrical
 
 Prepare with the exact open-book references used for Missouri’s NASCLA-accredited Master/Unlimited Electrical Contractor examination—organized for faster lookups. This package is built for candidates who…
 
-$1,695.00 (was $1,895.00) Save 11%
-[Buy now](https://1examprep.com/cart/45893496930361:1) · [Details](https://passyournasclaexam.com/missouri/master-electrical-contractor/highlighted-and-tabbed-book-package/)
+$1,695.00 (was $1,895.00) Save 11% options to $2,065.00
+[Buy now](https://1examprep.com/cart/51347142672441:1) · [Details](https://passyournasclaexam.com/missouri/master-electrical-contractor/highlighted-and-tabbed-book-package/)
 
 Missouri licensing
 

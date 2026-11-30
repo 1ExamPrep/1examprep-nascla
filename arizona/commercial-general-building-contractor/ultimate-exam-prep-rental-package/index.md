@@ -291,7 +291,7 @@ No exam-preparation package can guarantee a passing score or license approval. T
 
 ### Questions
 
-- [Arizona Commercial GC FAQ (11 answers)](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/)
+- [Arizona Commercial GC FAQ (21 answers)](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

@@ -64,7 +64,7 @@ Arkansas · Commercial GC
 
 Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with a complete highlighted and tabbed reference-book set designed to support organized study…
 
-$2,949.00 (was $3,250.00) Save 9% options to $3,414.00
+$2,949.00 (was $3,250.00) Save 9% options to $3,424.00
 [Buy now](https://1examprep.com/cart/46240316751929:1) · [Details](https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 Arkansas · Commercial GC

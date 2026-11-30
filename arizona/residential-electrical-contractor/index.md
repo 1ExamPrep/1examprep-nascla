@@ -49,7 +49,7 @@ Arizona · Residential Electrical
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/arizona/residential-electrical-contractor/online-exam-prep-course/)
 
-The course is designed for candidates preparing for the NASCLA residential electrical contractor trade exam accepted for Arizona R-11 electrical licensing. This online course…
+Prepare for the Arizona NASCLA Accredited Trade Examination for Residential Electrical Contractors (R-11) with online exam preparation from 1 Exam Prep. Designed for residential…
 
 $295.00 (was $395.00) Save 25%
 [Buy now](https://1examprep.com/cart/45813487861817:1) · [Details](https://passyournasclaexam.com/arizona/residential-electrical-contractor/online-exam-prep-course/)
@@ -134,7 +134,7 @@ No. Passing the required exam is part of the licensing process, but the applican
 
 The exam contains 100 scored questions and 10 non-scored experimental questions. The minimum passing score is 70, and candidates are allowed 270 minutes.
 
-[All 36 answers for Arizona Residential Electrical](https://passyournasclaexam.com/faq/arizona/residential-electrical-contractor/)
+[All 38 answers for Arizona Residential Electrical](https://passyournasclaexam.com/faq/arizona/residential-electrical-contractor/)
 
 ### Other Arizona exams
 
@@ -154,7 +154,7 @@ The exam contains 100 scored questions and 10 non-scored experimental questions.
 
 ### Questions
 
-- [Arizona Residential Electrical FAQ (36 answers)](https://passyournasclaexam.com/faq/arizona/residential-electrical-contractor/)
+- [Arizona Residential Electrical FAQ (38 answers)](https://passyournasclaexam.com/faq/arizona/residential-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

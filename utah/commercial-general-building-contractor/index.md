@@ -64,7 +64,7 @@ Utah · Commercial GC
 
 Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with a complete Utah reference package featuring highlighted and permanently tabbed books. This…
 
-$2,949.00 (was $3,250.00) Save 9% options to $3,414.00
+$2,949.00 (was $3,250.00) Save 9% options to $3,424.00
 [Buy now](https://1examprep.com/cart/46240722354233:1) · [Details](https://passyournasclaexam.com/utah/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 Utah · Commercial GC

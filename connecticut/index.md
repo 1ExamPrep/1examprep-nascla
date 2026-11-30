@@ -252,7 +252,7 @@ Connecticut · Business & Law
 
 Prepare for Connecticut contractor business and law examinations with the from 1 Exam Prep. This convenient package includes the Connecticut-specific NASCLA reference book and…
 
-$149.99 (was $199.99) Save 25% options to $309.99
+$149.99 (was $199.99) Save 25% options to $319.99
 [Buy now](https://1examprep.com/cart/50930007408697:1) · [Details](https://passyournasclaexam.com/connecticut/business-and-law/business-and-law-guide-plus-tabs-6th-ed/)
 
 Connecticut licensing

@@ -3,7 +3,7 @@ title: Tennessee NASCLA Master Electrical Contractor Exam Prep
 url: https://passyournasclaexam.com/tennessee/master-electrical-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: Tennessee master electrical contractor exam prep: 6 products from $395.00 to $3,375.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
+description: Tennessee master electrical contractor exam prep: 7 products from $0.00 to $3,375.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Tennessee](https://passyournasclaexam.com/tennessee/) Master Electrical Contractor
@@ -13,13 +13,13 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 NASCLA accredited electrical contractor exam for Tennessee. Choose how much help you want, from a single tabbed guide to the all-inclusive package.
 
-[Commercial GC 8](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [Master Electrical 6](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [Journeyman 5](https://passyournasclaexam.com/tennessee/journeyman-electrician/) · [Business & Law 4](https://passyournasclaexam.com/tennessee/business-and-law/)
+[Commercial GC 9](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [Master Electrical 7](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [Journeyman 6](https://passyournasclaexam.com/tennessee/journeyman-electrician/) · [Business & Law 4](https://passyournasclaexam.com/tennessee/business-and-law/)
 
 ## Quick answers
 
 ### How much does Tennessee master electrical contractor exam prep cost?
 
-Tennessee master electrical contractor prep runs from $395.00 to $3,375.00 across 6 products: Online Exam Prep Course $395.00; Exam Book Package $1,195.00; Highlighted & Tabbed Book Package $1,695.00; Books & Courses Rental Package $2,385.00; Ultimate Exam Prep Rental Package $2,810.00; The 1 Package: All-Inclusive $3,375.00.
+Tennessee master electrical contractor prep runs from $0.00 to $3,375.00 across 7 products: Book $0.00; Online Exam Prep Course $395.00; Exam Book Package $1,195.00; Highlighted & Tabbed Book Package $1,695.00; Books & Courses Rental Package $2,385.00; Ultimate Exam Prep Rental Package $2,810.00; The 1 Package: All-Inclusive $3,375.00.
 
 ### Which Tennessee master electrical contractor package should I choose?
 
@@ -27,7 +27,7 @@ Pick by how much help you want: the online course at $395.00; the highlighted an
 
 ## Key takeaways
 
-- 6 Tennessee master electrical contractor products, from $395.00 to $3,375.00.
+- 7 Tennessee master electrical contractor products, from $0.00 to $3,375.00.
 - The Ultimate Exam Prep Rental Package at $2,810.00 bundles the books with the online course.
 - The 1 Package: All-Inclusive at $3,375.00 is the most complete option.
 - Buy now goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
@@ -60,7 +60,7 @@ Tennessee · Master Electrical
 
 The is designed for electrical professionals preparing for the NASCLA Accredited Trade Examination for Electrical Contractors while using organized, exam-focused reference materials. This package…
 
-$1,695.00 (was $1,895.00) Save 11% options to $1,990.00
+$1,695.00 (was $1,895.00) Save 11% options to $2,065.00
 [Buy now](https://1examprep.com/cart/46364128444473:1) · [Details](https://passyournasclaexam.com/tennessee/master-electrical-contractor/highlighted-and-tabbed-book-package/)
 
 Tennessee · Master Electrical
@@ -90,6 +90,12 @@ is designed for electrical professionals who want a complete preparation path th
 $3,375.00 (was $3,875.00) Save 13%
 [Buy now](https://1examprep.com/cart/46145338277945:1) · [Details](https://passyournasclaexam.com/tennessee/master-electrical-contractor/the-1-package-all-inclusive/)
 
+## Books, tabs and flash cards
+
+1 item
+
+[Book](https://passyournasclaexam.com/tennessee/master-electrical-contractor/book/) Tennessee · Master Electrical $0.00[Buy now](https://1examprep.com/cart/51205061509177:1)
+
 ## Tennessee Master Electrical questions
 
 ### Does passing the NASCLA electrical exam automatically give me a Tennessee contractor license?
@@ -116,7 +122,7 @@ The exam covers more than one subject area. Candidates may need to answer questi
 
 Start by learning the layout of each book. Practice using the table of contents, indexes, definitions, tables, and major sections. Then work through timed practice questions so you can build speed and accuracy. Open-book exams reward candidates who can quickly locate and apply information.
 
-[All 13 answers for Tennessee Master Electrical](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/)
+[All 25 answers for Tennessee Master Electrical](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/)
 
 ### Other Tennessee exams
 
@@ -138,7 +144,7 @@ Start by learning the layout of each book. Practice using the table of contents,
 
 ### Questions
 
-- [Tennessee Master Electrical FAQ (13 answers)](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/)
+- [Tennessee Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

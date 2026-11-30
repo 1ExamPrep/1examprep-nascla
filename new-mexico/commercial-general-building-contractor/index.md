@@ -64,7 +64,7 @@ New Mexico · Commercial GC
 
 Prepare for the New Mexico NASCLA Commercial General Building Contractor exam with a complete reference library designed for organized open-book study. This highlighted and…
 
-$3,144.00 (was $3,344.00) Save 6% options to $3,609.00
+$3,144.00 (was $3,344.00) Save 6% options to $3,619.00
 [Buy now](https://1examprep.com/cart/46240395427897:1) · [Details](https://passyournasclaexam.com/new-mexico/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 New Mexico · Commercial GC

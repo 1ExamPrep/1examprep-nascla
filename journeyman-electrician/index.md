@@ -3,7 +3,7 @@ title: NASCLA Journeyman Electrician Exam Prep
 url: https://passyournasclaexam.com/journeyman-electrician/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: Prep for NASCLA accredited journeyman electrician exams in the states that use them, with the reference. 50 products across 9 states, from $295.00.
+description: Prep for NASCLA accredited journeyman electrician exams in the states that use them, with the reference. 51 products across 9 states, from $0.00.
 ---
 
 [Home](https://passyournasclaexam.com/) Journeyman Electrician
@@ -16,7 +16,7 @@ Prep for NASCLA accredited journeyman electrician exams in the states that use t
 
 ## Key takeaways
 
-- 50 products for this exam across 9 states plus nationwide editions, from $295.00 to $2,215.00.
+- 51 products for this exam across 9 states plus nationwide editions, from $0.00 to $2,215.00.
 - Choose your state to see the book packages, rentals and online course for that exam.
 - Practice finding answers in the references under time pressure; that is what the exam tests.
 - Experience, applications and approval to test come from your state board.
@@ -29,7 +29,7 @@ We carry journeyman electrician prep for Alabama, Idaho, Indiana, Kentucky, Nebr
 
 ### What does journeyman electrician prep cost?
 
-From $295.00 to $2,215.00, depending on whether you want a single book or tabs, a book package, a rental, an online course or an all-inclusive package.
+From $0.00 to $2,215.00, depending on whether you want a single book or tabs, a book package, a rental, an online course or an all-inclusive package.
 
 ## Choose your state
 
@@ -39,7 +39,7 @@ From $295.00 to $2,215.00, depending on whether you want a single book or tabs, 
 - [Kentucky](https://passyournasclaexam.com/kentucky/journeyman-electrician/) [4 products from $295.00](https://passyournasclaexam.com/kentucky/journeyman-electrician/)
 - [Nebraska](https://passyournasclaexam.com/nebraska/journeyman-electrician/) [5 products from $295.00](https://passyournasclaexam.com/nebraska/journeyman-electrician/)
 - [New Mexico](https://passyournasclaexam.com/new-mexico/journeyman-electrician/) [5 products from $295.00](https://passyournasclaexam.com/new-mexico/journeyman-electrician/)
-- [Tennessee](https://passyournasclaexam.com/tennessee/journeyman-electrician/) [5 products from $295.00](https://passyournasclaexam.com/tennessee/journeyman-electrician/)
+- [Tennessee](https://passyournasclaexam.com/tennessee/journeyman-electrician/) [6 products from $0.00](https://passyournasclaexam.com/tennessee/journeyman-electrician/)
 - [Virginia](https://passyournasclaexam.com/virginia/journeyman-electrician/) [5 products from $295.00](https://passyournasclaexam.com/virginia/journeyman-electrician/)
 - [Washington DC](https://passyournasclaexam.com/washington-dc/journeyman-electrician/) [5 products from $295.00](https://passyournasclaexam.com/washington-dc/journeyman-electrician/)
 

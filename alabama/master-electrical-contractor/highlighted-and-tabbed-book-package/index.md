@@ -22,7 +22,7 @@ $1,755.00 (was $1,955.00) Save 10%Choose an option[Buy now](https://1examprep.co
 ## Key takeaways
 
 - Alabama Master Electrical Contractor, Highlighted & Tabbed Book Package: $1,755.00, down from $1,955.00.
-- 2 options to choose from at checkout; the price updates when you pick one.
+- 3 options to choose from at checkout; the price updates when you pick one.
 - Online courses arrive by email; books ship from our fulfillment center, 1 Exam Prep.
 - Buying does not grant exam eligibility; NASCLA approves you to test and your state board issues the license.
 

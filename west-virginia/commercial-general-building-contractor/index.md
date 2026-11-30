@@ -64,7 +64,7 @@ West Virginia · Commercial GC
 
 Prepare for the West Virginia NASCLA Accredited Commercial General Building Contractor Examination with a complete highlighted and tabbed reference set designed for organized open-book…
 
-$2,945.00 (was $3,250.00) Save 9% options to $3,410.00
+$2,945.00 (was $3,250.00) Save 9% options to $3,420.00
 [Buy now](https://1examprep.com/cart/46230663495737:1) · [Details](https://passyournasclaexam.com/west-virginia/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 West Virginia · Commercial GC

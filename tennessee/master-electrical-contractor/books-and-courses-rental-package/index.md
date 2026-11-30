@@ -206,7 +206,7 @@ No. Passing the NASCLA electrical exam does not automatically issue a Tennessee 
 This package is best for electricians, electrical contractors, qualifying agents, supervisors, and electrical professionals preparing for the Tennessee NASCLA Master Electrical Contractor exam path who want rental books and online exam prep together.
 
 ### Other Tennessee Master Electrical options
-[The 1 Package: All-Inclusive Master Electrical**$3,375.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/the-1-package-all-inclusive/) · [Ultimate Exam Prep Rental Package Master Electrical**$2,810.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/ultimate-exam-prep-rental-package/) · [Highlighted & Tabbed Book Package Master Electrical**$1,695.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/highlighted-and-tabbed-book-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/exam-book-package/) · [Online Exam Prep Course Master Electrical**$395.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/online-exam-prep-course/)
+[The 1 Package: All-Inclusive Master Electrical**$3,375.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/the-1-package-all-inclusive/) · [Ultimate Exam Prep Rental Package Master Electrical**$2,810.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/ultimate-exam-prep-rental-package/) · [Highlighted & Tabbed Book Package Master Electrical**$1,695.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/highlighted-and-tabbed-book-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/exam-book-package/) · [Online Exam Prep Course Master Electrical**$395.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/online-exam-prep-course/) · [Book Master Electrical**$0.00**](https://passyournasclaexam.com/tennessee/master-electrical-contractor/book/)
 
 ### Other Tennessee exams
 
@@ -228,7 +228,7 @@ This package is best for electricians, electrical contractors, qualifying agents
 
 ### Questions
 
-- [Tennessee Master Electrical FAQ (13 answers)](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/)
+- [Tennessee Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

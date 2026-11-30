@@ -69,8 +69,8 @@ West Virginia · Master Electrical
 
 Prepare for the NASCLA Accredited Trade Examination for Electrical Contractors with a professionally organized reference-book package built for efficient study and open-book exam navigation.…
 
-$1,791.00 (was $1,991.00) Save 10%
-[Buy now](https://1examprep.com/cart/46440460058681:1) · [Details](https://passyournasclaexam.com/west-virginia/master-electrical-contractor/highlighted-and-tabbed-book-package/)
+$1,791.00 (was $1,991.00) Save 10% options to $2,161.00
+[Buy now](https://1examprep.com/cart/51347685343289:1) · [Details](https://passyournasclaexam.com/west-virginia/master-electrical-contractor/highlighted-and-tabbed-book-package/)
 
 West Virginia · Master Electrical
 

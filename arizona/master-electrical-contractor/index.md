@@ -49,7 +49,7 @@ Arizona · Master Electrical
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/arizona/master-electrical-contractor/online-exam-prep-course/)
 
-The course is designed for candidates preparing for the NASCLA electrical contractor trade exam accepted for Arizona electrical contractor licensing pathways. This online course…
+Prepare for the Arizona NASCLA Accredited Trade Examination for Electrical Contractors (C-11) (CR-11) with online exam preparation from 1 Exam Prep. Designed for electrical…
 
 $295.00 (was $395.00) Save 25%
 [Buy now](https://1examprep.com/cart/45813486288953:1) · [Details](https://passyournasclaexam.com/arizona/master-electrical-contractor/online-exam-prep-course/)
@@ -125,7 +125,7 @@ No. Passing the required exam is part of the licensing process, but the applican
 
 This rental package is a good fit for contractors preparing for the Arizona NASCLA Accredited Trade Examination for Electrical Contractors (C-11) (CR-11) who want rental access to the major references, 6 months of course access, and a structured study plan for electrical exam preparation.
 
-[All 21 answers for Arizona Master Electrical](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
+[All 25 answers for Arizona Master Electrical](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
 
 ### Other Arizona exams
 
@@ -147,7 +147,7 @@ This rental package is a good fit for contractors preparing for the Arizona NASC
 
 ### Questions
 
-- [Arizona Master Electrical FAQ (21 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
+- [Arizona Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

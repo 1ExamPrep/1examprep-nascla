@@ -3,7 +3,7 @@ title: Tennessee NASCLA Master Electrical FAQ
 url: https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: 13 answers about the Tennessee master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
+description: 25 answers about the Tennessee master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Tennessee Master Electrical
@@ -11,14 +11,14 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # Tennessee Master Electrical Contractor exam: frequently asked questions
 
-13 answers about the Tennessee master electrical contractor exam and license, compiled from our product descriptions for this exam.
+25 answers about the Tennessee master electrical contractor exam and license, compiled from our product descriptions for this exam.
 
-The exam 8Licensing 2More questions 3
+The exam 13Licensing 6More questions 6
 
 ## Key takeaways
 
-- 13 answers about the Tennessee master electrical contractor exam and license, compiled from our product descriptions.
-- 6 Tennessee master electrical contractor prep products, from $395.00 to $3,375.00.
+- 25 answers about the Tennessee master electrical contractor exam and license, compiled from our product descriptions.
+- 7 Tennessee master electrical contractor prep products, from $395.00 to $3,375.00.
 - Packages are listed state by state, because each board names its own references and rules.
 - Books ship from our fulfillment center, 1 Exam Prep; online courses arrive by email.
 
@@ -56,6 +56,26 @@ Because the exam is open book and uses multiple references, candidates need to k
 
 No. No exam prep course can guarantee a passing score, licensing approval, or exam outcome. This online prep is designed to help candidates study in a more organized way and build confidence with exam topics and references.
 
+### How many questions are on the NASCLA Electrical Contractor examination?
+
+The examination contains 100 scored questions and 10 additional unscored experimental questions.
+
+### What score is required to pass?
+
+Candidates must answer at least 75 of the 100 scored questions correctly.
+
+### Which National Electrical Code editions are used?
+
+The examination identifies the 2020 or 2023 National Electrical Code, or the corresponding NEC Handbook, as authorized code references.
+
+### What subjects account for the most questions?
+
+General Code Requirements and Wiring and Protection each contain 17 questions, while Wiring Methods and Materials contains 16 questions.
+
+### Does passing the examination automatically provide a Tennessee license?
+
+No. Applicants must complete Tennessee's applicable contractor licensing requirements, including the state application and other required qualifications.
+
 ## Licensing
 
 ### What is the Tennessee NASCLA Master Electrical Contractor - Online Exam Prep?
@@ -65,6 +85,22 @@ This online exam prep is designed to help candidates study for the NASCLA Master
 ### What topics should I study for the NASCLA Master Electrical Contractor exam?
 
 Candidates should study NEC navigation, wiring methods, grounding and bonding, services, feeders, branch circuits, equipment, electrical theory, NFPA 70E safety, OSHA standards, energy requirements, business law, project management, and contractor responsibilities.
+
+### What is the Tennessee NASCLA Master Electrical Contractor Exam Prep Free Demo Personal AI Tutor?
+
+It is a free demonstration of ACE, the personal AI exam coach from Pass Your NASCLA Exam Prep, introducing interactive preparation for the NASCLA Accredited Trade Examination for Electrical Contractors.
+
+### Is NASCLA Master Electrical Contractor the same as Journeyman Electrician?
+
+No. The Master Electrical Contractor examination addresses advanced electrical contracting and management subjects. NASCLA offers a separate examination for Journeyman Electricians.
+
+### Does Tennessee require a separate Business and Law examination?
+
+Yes. New Tennessee electrical contractor license applicants must satisfy the applicable Contractor Business and Law examination requirement.
+
+### Can experienced electricians benefit from ACE?
+
+Yes. Experienced professionals may benefit from reviewing advanced calculations, code navigation, specialized installations, project management, and unfamiliar examination subjects.
 
 ## More questions
 
@@ -79,6 +115,18 @@ This online exam prep is best for electricians, electrical contractors, qualifyi
 ### Can I use this prep for NASCLA electrical preparation outside Tennessee?
 
 The NASCLA electrical examination is used by participating jurisdictions. This online prep is designed for Tennessee NASCLA Master Electrical Contractor preparation, but the study approach may also support candidates preparing for the NASCLA electrical exam in jurisdictions that accept it. Each state controls its own licensing process.
+
+### How long is the examination?
+
+Candidates have 270 minutes, or four hours and thirty minutes, to complete the examination.
+
+### Does Tennessee participate in the NASCLA Electrical Examination Program?
+
+Yes. The Tennessee Board for Licensing Contractors is a participating agency for the Electrical Contractor/Master Electrician examination.
+
+### How do I get started with ACE by 1 Exam Prep?
+
+Visit the ACE Personal AI Exam Coach page to explore the free demo and NASCLA Master Electrical Contractor examination preparation. Take the next step toward focused Tennessee NASCLA Master Electrical Contractor exam preparation. Explore the free ACE Personal AI Tutor demo and strengthen your electrical theory, NEC navigation, wiring, equipment, safety, and project management knowledge with 1 Exam Prep.
 
 ### Ready to study?
 
@@ -104,7 +152,7 @@ The NASCLA electrical examination is used by participating jurisdictions. This o
 
 ### Questions
 
-- [Tennessee Master Electrical FAQ (13 answers)](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/)
+- [Tennessee Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

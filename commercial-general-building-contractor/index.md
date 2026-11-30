@@ -3,7 +3,7 @@ title: NASCLA Commercial General Building Contractor Exam Prep
 url: https://passyournasclaexam.com/commercial-general-building-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: The NASCLA Accredited Examination for Commercial General Building Contractors is one standardized exam that. 125 products across 17 states, from $0.00.
+description: The NASCLA Accredited Examination for Commercial General Building Contractors is one standardized exam that. 127 products across 17 states, from $0.00.
 ---
 
 [Home](https://passyournasclaexam.com/) Commercial General Building Contractor
@@ -16,7 +16,7 @@ The NASCLA Accredited Examination for Commercial General Building Contractors is
 
 ## Key takeaways
 
-- 125 products for this exam across 17 states plus nationwide editions, from $0.00 to $7,495.00.
+- 127 products for this exam across 17 states plus nationwide editions, from $0.00 to $7,495.00.
 - Accepted in 16 states and the U.S. Virgin Islands: Alabama, Arizona, Arkansas, Florida, Georgia, Louisiana, Mississippi, Nevada, New Mexico, North Carolina, Oregon, South Carolina, Tennessee, Utah, Virginia, West Virginia.
 - 115 scored questions in 330 minutes, open book, with 70% needed to pass.
 - Apply through NASCLA at ned.nascla.org; you must be pre-approved before you can schedule.
@@ -50,7 +50,7 @@ Get the approved reference books, tab and highlight them, work an online course 
 - [North Carolina](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/) [9 products from $0.00](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/)
 - [Oregon](https://passyournasclaexam.com/oregon/commercial-general-building-contractor/) [6 products from $395.00](https://passyournasclaexam.com/oregon/commercial-general-building-contractor/)
 - [South Carolina](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/) [7 products from $199.99](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/)
-- [Tennessee](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) [8 products from $199.99](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/)
+- [Tennessee](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) [9 products from $0.00](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/)
 - [Utah](https://passyournasclaexam.com/utah/commercial-general-building-contractor/) [6 products from $395.00](https://passyournasclaexam.com/utah/commercial-general-building-contractor/)
 - [Virginia](https://passyournasclaexam.com/virginia/commercial-general-building-contractor/) [8 products from $199.99](https://passyournasclaexam.com/virginia/commercial-general-building-contractor/)
 - [West Virginia](https://passyournasclaexam.com/west-virginia/commercial-general-building-contractor/) [6 products from $395.00](https://passyournasclaexam.com/west-virginia/commercial-general-building-contractor/)
@@ -105,6 +105,8 @@ $7,495.00 (was $9,995.00) Save 25%
 [Buy now](https://1examprep.com/cart/45490126880825:1) · [Details](https://passyournasclaexam.com/national/commercial-general-building-contractor/multi-state-application-bundle/)
 
 [Exam Flash Cards](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-flash-cards/) Nationwide · Commercial GC $95.00[Buy now](https://1examprep.com/cart/46455147233337:1)
+
+[Exam Flash Cards](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-flash-cards-2/) Nationwide · Commercial GC $175.00[Buy now](https://1examprep.com/cart/51346565070905:1)
 
 [Exam Pre-Printed Tabs](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-pre-printed-tabs/) Nationwide · Commercial GC $189.99[Buy now](https://1examprep.com/cart/1564505931802:1)
 

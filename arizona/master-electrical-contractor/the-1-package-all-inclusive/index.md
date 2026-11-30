@@ -272,7 +272,7 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 
 ### Questions
 
-- [Arizona Master Electrical FAQ (21 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
+- [Arizona Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

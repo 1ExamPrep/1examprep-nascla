@@ -102,7 +102,7 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 
 ### Questions
 
-- [Nationwide Commercial GC FAQ (11 answers)](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/)
+- [Nationwide Commercial GC FAQ (18 answers)](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

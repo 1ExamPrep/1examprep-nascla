@@ -60,7 +60,7 @@ California · Commercial GC
 
 Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with a complete set of highlighted and tabbed reference books covering project management,…
 
-$2,849.00 (was $3,050.00) Save 7% options to $3,314.00
+$2,849.00 (was $3,050.00) Save 7% options to $3,324.00
 [Buy now](https://1examprep.com/cart/46240325107769:1) · [Details](https://passyournasclaexam.com/california/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 California · Commercial GC

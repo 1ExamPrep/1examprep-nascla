@@ -3,7 +3,7 @@ title: NASCLA Commercial GC Prep, Nationwide
 url: https://passyournasclaexam.com/national/commercial-general-building-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: Nationwide commercial general building contractor exam prep: 7 products from $95.00 to $7,495.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
+description: Nationwide commercial general building contractor exam prep: 8 products from $95.00 to $7,495.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) Commercial General Building Contractor
@@ -13,13 +13,13 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 NASCLA Commercial General Building Contractor exam prep for Nationwide. Choose how much help you want, from the online course to The 1 Package with licensing and business setup.
 
-[Commercial GC 7](https://passyournasclaexam.com/national/commercial-general-building-contractor/) · [Master Electrical 7](https://passyournasclaexam.com/national/master-electrical-contractor/) · [Journeyman 4](https://passyournasclaexam.com/national/journeyman-electrician/) · [Residential Electrical 4](https://passyournasclaexam.com/national/residential-electrical-contractor/) · [Business & Law 9](https://passyournasclaexam.com/national/business-and-law/)
+[Commercial GC 8](https://passyournasclaexam.com/national/commercial-general-building-contractor/) · [Master Electrical 8](https://passyournasclaexam.com/national/master-electrical-contractor/) · [Journeyman 4](https://passyournasclaexam.com/national/journeyman-electrician/) · [Residential Electrical 4](https://passyournasclaexam.com/national/residential-electrical-contractor/) · [Business & Law 10](https://passyournasclaexam.com/national/business-and-law/)
 
 ## Quick answers
 
 ### How much does Nationwide commercial general building contractor exam prep cost?
 
-Nationwide commercial general building contractor prep runs from $95.00 to $7,495.00 across 7 products: Exam Flash Cards $95.00; Exam Pre-Printed Tabs $189.99; Online Exam Prep Course $395.00; Complete Book Set $2,099.00; Highlighted & Tabbed Book Package $2,699.00; Books & Courses Rental Package $3,099.00; Multi-State Application Bundle $7,495.00.
+Nationwide commercial general building contractor prep runs from $95.00 to $7,495.00 across 8 products: Exam Flash Cards $95.00; Exam Flash Cards $175.00; Exam Pre-Printed Tabs $189.99; Online Exam Prep Course $395.00; Complete Book Set $2,099.00; Highlighted & Tabbed Book Package $2,699.00; Books & Courses Rental Package $3,099.00; Multi-State Application Bundle $7,495.00.
 
 ### Which Nationwide commercial general building contractor package should I choose?
 
@@ -27,7 +27,7 @@ Pick by how much help you want: the online course at $395.00; the highlighted an
 
 ## Key takeaways
 
-- 7 Nationwide commercial general building contractor products, from $95.00 to $7,495.00.
+- 8 Nationwide commercial general building contractor products, from $95.00 to $7,495.00.
 - Accepted in 16 states and the U.S. Virgin Islands: Alabama, Arizona, Arkansas, Florida, Georgia, Louisiana, Mississippi, Nevada, New Mexico, North Carolina, Oregon, South Carolina, Tennessee, Utah, Virginia, West Virginia.
 - The Multi-State Application Bundle at $7,495.00 is the most complete option.
 - Buy now goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
@@ -83,9 +83,11 @@ $7,495.00 (was $9,995.00) Save 25%
 
 ## Books, tabs and flash cards
 
-2 items
+3 items
 
 [Exam Flash Cards](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-flash-cards/) Nationwide · Commercial GC $95.00[Buy now](https://1examprep.com/cart/46455147233337:1)
+
+[Exam Flash Cards](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-flash-cards-2/) Nationwide · Commercial GC $175.00[Buy now](https://1examprep.com/cart/51346565070905:1)
 
 [Exam Pre-Printed Tabs](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-pre-printed-tabs/) Nationwide · Commercial GC $189.99[Buy now](https://1examprep.com/cart/1564505931802:1)
 
@@ -115,7 +117,7 @@ Approved references may be highlighted, underlined, and indexed. Permanent tabs 
 
 No. The NASCLA examination is not a national contractor license. Participating licensing agencies may accept the examination in place of their applicable trade exam, but candidates must still meet the licensing requirements of each jurisdiction where they apply.
 
-[All 11 answers for Nationwide Commercial GC](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/)
+[All 18 answers for Nationwide Commercial GC](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/)
 
 ### Other Nationwide exams
 
@@ -138,7 +140,7 @@ No. The NASCLA examination is not a national contractor license. Participating l
 
 ### Questions
 
-- [Nationwide Commercial GC FAQ (11 answers)](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/)
+- [Nationwide Commercial GC FAQ (18 answers)](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

@@ -264,7 +264,7 @@ Oregon · Commercial GC
 
 Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors and the Oregon contractor licensing process with a complete reference package featuring highlighted…
 
-$2,949.00 (was $3,250.00) Save 9% options to $3,414.00
+$2,949.00 (was $3,250.00) Save 9% options to $3,424.00
 [Buy now](https://1examprep.com/cart/46240693387321:1) · [Details](https://passyournasclaexam.com/oregon/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 ### Oregon Business and Law packages
@@ -295,7 +295,7 @@ Oregon · Business & Law
 
 Prepare for your Oregon contractor licensing examination with the . This convenient study package combines the official Oregon NASCLA reference manual with matching quick-reference…
 
-$149.99 (was $199.99) Save 25% options to $309.99
+$149.99 (was $199.99) Save 25% options to $319.99
 [Buy now](https://1examprep.com/cart/50946133655609:1) · [Details](https://passyournasclaexam.com/oregon/business-and-law/business-and-law-guide-plus-tabs-2nd-ed/)
 
 Oregon licensing

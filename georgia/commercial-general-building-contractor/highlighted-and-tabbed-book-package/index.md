@@ -22,7 +22,7 @@ $2,949.00 (was $3,250.00) Save 9%Choose an option[Buy now](https://1examprep.com
 ## Key takeaways
 
 - Georgia Commercial General Building Contractor, Highlighted & Tabbed Book Package: $2,949.00, down from $3,250.00.
-- 2 options to choose from at checkout; the price updates when you pick one.
+- 3 options to choose from at checkout; the price updates when you pick one.
 - Online courses arrive by email; books ship from our fulfillment center, 1 Exam Prep.
 - Buying does not grant exam eligibility; NASCLA approves you to test and your state board issues the license.
 

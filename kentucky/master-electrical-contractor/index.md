@@ -3,7 +3,7 @@ title: Kentucky NASCLA Master Electrical Contractor Exam Prep
 url: https://passyournasclaexam.com/kentucky/master-electrical-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: Kentucky master electrical contractor exam prep: 6 products from $295.00 to $3,305.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
+description: Kentucky master electrical contractor exam prep: 7 products from $295.00 to $3,305.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Kentucky](https://passyournasclaexam.com/kentucky/) Master Electrical Contractor
@@ -13,28 +13,28 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 NASCLA accredited electrical contractor exam for Kentucky. Choose how much help you want, from a single tabbed guide to the all-inclusive package.
 
-[Master Electrical 6](https://passyournasclaexam.com/kentucky/master-electrical-contractor/) · [Journeyman 4](https://passyournasclaexam.com/kentucky/journeyman-electrician/)
+[Master Electrical 7](https://passyournasclaexam.com/kentucky/master-electrical-contractor/) · [Journeyman 4](https://passyournasclaexam.com/kentucky/journeyman-electrician/)
 
 ## Quick answers
 
 ### How much does Kentucky master electrical contractor exam prep cost?
 
-Kentucky master electrical contractor prep runs from $295.00 to $3,305.00 across 6 products: Online Exam Prep Course $295.00; Live Virtual + Self-Study Training $595.00; Exam Book Package $1,195.00; Books & Courses Rental Package $2,480.00; Ultimate Exam Prep Rental Package $2,905.00; The 1 Package: All-Inclusive $3,305.00.
+Kentucky master electrical contractor prep runs from $295.00 to $3,305.00 across 7 products: Online Exam Prep Course $295.00; Live Virtual + Self-Study Training $595.00; Exam Book Package $1,195.00; Highlighted & Tabbed Book Package $1,890.00; Books & Courses Rental Package $2,480.00; Ultimate Exam Prep Rental Package $2,905.00; The 1 Package: All-Inclusive $3,305.00.
 
 ### Which Kentucky master electrical contractor package should I choose?
 
-Pick by how much help you want: the online course at $295.00; the Ultimate rental (books plus course) at $2,905.00; The 1 Package (adds licensing and business setup) at $3,305.00. Every option is built for the open-book exam.
+Pick by how much help you want: the online course at $295.00; the highlighted and tabbed book package at $1,890.00; the Ultimate rental (books plus course) at $2,905.00; The 1 Package (adds licensing and business setup) at $3,305.00. Every option is built for the open-book exam.
 
 ## Key takeaways
 
-- 6 Kentucky master electrical contractor products, from $295.00 to $3,305.00.
+- 7 Kentucky master electrical contractor products, from $295.00 to $3,305.00.
 - The Ultimate Exam Prep Rental Package at $2,905.00 bundles the books with the online course.
 - The 1 Package: All-Inclusive at $3,305.00 is the most complete option.
 - Buy now goes straight to secure checkout at our fulfillment center, 1 Exam Prep.
 
 ## Packages
 
-6 options, smallest to most complete
+7 options, smallest to most complete
 
 Kentucky · Master Electrical
 
@@ -62,6 +62,15 @@ Prepare for the NASCLA Accredited Trade Examination for Electrical Contractors w
 
 $1,195.00 (was $1,295.00) Save 8%
 [Buy now](https://1examprep.com/cart/46440304083001:1) · [Details](https://passyournasclaexam.com/kentucky/master-electrical-contractor/exam-book-package/)
+
+Kentucky · Master Electrical
+
+### [Highlighted & Tabbed Book Package](https://passyournasclaexam.com/kentucky/master-electrical-contractor/highlighted-and-tabbed-book-package/)
+
+Prepare for the NASCLA Accredited Trade Examination for Electrical Contractors with a professionally organized reference-book package designed to support open-book study, technical review, and…
+
+$1,890.00 (was $2,090.00) Save 10% options to $2,260.00
+[Buy now](https://1examprep.com/cart/51347234717753:1) · [Details](https://passyournasclaexam.com/kentucky/master-electrical-contractor/highlighted-and-tabbed-book-package/)
 
 Kentucky · Master Electrical
 
@@ -116,7 +125,7 @@ Kentucky provides multiple qualifying pathways. One pathway requires eight years
 
 Yes. Applicants using the NASCLA examination for Kentucky licensure must provide the required passing score information and have their electronic transcript transmitted through the NASCLA National Examination Database.
 
-[All 25 answers for Kentucky Master Electrical](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
+[All 29 answers for Kentucky Master Electrical](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
 
 ### Other Kentucky exams
 
@@ -136,7 +145,7 @@ Yes. Applicants using the NASCLA examination for Kentucky licensure must provide
 
 ### Questions
 
-- [Kentucky Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
+- [Kentucky Master Electrical FAQ (29 answers)](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

@@ -64,7 +64,7 @@ South Carolina · Commercial GC
 
 Prepare for the South Carolina NASCLA Commercial General Building Contractor exam with a complete commercial construction reference library that is highlighted and tabbed for…
 
-$2,949.00 (was $3,150.00) Save 6% options to $3,809.00
+$2,949.00 (was $3,150.00) Save 6% options to $3,819.00
 [Buy now](https://1examprep.com/cart/46236725575737:1) · [Details](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 South Carolina · Commercial GC

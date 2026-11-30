@@ -1,6 +1,6 @@
 # Pass Your NASCLA Exam Prep
 
-> NASCLA exam prep: the NASCLA Accredited Examination for Commercial General Building Contractors (accepted in 16 states and the U.S. Virgin Islands), NASCLA accredited electrical exams (master electrical contractor, journeyman electrician, residential electrical contractor) and state business and law exams. 466 products across 29 states plus nationwide editions. Buy buttons go straight to secure checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 519-2118, email sales@1examprep.com.
+> NASCLA exam prep: the NASCLA Accredited Examination for Commercial General Building Contractors (accepted in 16 states and the U.S. Virgin Islands), NASCLA accredited electrical exams (master electrical contractor, journeyman electrician, residential electrical contractor) and state business and law exams. 472 products across 29 states plus nationwide editions. Buy buttons go straight to secure checkout; orders are fulfilled by 1 Exam Prep. Phone (877) 519-2118, email sales@1examprep.com.
 
 ## How the site is organised
 
@@ -75,7 +75,7 @@
 - [Idaho Journeyman Electrician](https://passyournasclaexam.com/idaho/journeyman-electrician/index.md): 5 products from $295.00
 - [Indiana Master Electrical Contractor](https://passyournasclaexam.com/indiana/master-electrical-contractor/index.md): 7 products from $295.00
 - [Indiana Journeyman Electrician](https://passyournasclaexam.com/indiana/journeyman-electrician/index.md): 5 products from $295.00
-- [Kentucky Master Electrical Contractor](https://passyournasclaexam.com/kentucky/master-electrical-contractor/index.md): 6 products from $295.00
+- [Kentucky Master Electrical Contractor](https://passyournasclaexam.com/kentucky/master-electrical-contractor/index.md): 7 products from $295.00
 - [Kentucky Journeyman Electrician](https://passyournasclaexam.com/kentucky/journeyman-electrician/index.md): 4 products from $295.00
 - [Louisiana Commercial General Building Contractor](https://passyournasclaexam.com/louisiana/commercial-general-building-contractor/index.md): 9 products from $124.99
 - [Louisiana Master Electrical Contractor](https://passyournasclaexam.com/louisiana/master-electrical-contractor/index.md): 7 products from $295.00
@@ -98,7 +98,7 @@
 - [New Mexico Business and Law](https://passyournasclaexam.com/new-mexico/business-and-law/index.md): 4 products from $124.99
 - [North Carolina Commercial General Building Contractor](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/index.md): 9 products from $0.00
 - [North Carolina Master Electrical Contractor](https://passyournasclaexam.com/north-carolina/master-electrical-contractor/index.md): 8 products from $0.00
-- [North Carolina Residential Electrical Contractor](https://passyournasclaexam.com/north-carolina/residential-electrical-contractor/index.md): 7 products from $0.00
+- [North Carolina Residential Electrical Contractor](https://passyournasclaexam.com/north-carolina/residential-electrical-contractor/index.md): 6 products from $295.00
 - [North Carolina Business and Law](https://passyournasclaexam.com/north-carolina/business-and-law/index.md): 11 products from $24.95
 - [Ohio Business and Law](https://passyournasclaexam.com/ohio/business-and-law/index.md): 4 products from $124.99
 - [Oklahoma Business and Law](https://passyournasclaexam.com/oklahoma/business-and-law/index.md): 4 products from $124.99
@@ -108,9 +108,9 @@
 - [South Carolina Master Electrical Contractor](https://passyournasclaexam.com/south-carolina/master-electrical-contractor/index.md): 1 products from $1,995.00
 - [South Carolina Residential Electrical Contractor](https://passyournasclaexam.com/south-carolina/residential-electrical-contractor/index.md): 5 products from $295.00
 - [South Carolina Business and Law](https://passyournasclaexam.com/south-carolina/business-and-law/index.md): 14 products from $19.95
-- [Tennessee Commercial General Building Contractor](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/index.md): 8 products from $199.99
-- [Tennessee Master Electrical Contractor](https://passyournasclaexam.com/tennessee/master-electrical-contractor/index.md): 6 products from $395.00
-- [Tennessee Journeyman Electrician](https://passyournasclaexam.com/tennessee/journeyman-electrician/index.md): 5 products from $295.00
+- [Tennessee Commercial General Building Contractor](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/index.md): 9 products from $0.00
+- [Tennessee Master Electrical Contractor](https://passyournasclaexam.com/tennessee/master-electrical-contractor/index.md): 7 products from $0.00
+- [Tennessee Journeyman Electrician](https://passyournasclaexam.com/tennessee/journeyman-electrician/index.md): 6 products from $0.00
 - [Tennessee Business and Law](https://passyournasclaexam.com/tennessee/business-and-law/index.md): 4 products from $124.99
 - [Utah Commercial General Building Contractor](https://passyournasclaexam.com/utah/commercial-general-building-contractor/index.md): 6 products from $395.00
 - [Utah Business and Law](https://passyournasclaexam.com/utah/business-and-law/index.md): 5 products from $24.95
@@ -121,11 +121,11 @@
 - [Washington DC Journeyman Electrician](https://passyournasclaexam.com/washington-dc/journeyman-electrician/index.md): 5 products from $295.00
 - [West Virginia Commercial General Building Contractor](https://passyournasclaexam.com/west-virginia/commercial-general-building-contractor/index.md): 6 products from $395.00
 - [West Virginia Master Electrical Contractor](https://passyournasclaexam.com/west-virginia/master-electrical-contractor/index.md): 7 products from $295.00
-- [Nationwide Commercial General Building Contractor](https://passyournasclaexam.com/national/commercial-general-building-contractor/index.md): 7 products from $95.00
-- [Nationwide Master Electrical Contractor](https://passyournasclaexam.com/national/master-electrical-contractor/index.md): 7 products from $80.99
+- [Nationwide Commercial General Building Contractor](https://passyournasclaexam.com/national/commercial-general-building-contractor/index.md): 8 products from $95.00
+- [Nationwide Master Electrical Contractor](https://passyournasclaexam.com/national/master-electrical-contractor/index.md): 8 products from $80.99
 - [Nationwide Journeyman Electrician](https://passyournasclaexam.com/national/journeyman-electrician/index.md): 4 products from $395.00
 - [Nationwide Residential Electrical Contractor](https://passyournasclaexam.com/national/residential-electrical-contractor/index.md): 4 products from $350.00
-- [Nationwide Business and Law](https://passyournasclaexam.com/national/business-and-law/index.md): 9 products from $19.95
+- [Nationwide Business and Law](https://passyournasclaexam.com/national/business-and-law/index.md): 10 products from $19.95
 
 ## Blog
 
@@ -175,7 +175,6 @@
 - [North Carolina Business and Law FAQ](https://passyournasclaexam.com/faq/north-carolina/business-and-law/index.md)
 - [North Carolina Commercial General Building Contractor FAQ](https://passyournasclaexam.com/faq/north-carolina/commercial-general-building-contractor/index.md)
 - [North Carolina Master Electrical Contractor FAQ](https://passyournasclaexam.com/faq/north-carolina/master-electrical-contractor/index.md)
-- [North Carolina Residential Electrical Contractor FAQ](https://passyournasclaexam.com/faq/north-carolina/residential-electrical-contractor/index.md)
 - [Ohio Business and Law FAQ](https://passyournasclaexam.com/faq/ohio/business-and-law/index.md)
 - [Oklahoma Business and Law FAQ](https://passyournasclaexam.com/faq/oklahoma/business-and-law/index.md)
 - [Oregon Business and Law FAQ](https://passyournasclaexam.com/faq/oregon/business-and-law/index.md)
@@ -184,6 +183,7 @@
 - [South Carolina Commercial General Building Contractor FAQ](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/index.md)
 - [Tennessee Business and Law FAQ](https://passyournasclaexam.com/faq/tennessee/business-and-law/index.md)
 - [Tennessee Commercial General Building Contractor FAQ](https://passyournasclaexam.com/faq/tennessee/commercial-general-building-contractor/index.md)
+- [Tennessee Journeyman Electrician FAQ](https://passyournasclaexam.com/faq/tennessee/journeyman-electrician/index.md)
 - [Tennessee Master Electrical Contractor FAQ](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/index.md)
 - [Utah Business and Law FAQ](https://passyournasclaexam.com/faq/utah/business-and-law/index.md)
 - [Utah Commercial General Building Contractor FAQ](https://passyournasclaexam.com/faq/utah/commercial-general-building-contractor/index.md)

@@ -236,7 +236,7 @@ No. The NASCLA examination can satisfy the trade-examination requirement for par
 Candidates applying through NASCLA currently receive up to three attempts during the one-year eligibility period .
 
 ### Other Nationwide Master Electrical options
-[Books & Courses Rental Package Master Electrical**$1,995.00**](https://passyournasclaexam.com/national/master-electrical-contractor/books-and-courses-rental-package/) · [Highlighted & Tabbed Book Package Master Electrical**$1,695.00**](https://passyournasclaexam.com/national/master-electrical-contractor/highlighted-and-tabbed-book-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-book-package/) · [Online Exam Prep Course Master Electrical**$395.00**](https://passyournasclaexam.com/national/master-electrical-contractor/online-exam-prep-course/) · [Exam Pre-Printed Tabs Master Electrical**$80.99**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-pre-printed-tabs/) · [Exam Pre-Printed Tabs + Highlights Master Electrical**$175.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-pre-printed-tabs-plus-highlights/)
+[Books & Courses Rental Package Master Electrical**$1,995.00**](https://passyournasclaexam.com/national/master-electrical-contractor/books-and-courses-rental-package/) · [Highlighted & Tabbed Book Package Master Electrical**$1,695.00**](https://passyournasclaexam.com/national/master-electrical-contractor/highlighted-and-tabbed-book-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-book-package/) · [Online Exam Prep Course Master Electrical**$395.00**](https://passyournasclaexam.com/national/master-electrical-contractor/online-exam-prep-course/) · [Exam Pre-Printed Tabs Master Electrical**$80.99**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-pre-printed-tabs/) · [Exam Flash Cards Master Electrical**$125.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-flash-cards-2/)
 
 ### Other Nationwide exams
 
@@ -259,7 +259,7 @@ Candidates applying through NASCLA currently receive up to three attempts during
 
 ### Questions
 
-- [Nationwide Master Electrical FAQ (12 answers)](https://passyournasclaexam.com/faq/national/master-electrical-contractor/)
+- [Nationwide Master Electrical FAQ (17 answers)](https://passyournasclaexam.com/faq/national/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

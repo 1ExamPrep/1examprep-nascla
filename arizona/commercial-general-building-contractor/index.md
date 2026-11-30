@@ -44,7 +44,7 @@ Arizona · Commercial GC
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/online-exam-prep-course/)
 
-Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with an online exam prep course built around the knowledge areas, reference materials,…
+Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with online exam preparation from 1 Exam Prep. Designed for general contractors, qualifying…
 
 $395.00 (was $495.00) Save 20% options to $695.00
 [Buy now](https://1examprep.com/cart/45333790654521:1) · [Details](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/online-exam-prep-course/)
@@ -64,7 +64,7 @@ Arizona · Commercial GC
 
 The is designed for contractor candidates preparing for the NASCLA Accredited Examination for Commercial General Building Contractors with the full supplied reference set organized…
 
-$2,849.00 (was $3,050.00) Save 7% options to $3,214.00
+$2,849.00 (was $3,050.00) Save 7% options to $3,224.00
 [Buy now](https://1examprep.com/cart/46138369638457:1) · [Details](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 Arizona · Commercial GC
@@ -120,7 +120,7 @@ Please allow an additional 15 business days for highlighted and tabbed rental-bo
 
 No. Passing the exam is part of the licensing process when accepted for the classification being pursued, but the applicant must still complete the Arizona Registrar of Contractors application process and satisfy the state requirements for the license.
 
-[All 11 answers for Arizona Commercial GC](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/)
+[All 21 answers for Arizona Commercial GC](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/)
 
 ### Other Arizona exams
 
@@ -142,7 +142,7 @@ No. Passing the exam is part of the licensing process when accepted for the clas
 
 ### Questions
 
-- [Arizona Commercial GC FAQ (11 answers)](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/)
+- [Arizona Commercial GC FAQ (21 answers)](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

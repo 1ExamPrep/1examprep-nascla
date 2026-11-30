@@ -13,7 +13,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # West Virginia NASCLA Master Electrical Contractor - Highlighted and Tabbed Book Package
 
-$1,791.00 (was $1,991.00) Save 10%[Buy now](https://1examprep.com/cart/46440460058681:1)
+$1,791.00 (was $1,991.00) Save 10%Choose an option[Buy now](https://1examprep.com/cart/51347685343289:1)
 
 - Secure checkout at 1 Exam Prep, our fulfillment center
 - Online courses delivered by email after purchase
@@ -22,6 +22,7 @@ $1,791.00 (was $1,991.00) Save 10%[Buy now](https://1examprep.com/cart/464404600
 ## Key takeaways
 
 - West Virginia Master Electrical Contractor, Highlighted & Tabbed Book Package: $1,791.00, down from $1,991.00.
+- 3 options to choose from at checkout; the price updates when you pick one.
 - Online courses arrive by email; books ship from our fulfillment center, 1 Exam Prep.
 - Buying does not grant exam eligibility; NASCLA approves you to test and your state board issues the license.
 

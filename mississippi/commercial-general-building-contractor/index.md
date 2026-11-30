@@ -64,7 +64,7 @@ Mississippi · Commercial GC
 
 Prepare for the Mississippi Law and Business Management examination and the NASCLA Accredited Examination for Commercial General Building Contractors with a complete reference package…
 
-$2,949.00 (was $3,250.00) Save 9% options to $3,809.00
+$2,949.00 (was $3,250.00) Save 9% options to $3,424.00
 [Buy now](https://1examprep.com/cart/46240390512697:1) · [Details](https://passyournasclaexam.com/mississippi/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 Mississippi · Commercial GC

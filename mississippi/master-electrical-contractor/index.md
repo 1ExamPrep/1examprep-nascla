@@ -60,7 +60,7 @@ Mississippi · Master Electrical
 
 Prepare for the NASCLA Accredited Trade Examination for Electrical Contractors with a complete collection of professionally highlighted and tabbed electrical, safety, energy, project-management, and…
 
-$1,695.00 (was $1,895.00) Save 11% options to $1,990.00
+$1,695.00 (was $1,895.00) Save 11% options to $2,065.00
 [Buy now](https://1examprep.com/cart/46277152178233:1) · [Details](https://passyournasclaexam.com/mississippi/master-electrical-contractor/highlighted-and-tabbed-book-package/)
 
 Mississippi · Master Electrical

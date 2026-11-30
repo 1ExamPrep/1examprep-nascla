@@ -25,7 +25,7 @@ Kentucky is not on NASCLA's list for the commercial building exam. It does take 
 
 ### Which NASCLA exams can I prepare for in Kentucky?
 
-Master Electrical Contractor (6 products from $295.00); Journeyman Electrician (4 products from $295.00). Each has its own page with the books, tabbed sets, rentals and online courses for that exam.
+Master Electrical Contractor (7 products from $295.00); Journeyman Electrician (4 products from $295.00). Each has its own page with the books, tabbed sets, rentals and online courses for that exam.
 
 ### How do I schedule my Kentucky exam?
 
@@ -33,12 +33,12 @@ Through the Kentucky licensing board and its testing vendor, not through NASCLA'
 
 ## Key takeaways
 
-- 10 Kentucky products for 2 exams, from $295.00 to $3,305.00.
+- 11 Kentucky products for 2 exams, from $295.00 to $3,305.00.
 - Books ship from our fulfillment center, 1 Exam Prep; online courses arrive by email.
 
 ## Choose your Kentucky exam
 
-[6 PRODUCTS · FROM $295.00
+[7 PRODUCTS · FROM $295.00
 
 ### Kentucky Master Electrical Contractor
 
@@ -236,7 +236,7 @@ Every package is built for the open-book format. Buy now opens secure checkout a
 
 ### Kentucky Master Electrical Contractor packages
 
-[All 6 products →](https://passyournasclaexam.com/kentucky/master-electrical-contractor/)
+[All 7 products →](https://passyournasclaexam.com/kentucky/master-electrical-contractor/)
 
 Kentucky · Master Electrical
 

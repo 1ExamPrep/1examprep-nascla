@@ -258,7 +258,7 @@ Louisiana · Commercial GC
 
 Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with a complete Louisiana reference package featuring highlighted and permanently tabbed books. This…
 
-$2,849.00 (was $3,150.00) Save 10% options to $3,314.00
+$2,849.00 (was $3,150.00) Save 10% options to $3,324.00
 [Buy now](https://1examprep.com/cart/46240369475641:1) · [Details](https://passyournasclaexam.com/louisiana/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 ### Louisiana Master Electrical Contractor packages

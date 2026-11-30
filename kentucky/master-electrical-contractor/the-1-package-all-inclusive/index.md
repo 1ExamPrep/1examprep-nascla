@@ -217,7 +217,7 @@ Online courses are delivered by email after purchase. Books ship from our fulfil
 No. NASCLA approves you to sit the exam and your state board decides on your license. This package gets you ready for the test itself.
 
 ### Other Kentucky Master Electrical options
-[Ultimate Exam Prep Rental Package Master Electrical**$2,905.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/ultimate-exam-prep-rental-package/) · [Books & Courses Rental Package Master Electrical**$2,480.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/books-and-courses-rental-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/exam-book-package/) · [Live Virtual + Self-Study Training Master Electrical**$595.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/live-virtual-plus-self-study-training/) · [Online Exam Prep Course Master Electrical**$295.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/online-exam-prep-course/)
+[Ultimate Exam Prep Rental Package Master Electrical**$2,905.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/ultimate-exam-prep-rental-package/) · [Books & Courses Rental Package Master Electrical**$2,480.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/books-and-courses-rental-package/) · [Highlighted & Tabbed Book Package Master Electrical**$1,890.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/highlighted-and-tabbed-book-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/exam-book-package/) · [Live Virtual + Self-Study Training Master Electrical**$595.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/live-virtual-plus-self-study-training/) · [Online Exam Prep Course Master Electrical**$295.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/online-exam-prep-course/)
 
 ### Other Kentucky exams
 
@@ -237,7 +237,7 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 
 ### Questions
 
-- [Kentucky Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
+- [Kentucky Master Electrical FAQ (29 answers)](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

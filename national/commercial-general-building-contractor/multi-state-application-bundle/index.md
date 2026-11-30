@@ -117,7 +117,7 @@ Online courses are delivered by email after purchase. Books ship from our fulfil
 No. NASCLA approves you to sit the exam and your state board decides on your license. This package gets you ready for the test itself.
 
 ### Other Nationwide Commercial GC options
-[Books & Courses Rental Package Commercial GC**$3,099.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/books-and-courses-rental-package/) · [Highlighted & Tabbed Book Package Commercial GC**$2,699.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/highlighted-and-tabbed-book-package/) · [Complete Book Set Commercial GC**$2,099.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/complete-book-set/) · [Online Exam Prep Course Commercial GC**$395.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/online-exam-prep-course/) · [Exam Flash Cards Commercial GC**$95.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-flash-cards/) · [Exam Pre-Printed Tabs Commercial GC**$189.99**](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-pre-printed-tabs/)
+[Books & Courses Rental Package Commercial GC**$3,099.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/books-and-courses-rental-package/) · [Highlighted & Tabbed Book Package Commercial GC**$2,699.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/highlighted-and-tabbed-book-package/) · [Complete Book Set Commercial GC**$2,099.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/complete-book-set/) · [Online Exam Prep Course Commercial GC**$395.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/online-exam-prep-course/) · [Exam Flash Cards Commercial GC**$95.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-flash-cards/) · [Exam Flash Cards Commercial GC**$175.00**](https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-flash-cards-2/)
 
 ### Other Nationwide exams
 
@@ -140,7 +140,7 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 
 ### Questions
 
-- [Nationwide Commercial GC FAQ (11 answers)](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/)
+- [Nationwide Commercial GC FAQ (18 answers)](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

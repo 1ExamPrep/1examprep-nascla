@@ -22,7 +22,7 @@ $1,695.00 (was $1,885.00) Save 10%Choose an option[Buy now](https://1examprep.co
 ## Key takeaways
 
 - Nationwide Master Electrical Contractor, Highlighted & Tabbed Book Package: $1,695.00, down from $1,885.00.
-- 2 options to choose from at checkout; the price updates when you pick one.
+- 3 options to choose from at checkout; the price updates when you pick one.
 - Online courses arrive by email; books ship from our fulfillment center, 1 Exam Prep.
 - Buying does not grant exam eligibility; NASCLA approves you to test and your state board issues the license.
 
@@ -243,7 +243,7 @@ Online courses are delivered by email after purchase. Books ship from our fulfil
 No. NASCLA approves you to sit the exam and your state board decides on your license. This package gets you ready for the test itself.
 
 ### Other Nationwide Master Electrical options
-[Books & Courses Rental Package Master Electrical**$1,995.00**](https://passyournasclaexam.com/national/master-electrical-contractor/books-and-courses-rental-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-book-package/) · [Online Exam Prep Course Master Electrical**$395.00**](https://passyournasclaexam.com/national/master-electrical-contractor/online-exam-prep-course/) · [Exam Pre-Printed Tabs Master Electrical**$80.99**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-pre-printed-tabs/) · [Exam Flash Cards Master Electrical**$95.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-flash-cards/) · [Exam Pre-Printed Tabs + Highlights Master Electrical**$175.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-pre-printed-tabs-plus-highlights/)
+[Books & Courses Rental Package Master Electrical**$1,995.00**](https://passyournasclaexam.com/national/master-electrical-contractor/books-and-courses-rental-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-book-package/) · [Online Exam Prep Course Master Electrical**$395.00**](https://passyournasclaexam.com/national/master-electrical-contractor/online-exam-prep-course/) · [Exam Pre-Printed Tabs Master Electrical**$80.99**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-pre-printed-tabs/) · [Exam Flash Cards Master Electrical**$95.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-flash-cards/) · [Exam Flash Cards Master Electrical**$125.00**](https://passyournasclaexam.com/national/master-electrical-contractor/exam-flash-cards-2/)
 
 ### Other Nationwide exams
 
@@ -266,7 +266,7 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 
 ### Questions
 
-- [Nationwide Master Electrical FAQ (12 answers)](https://passyournasclaexam.com/faq/national/master-electrical-contractor/)
+- [Nationwide Master Electrical FAQ (17 answers)](https://passyournasclaexam.com/faq/national/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

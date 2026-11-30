@@ -202,7 +202,7 @@ Because the examination is timed, familiarity with the references can help reduc
 Passing NASCLA examination results may be transmitted to participating state agencies through the NASCLA National Examination Database. Each jurisdiction maintains its own licensing requirements, so acceptance of the examination does not create a national electrical contractor or master electrician license.
 
 ### Other Kentucky Master Electrical options
-[The 1 Package: All-Inclusive Master Electrical**$3,305.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/the-1-package-all-inclusive/) · [Ultimate Exam Prep Rental Package Master Electrical**$2,905.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/ultimate-exam-prep-rental-package/) · [Books & Courses Rental Package Master Electrical**$2,480.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/books-and-courses-rental-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/exam-book-package/) · [Live Virtual + Self-Study Training Master Electrical**$595.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/live-virtual-plus-self-study-training/)
+[The 1 Package: All-Inclusive Master Electrical**$3,305.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/the-1-package-all-inclusive/) · [Ultimate Exam Prep Rental Package Master Electrical**$2,905.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/ultimate-exam-prep-rental-package/) · [Books & Courses Rental Package Master Electrical**$2,480.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/books-and-courses-rental-package/) · [Highlighted & Tabbed Book Package Master Electrical**$1,890.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/highlighted-and-tabbed-book-package/) · [Exam Book Package Master Electrical**$1,195.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/exam-book-package/) · [Live Virtual + Self-Study Training Master Electrical**$595.00**](https://passyournasclaexam.com/kentucky/master-electrical-contractor/live-virtual-plus-self-study-training/)
 
 ### Other Kentucky exams
 
@@ -222,7 +222,7 @@ Passing NASCLA examination results may be transmitted to participating state age
 
 ### Questions
 
-- [Kentucky Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
+- [Kentucky Master Electrical FAQ (29 answers)](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

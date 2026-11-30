@@ -25,7 +25,7 @@ Yes. Tennessee accepts the NASCLA Accredited Examination for Commercial General 
 
 ### Which NASCLA exams can I prepare for in Tennessee?
 
-Commercial General Building Contractor (8 products from $199.99); Master Electrical Contractor (6 products from $395.00); Journeyman Electrician (5 products from $295.00); Business and Law (4 products from $124.99). Each has its own page with the books, tabbed sets, rentals and online courses for that exam.
+Commercial General Building Contractor (9 products from $0.00); Master Electrical Contractor (7 products from $0.00); Journeyman Electrician (6 products from $0.00); Business and Law (4 products from $124.99). Each has its own page with the books, tabbed sets, rentals and online courses for that exam.
 
 ### How do I register for the NASCLA exam?
 
@@ -33,23 +33,23 @@ Apply through NASCLA at ned.nascla.org. You must be pre-approved before you can 
 
 ## Key takeaways
 
-- 23 Tennessee products for 4 exams, from $124.99 to $4,529.00.
+- 26 Tennessee products for 4 exams, from $0.00 to $4,529.00.
 - Tennessee accepts the NASCLA commercial building exam in place of its state trade exam; the board's other requirements still apply.
 - Books ship from our fulfillment center, 1 Exam Prep; online courses arrive by email.
 
 ## Choose your Tennessee exam
 
-[8 PRODUCTS · FROM $199.99
+[9 PRODUCTS · FROM $0.00
 
 ### Tennessee Commercial General Building Contractor
 
 Book packages, highlighted and tabbed sets, rentals and the online course for the NASCLA commercial exam.
-See Commercial GC packages →](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [6 PRODUCTS · FROM $395.00
+See Commercial GC packages →](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) · [7 PRODUCTS · FROM $0.00
 
 ### Tennessee Master Electrical Contractor
 
 Reference books, tabbed sets, rentals and online prep for the NASCLA electrical contractor exam.
-See Master Electrical packages →](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [5 PRODUCTS · FROM $295.00
+See Master Electrical packages →](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) · [6 PRODUCTS · FROM $0.00
 
 ### Tennessee Journeyman Electrician
 
@@ -238,9 +238,9 @@ Facts on this page come from these official sources, checked November 30, 2026. 
 
 ### Tennessee exam prep
 
-- [Commercial General Building Contractor](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) from $199.99
-- [Master Electrical Contractor](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) from $395.00
-- [Journeyman Electrician](https://passyournasclaexam.com/tennessee/journeyman-electrician/) from $295.00
+- [Commercial General Building Contractor](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/) from $0.00
+- [Master Electrical Contractor](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) from $0.00
+- [Journeyman Electrician](https://passyournasclaexam.com/tennessee/journeyman-electrician/) from $0.00
 - [Business and Law](https://passyournasclaexam.com/tennessee/business-and-law/) from $124.99
 
 Shop Tennessee
@@ -251,7 +251,7 @@ Every package is built for the open-book format. Buy now opens secure checkout a
 
 ### Tennessee Commercial General Building Contractor packages
 
-[All 8 products →](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/)
+[All 9 products →](https://passyournasclaexam.com/tennessee/commercial-general-building-contractor/)
 
 Tennessee · Commercial GC
 
@@ -282,7 +282,7 @@ $2,199.00 (was $2,305.00) Save 5%
 
 ### Tennessee Master Electrical Contractor packages
 
-[All 6 products →](https://passyournasclaexam.com/tennessee/master-electrical-contractor/)
+[All 7 products →](https://passyournasclaexam.com/tennessee/master-electrical-contractor/)
 
 Tennessee · Master Electrical
 
@@ -308,12 +308,12 @@ Tennessee · Master Electrical
 
 The is designed for electrical professionals preparing for the NASCLA Accredited Trade Examination for Electrical Contractors while using organized, exam-focused reference materials. This package…
 
-$1,695.00 (was $1,895.00) Save 11% options to $1,990.00
+$1,695.00 (was $1,895.00) Save 11% options to $2,065.00
 [Buy now](https://1examprep.com/cart/46364128444473:1) · [Details](https://passyournasclaexam.com/tennessee/master-electrical-contractor/highlighted-and-tabbed-book-package/)
 
 ### Tennessee Journeyman Electrician packages
 
-[All 5 products →](https://passyournasclaexam.com/tennessee/journeyman-electrician/)
+[All 6 products →](https://passyournasclaexam.com/tennessee/journeyman-electrician/)
 
 Tennessee · Journeyman
 
@@ -361,7 +361,7 @@ Tennessee · Business & Law
 
 Prepare for your Tennessee contractor licensing examination with the . This essential contractor examination preparation package combines the NASCLA Tennessee 4th Edition reference manual…
 
-$149.99 (was $199.99) Save 25% options to $309.99
+$149.99 (was $199.99) Save 25% options to $319.99
 [Buy now](https://1examprep.com/cart/50946175336505:1) · [Details](https://passyournasclaexam.com/tennessee/business-and-law/business-and-law-guide-plus-tabs-4th-ed/)
 
 Tennessee · Business & Law
@@ -370,7 +370,7 @@ Tennessee · Business & Law
 
 Prepare for your Tennessee contractor licensing examination with the . This professionally prepared reference book combines essential contractor business and law information with highlighted…
 
-$264.99 (was $325.00) Save 18% options to $459.99
+$264.99 (was $325.00) Save 18% options to $469.99
 [Buy now](https://1examprep.com/cart/50946179924025:1) · [Details](https://passyournasclaexam.com/tennessee/business-and-law/business-and-law-guide-highlighted-and-tabbed-4th-ed/)
 
 Tennessee licensing

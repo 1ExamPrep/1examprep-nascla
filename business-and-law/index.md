@@ -3,7 +3,7 @@ title: NASCLA Business and Law Exam Prep
 url: https://passyournasclaexam.com/business-and-law/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: Most states pair the trade exam with a business and law exam, usually written from NASCLA's Contractor's. 140 products across 20 states, from $19.95.
+description: Most states pair the trade exam with a business and law exam, usually written from NASCLA's Contractor's. 141 products across 20 states, from $19.95.
 ---
 
 [Home](https://passyournasclaexam.com/) Business and Law
@@ -16,7 +16,7 @@ Most states pair the trade exam with a business and law exam, usually written fr
 
 ## Key takeaways
 
-- 140 products for this exam across 20 states plus nationwide editions, from $19.95 to $399.99.
+- 141 products for this exam across 20 states plus nationwide editions, from $19.95 to $399.99.
 - Each state has its own edition of the guide; use the one your state names.
 - Tabbed and highlighted copies are cleared for open-book use in most states, but confirm with your candidate bulletin.
 - Pair it with your trade exam package from the same state page.
@@ -81,6 +81,8 @@ $399.99 (was $460.00) Save 13%
 [Business & Law Guide Tabs (14th Ed.)](https://passyournasclaexam.com/national/business-and-law/business-and-law-guide-tabs-14th-ed/) Nationwide · Business & Law $19.95[Buy now](https://1examprep.com/cart/42478806859833:1)
 
 [Business & Law Flash Cards](https://passyournasclaexam.com/national/business-and-law/business-and-law-flash-cards/) Nationwide · Business & Law $55.00[Buy now](https://1examprep.com/cart/45276341633081:1)
+
+[Business & Law Flash Cards](https://passyournasclaexam.com/national/business-and-law/business-and-law-flash-cards-2/) Nationwide · Business & Law $95.00[Buy now](https://1examprep.com/cart/51346532401209:1)
 
 [Business & Law Guide (14th Ed.)](https://passyournasclaexam.com/national/business-and-law/business-and-law-guide-14th-ed/) Nationwide · Business & Law $124.99[Buy now](https://1examprep.com/cart/31870420320313:1)
 

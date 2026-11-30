@@ -13,7 +13,7 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # Nevada NASCLA Commercial General Building Contractor Exam Complete Book Set - Highlighted & Tabbed
 
-$2,849.00 (was $3,250.00) Save 12%[Buy now](https://1examprep.com/cart/45340345073721:1)
+$2,849.00 (was $3,250.00) Save 12%Choose an option[Buy now](https://1examprep.com/cart/51347318079545:1)
 
 - Secure checkout at 1 Exam Prep, our fulfillment center
 - Online courses delivered by email after purchase
@@ -22,6 +22,7 @@ $2,849.00 (was $3,250.00) Save 12%[Buy now](https://1examprep.com/cart/453403450
 ## Key takeaways
 
 - Nevada Commercial General Building Contractor, Highlighted & Tabbed Book Package: $2,849.00, down from $3,250.00.
+- 3 options to choose from at checkout; the price updates when you pick one.
 - Online courses arrive by email; books ship from our fulfillment center, 1 Exam Prep.
 - Buying does not grant exam eligibility; NASCLA approves you to test and your state board issues the license.
 

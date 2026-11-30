@@ -274,7 +274,7 @@ Florida · Commercial GC
 
 Prepare for the Florida Business and Finance examination and the NASCLA Accredited Examination for Commercial General Building Contractors with a complete set of highlighted…
 
-$3,366.00 (was $3,560.00) Save 5% options to $3,831.00
+$3,366.00 (was $3,560.00) Save 5% options to $3,841.00
 [Buy now](https://1examprep.com/cart/46240328548409:1) · [Details](https://passyournasclaexam.com/florida/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 ### Florida Residential Electrical Contractor packages

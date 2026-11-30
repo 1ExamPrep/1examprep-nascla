@@ -259,7 +259,7 @@ Arizona · Commercial GC
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/online-exam-prep-course/)
 
-Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with an online exam prep course built around the knowledge areas, reference materials,…
+Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with online exam preparation from 1 Exam Prep. Designed for general contractors, qualifying…
 
 $395.00 (was $495.00) Save 20% options to $695.00
 [Buy now](https://1examprep.com/cart/45333790654521:1) · [Details](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/online-exam-prep-course/)
@@ -279,7 +279,7 @@ Arizona · Commercial GC
 
 The is designed for contractor candidates preparing for the NASCLA Accredited Examination for Commercial General Building Contractors with the full supplied reference set organized…
 
-$2,849.00 (was $3,050.00) Save 7% options to $3,214.00
+$2,849.00 (was $3,050.00) Save 7% options to $3,224.00
 [Buy now](https://1examprep.com/cart/46138369638457:1) · [Details](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/highlighted-and-tabbed-book-package/)
 
 ### Arizona Master Electrical Contractor packages
@@ -299,7 +299,7 @@ Arizona · Master Electrical
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/arizona/master-electrical-contractor/online-exam-prep-course/)
 
-The course is designed for candidates preparing for the NASCLA electrical contractor trade exam accepted for Arizona electrical contractor licensing pathways. This online course…
+Prepare for the Arizona NASCLA Accredited Trade Examination for Electrical Contractors (C-11) (CR-11) with online exam preparation from 1 Exam Prep. Designed for electrical…
 
 $295.00 (was $395.00) Save 25%
 [Buy now](https://1examprep.com/cart/45813486288953:1) · [Details](https://passyournasclaexam.com/arizona/master-electrical-contractor/online-exam-prep-course/)
@@ -330,7 +330,7 @@ Arizona · Residential Electrical
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/arizona/residential-electrical-contractor/online-exam-prep-course/)
 
-The course is designed for candidates preparing for the NASCLA residential electrical contractor trade exam accepted for Arizona R-11 electrical licensing. This online course…
+Prepare for the Arizona NASCLA Accredited Trade Examination for Residential Electrical Contractors (R-11) with online exam preparation from 1 Exam Prep. Designed for residential…
 
 $295.00 (was $395.00) Save 25%
 [Buy now](https://1examprep.com/cart/45813487861817:1) · [Details](https://passyournasclaexam.com/arizona/residential-electrical-contractor/online-exam-prep-course/)

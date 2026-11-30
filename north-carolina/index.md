@@ -25,7 +25,7 @@ Yes. North Carolina accepts the NASCLA Accredited Examination for Commercial Gen
 
 ### Which NASCLA exams can I prepare for in North Carolina?
 
-Commercial General Building Contractor (9 products from $0.00); Master Electrical Contractor (8 products from $0.00); Residential Electrical Contractor (7 products from $0.00); Business and Law (11 products from $24.95). Each has its own page with the books, tabbed sets, rentals and online courses for that exam.
+Commercial General Building Contractor (9 products from $0.00); Master Electrical Contractor (8 products from $0.00); Residential Electrical Contractor (6 products from $295.00); Business and Law (11 products from $24.95). Each has its own page with the books, tabbed sets, rentals and online courses for that exam.
 
 ### How do I register for the NASCLA exam?
 
@@ -33,7 +33,7 @@ Apply through NASCLA at ned.nascla.org. You must be pre-approved before you can 
 
 ## Key takeaways
 
-- 35 North Carolina products for 4 exams, from $0.00 to $4,799.00.
+- 34 North Carolina products for 4 exams, from $0.00 to $4,799.00.
 - North Carolina accepts the NASCLA commercial building exam in place of its state trade exam; the board's other requirements still apply.
 - Books ship from our fulfillment center, 1 Exam Prep; online courses arrive by email.
 
@@ -49,7 +49,7 @@ See Commercial GC packages →](https://passyournasclaexam.com/north-carolina/co
 ### North Carolina Master Electrical Contractor
 
 Reference books, tabbed sets, rentals and online prep for the NASCLA electrical contractor exam.
-See Master Electrical packages →](https://passyournasclaexam.com/north-carolina/master-electrical-contractor/) · [7 PRODUCTS · FROM $0.00
+See Master Electrical packages →](https://passyournasclaexam.com/north-carolina/master-electrical-contractor/) · [6 PRODUCTS · FROM $295.00
 
 ### North Carolina Residential Electrical Contractor
 
@@ -238,7 +238,7 @@ Facts on this page come from these official sources, checked November 30, 2026. 
 
 - [Commercial General Building Contractor](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/) from $0.00
 - [Master Electrical Contractor](https://passyournasclaexam.com/north-carolina/master-electrical-contractor/) from $0.00
-- [Residential Electrical Contractor](https://passyournasclaexam.com/north-carolina/residential-electrical-contractor/) from $0.00
+- [Residential Electrical Contractor](https://passyournasclaexam.com/north-carolina/residential-electrical-contractor/) from $295.00
 - [Business and Law](https://passyournasclaexam.com/north-carolina/business-and-law/) from $24.95
 
 Shop North Carolina
@@ -311,7 +311,7 @@ $1,195.00 (was $1,295.00) Save 8%
 
 ### North Carolina Residential Electrical Contractor packages
 
-[All 7 products →](https://passyournasclaexam.com/north-carolina/residential-electrical-contractor/)
+[All 6 products →](https://passyournasclaexam.com/north-carolina/residential-electrical-contractor/)
 
 North Carolina · Residential Electrical
 

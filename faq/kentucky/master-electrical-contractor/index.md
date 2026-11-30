@@ -3,7 +3,7 @@ title: Kentucky NASCLA Master Electrical FAQ
 url: https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/
 updated: 2026-11-30
 site: Pass Your NASCLA Exam Prep
-description: 25 answers about the Kentucky master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
+description: 29 answers about the Kentucky master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Kentucky Master Electrical
@@ -11,14 +11,14 @@ Updated November 30, 2026 · prices checked against the 1 Exam Prep store
 
 # Kentucky Master Electrical Contractor exam: frequently asked questions
 
-25 answers about the Kentucky master electrical contractor exam and license, compiled from our product descriptions for this exam.
+29 answers about the Kentucky master electrical contractor exam and license, compiled from our product descriptions for this exam.
 
-The exam 16Licensing 6More questions 3
+The exam 20Licensing 6More questions 3
 
 ## Key takeaways
 
-- 25 answers about the Kentucky master electrical contractor exam and license, compiled from our product descriptions.
-- 6 Kentucky master electrical contractor prep products, from $295.00 to $3,305.00.
+- 29 answers about the Kentucky master electrical contractor exam and license, compiled from our product descriptions.
+- 7 Kentucky master electrical contractor prep products, from $295.00 to $3,305.00.
 - Packages are listed state by state, because each board names its own references and rules.
 - Books ship from our fulfillment center, 1 Exam Prep; online courses arrive by email.
 
@@ -44,13 +44,33 @@ Highlighted and tabbed references provide an organized way to study large techni
 
 The examination contains 100 scored questions covering technical electrical knowledge, Code requirements, safety, theory, project management, equipment, wiring methods, and related subjects.
 
-### What score is required to pass the NASCLA Electrical Contractor exam?
+### What is the passing score for the NASCLA Electrical Contractor exam?
 
-The current examination information requires candidates to answer 75 of the 100 scored questions correctly.
+The current NASCLA examination information lists a minimum passing score of 70 for the Electrical Contractor examination.
 
 ### How much time is allowed for the NASCLA electrical exam?
 
 Candidates are allowed 270 minutes, or four hours and thirty minutes, to complete the NASCLA Accredited Trade Examination for Electrical Contractors.
+
+### Can the NASCLA exam books be highlighted and tabbed?
+
+NASCLA permits approved references to be highlighted, underlined, and permanently indexed. Temporary tabs such as removable notes are not permitted.
+
+### How long should I allow for a highlighted and tabbed book package order?
+
+Please allow up to 15 business days for tabbed and highlighted book package orders.
+
+### Why choose highlighted and tabbed books for the NASCLA exam?
+
+Highlighted and tabbed references provide a more organized setup for study and open-book navigation. Permanent tabs can help candidates reach major sections more efficiently, while highlighting makes important material easier to recognize during technical review and reference practice.
+
+### What score is required to pass the NASCLA Electrical Contractor exam?
+
+The current examination information requires candidates to answer 75 of the 100 scored questions correctly.
+
+### How much time is allowed for the NASCLA electrical examination?
+
+Candidates are allowed 270 minutes, or four hours and thirty minutes, to complete the examination.
 
 ### Does passing the NASCLA exam automatically give me a Kentucky license?
 
@@ -71,10 +91,6 @@ Kentucky electrical licensing examinations are based on the 2023 National Electr
 ### Why is reference navigation important for the NASCLA electrical exam?
 
 The examination is open book, but the references contain extensive technical information. Practicing navigation can help candidates identify the appropriate reference and locate applicable information more efficiently during timed preparation.
-
-### What is the passing score for the NASCLA Electrical Contractor exam?
-
-The current NASCLA examination information lists a minimum passing score of 70 for the Electrical Contractor examination.
 
 ### Who administers the NASCLA examination?
 
@@ -150,7 +166,7 @@ Live instruction provides structured technical review, while self-study gives ca
 
 ### Questions
 
-- [Kentucky Master Electrical FAQ (25 answers)](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
+- [Kentucky Master Electrical FAQ (29 answers)](https://passyournasclaexam.com/faq/kentucky/master-electrical-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

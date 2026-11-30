@@ -660,7 +660,8 @@ def product_page(p, sibs):
         extra_lds.append(clean({"@context": "https://schema.org", "@type": "Course", "name": p["title"], "description": trim_desc(p["desc"], 300), "url": absurl(path),
                                 "provider": {"@type": "Organization", "name": FUL["name"], "sameAs": FUL["url"]}, "educationalCredentialAwarded": None,
                                 "about": "NASCLA %s exam" % E["name"], "teaches": "Preparation for the %s NASCLA %s exam" % (nm if p["state"] else "", E["name"]),
-                                "offers": [{"@type": "Offer", "category": "Paid", "price": v["price"], "priceCurrency": "USD", "url": absurl(path)} for v in p["variants"]],
+                                "offers": [{"@type": "Offer", "category": "Paid", "price": v["price"], "priceCurrency": "USD", "url": absurl(path),
+                                            **schemakit.delivery_fields(p["title"] + " " + v["title"], p.get("productType", ""))} for v in p["variants"]],
                                 "hasCourseInstance": [{"@type": "CourseInstance", "courseMode": "Online" if p["kind"] != "live-training" else "Blended", "courseWorkload": None}]}))
     body = ('<section class="phead" style="padding-bottom:12px"><div class="wrap">%s</div></section><section><div class="wrap"><div class="prod">'
             '<div class="gallery"><div class="main"><img src="%s" alt="%s" fetchpriority="high"></div>%s</div>'

@@ -1,13 +1,13 @@
 ---
 title: Tennessee NASCLA Journeyman Electrician Exam Prep
 url: https://passyournasclaexam.com/tennessee/journeyman-electrician/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your NASCLA Exam Prep
 description: Tennessee journeyman electrician exam prep: 6 products from $0.00 to $1,795.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Tennessee](https://passyournasclaexam.com/tennessee/) Journeyman Electrician
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 # Tennessee Journeyman Electrician Exam Prep
 

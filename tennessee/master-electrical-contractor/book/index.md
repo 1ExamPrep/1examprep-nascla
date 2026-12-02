@@ -1,13 +1,13 @@
 ---
 title: Tennessee Book | NASCLA Master Electrical
 url: https://passyournasclaexam.com/tennessee/master-electrical-contractor/book/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Master Electrical Contractor examination with the from 1 Exam Prep. Discover a more interactive way to study electrical theory.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Tennessee](https://passyournasclaexam.com/tennessee/) · [Master Electrical Contractor](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) Book
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 [Tennessee](https://passyournasclaexam.com/tennessee/) · [Master Electrical](https://passyournasclaexam.com/tennessee/master-electrical-contractor/)
 

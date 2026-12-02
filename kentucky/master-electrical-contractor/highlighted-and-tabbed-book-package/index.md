@@ -1,13 +1,13 @@
 ---
 title: Kentucky Master Electrical Highlighted & Tabbed Book Package
 url: https://passyournasclaexam.com/kentucky/master-electrical-contractor/highlighted-and-tabbed-book-package/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Trade Examination for Electrical Contractors with a professionally organized reference-book package designed to support.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Kentucky](https://passyournasclaexam.com/kentucky/) · [Master Electrical Contractor](https://passyournasclaexam.com/kentucky/master-electrical-contractor/) Highlighted & Tabbed Book Package
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 [Kentucky](https://passyournasclaexam.com/kentucky/) · [Master Electrical](https://passyournasclaexam.com/kentucky/master-electrical-contractor/)
 

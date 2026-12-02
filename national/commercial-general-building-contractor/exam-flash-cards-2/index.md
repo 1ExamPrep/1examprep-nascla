@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam Flash Cards | NASCLA Commercial GC (Option 2)
 url: https://passyournasclaexam.com/national/commercial-general-building-contractor/exam-flash-cards-2/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your NASCLA Exam Prep
 description: Take the next step toward becoming a licensed General Contractor with the from 1 Exam Prep. This comprehensive flash card study package includes 500 NASCLA.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Commercial General Building Contractor](https://passyournasclaexam.com/national/commercial-general-building-contractor/) Exam Flash Cards
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Commercial GC](https://passyournasclaexam.com/national/commercial-general-building-contractor/)
 

@@ -1,13 +1,13 @@
 ---
 title: Louisiana Online Exam Prep Course | NASCLA Commercial GC
 url: https://passyournasclaexam.com/louisiana/commercial-general-building-contractor/online-exam-prep-course/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the Louisiana NASCLA Commercial General Building Contractor Exam with online exam preparation from 1 Exam Prep. Designed for commercial general.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Louisiana](https://passyournasclaexam.com/louisiana/) · [Commercial General Building Contractor](https://passyournasclaexam.com/louisiana/commercial-general-building-contractor/) Online Exam Prep Course
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 [Louisiana](https://passyournasclaexam.com/louisiana/) · [Commercial GC](https://passyournasclaexam.com/louisiana/commercial-general-building-contractor/)
 

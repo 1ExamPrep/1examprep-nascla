@@ -1,13 +1,13 @@
 ---
 title: Arizona Complete Book Set | NASCLA Commercial GC
 url: https://passyournasclaexam.com/arizona/commercial-general-building-contractor/complete-book-set/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your NASCLA Exam Prep
 description: The Arizona NASCLA for Commercial General Building Contractors Complete Book Set is built for contractor candidates preparing for the NASCLA Accredited.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Arizona](https://passyournasclaexam.com/arizona/) · [Commercial General Building Contractor](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/) Complete Book Set
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 [Arizona](https://passyournasclaexam.com/arizona/) · [Commercial GC](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/)
 

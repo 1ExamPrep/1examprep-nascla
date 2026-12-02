@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam Prep Blog
 url: https://passyournasclaexam.com/blog/
-updated: 2026-11-30
+updated: 2026-12-02
 site: Pass Your NASCLA Exam Prep
 description: Study plans, licensing steps and exam strategy for NASCLA commercial, electrical and business and law exams.
 ---
 
 [Home](https://passyournasclaexam.com/) Blog
-Updated November 30, 2026 · prices checked against the 1 Exam Prep store
+Updated December 2, 2026 · prices checked against the 1 Exam Prep store
 
 # The NASCLA Exam Prep Blog
 
@@ -17,12 +17,20 @@ Study plans for open-book NASCLA exams, state licensing steps, business and law 
 
 ## Key takeaways
 
-- 4 posts on NASCLA study plans, state licensing steps and the business and law exam.
+- 5 posts on NASCLA study plans, state licensing steps and the business and law exam.
 - The NASCLA commercial exam is 115 scored questions in 330 minutes, open book, with 70% to pass.
 - Prep for 29 states plus nationwide editions is on the exam and state pages.
 - Every Buy now button opens secure checkout at our fulfillment center, 1 Exam Prep.
 
 [
+What Topics Are Covered in the NASCLA Contractor Test for Ge
+
+December 2, 2026 9 min read
+
+## What Topics Are Covered in the NASCLA Contractor Test for Georgia? A Step-by-Step Study Guide
+
+The Georgia NASCLA contractor exam covers a broad range of detailed topics that test your readiness to work legally and competently as a commercial general contractor in the state. The exam challenges candidates on core construction knowledge, including project procurement, site work, concrete and m
+](https://passyournasclaexam.com/blog/nascla-contractor-test-topics-georgia/) · [
 
 November 26, 2026 10 min read
 

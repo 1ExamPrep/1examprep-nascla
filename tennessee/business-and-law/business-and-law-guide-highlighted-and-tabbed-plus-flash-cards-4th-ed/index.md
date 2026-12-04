@@ -1,13 +1,13 @@
 ---
 title: Tennessee B&L Guide H&T + Flash Cards (4th Ed.)
 url: https://passyournasclaexam.com/tennessee/business-and-law/business-and-law-guide-highlighted-and-tabbed-plus-flash-cards-4th-ed/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your NASCLA Exam Prep
 description: Prepare for your Tennessee contractor licensing examination with the . This comprehensive study bundle combines a professionally highlighted and tabbed.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Tennessee](https://passyournasclaexam.com/tennessee/) · [Business and Law](https://passyournasclaexam.com/tennessee/business-and-law/) Business & Law Guide Highlighted & Tabbed + Flash Cards (4th Ed.)
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 [Tennessee](https://passyournasclaexam.com/tennessee/) · [Business & Law](https://passyournasclaexam.com/tennessee/business-and-law/)
 

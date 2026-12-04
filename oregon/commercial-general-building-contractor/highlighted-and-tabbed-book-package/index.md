@@ -1,13 +1,13 @@
 ---
 title: Oregon Commercial GC Highlighted & Tabbed Book Package
 url: https://passyournasclaexam.com/oregon/commercial-general-building-contractor/highlighted-and-tabbed-book-package/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors and the Oregon contractor licensing process with a complete.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Oregon](https://passyournasclaexam.com/oregon/) · [Commercial General Building Contractor](https://passyournasclaexam.com/oregon/commercial-general-building-contractor/) Highlighted & Tabbed Book Package
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 [Oregon](https://passyournasclaexam.com/oregon/) · [Commercial GC](https://passyournasclaexam.com/oregon/commercial-general-building-contractor/)
 

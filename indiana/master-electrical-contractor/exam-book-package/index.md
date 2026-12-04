@@ -1,13 +1,13 @@
 ---
 title: Indiana Exam Book Package | NASCLA Master Electrical
 url: https://passyournasclaexam.com/indiana/master-electrical-contractor/exam-book-package/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Trade Examination for Electrical Contractors with a comprehensive reference-book package built around electrical code.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Indiana](https://passyournasclaexam.com/indiana/) · [Master Electrical Contractor](https://passyournasclaexam.com/indiana/master-electrical-contractor/) Exam Book Package
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 [Indiana](https://passyournasclaexam.com/indiana/) · [Master Electrical](https://passyournasclaexam.com/indiana/master-electrical-contractor/)
 

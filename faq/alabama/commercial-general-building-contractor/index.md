@@ -1,13 +1,13 @@
 ---
 title: Alabama NASCLA Commercial GC FAQ
 url: https://passyournasclaexam.com/faq/alabama/commercial-general-building-contractor/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your NASCLA Exam Prep
 description: 17 answers about the Alabama commercial general building contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Alabama Commercial GC
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 # Alabama Commercial General Building Contractor exam: frequently asked questions
 

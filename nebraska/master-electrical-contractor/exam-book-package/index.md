@@ -1,13 +1,13 @@
 ---
 title: Nebraska Exam Book Package | NASCLA Master Electrical
 url: https://passyournasclaexam.com/nebraska/master-electrical-contractor/exam-book-package/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Trade Examination for Electrical Contractors with a comprehensive reference-book package built around the electrical code.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nebraska](https://passyournasclaexam.com/nebraska/) · [Master Electrical Contractor](https://passyournasclaexam.com/nebraska/master-electrical-contractor/) Exam Book Package
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 [Nebraska](https://passyournasclaexam.com/nebraska/) · [Master Electrical](https://passyournasclaexam.com/nebraska/master-electrical-contractor/)
 

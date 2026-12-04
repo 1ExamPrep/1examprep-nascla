@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam Prep Blog
 url: https://passyournasclaexam.com/blog/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your NASCLA Exam Prep
 description: Study plans, licensing steps and exam strategy for NASCLA commercial, electrical and business and law exams.
 ---
 
 [Home](https://passyournasclaexam.com/) Blog
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 # The NASCLA Exam Prep Blog
 
@@ -17,12 +17,20 @@ Study plans for open-book NASCLA exams, state licensing steps, business and law 
 
 ## Key takeaways
 
-- 5 posts on NASCLA study plans, state licensing steps and the business and law exam.
+- 6 posts on NASCLA study plans, state licensing steps and the business and law exam.
 - The NASCLA commercial exam is 115 scored questions in 330 minutes, open book, with 70% to pass.
 - Prep for 29 states plus nationwide editions is on the exam and state pages.
 - Every Buy now button opens secure checkout at our fulfillment center, 1 Exam Prep.
 
 [
+How to Choose and Use NASCLA Study Materials to Pass Your Co
+
+December 4, 2026 10 min read
+
+## How to Choose and Use NASCLA Study Materials to Pass Your Contractor Exam
+
+Passing your NASCLA contractor or electrical exam starts with picking the right study materials. NASCLA exams allow open books, but only specific, approved references. That means using the official code books, business and law guides, and other materials your state authorizes. Many candidates find t
+](https://passyournasclaexam.com/blog/choose-use-nascla-study-materials/) · [
 What Topics Are Covered in the NASCLA Contractor Test for Ge
 
 December 2, 2026 9 min read

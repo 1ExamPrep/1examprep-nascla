@@ -1,13 +1,13 @@
 ---
 title: Georgia NASCLA Commercial GC FAQ
 url: https://passyournasclaexam.com/faq/georgia/commercial-general-building-contractor/
-updated: 2026-12-02
+updated: 2026-12-04
 site: Pass Your NASCLA Exam Prep
 description: 39 answers about the Georgia commercial general building contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Georgia Commercial GC
-Updated December 2, 2026 · prices checked against the 1 Exam Prep store
+Updated December 4, 2026 · prices checked against the 1 Exam Prep store
 
 # Georgia Commercial General Building Contractor exam: frequently asked questions
 

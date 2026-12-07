@@ -1,9 +1,9 @@
 ---
-title: NASCLA Exam FAQ: 1153 Answers
+title: NASCLA Exam FAQ: 1151 Answers
 url: https://passyournasclaexam.com/faq/
 updated: 2026-12-07
 site: Pass Your NASCLA Exam Prep
-description: 1153 answers about NASCLA exams: the commercial exam format, which states accept it, licensing, open-book study and ordering, plus state-specific answers.
+description: 1151 answers about NASCLA exams: the commercial exam format, which states accept it, licensing, open-book study and ordering, plus state-specific answers.
 ---
 
 [Home](https://passyournasclaexam.com/) FAQ
@@ -11,13 +11,13 @@ Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 # NASCLA exam FAQ
 
-1153 answers about NASCLA exams: what NASCLA is, the commercial exam, licensing, studying and ordering, plus 1131 state-specific answers.
+1151 answers about NASCLA exams: what NASCLA is, the commercial exam, licensing, studying and ordering, plus 1129 state-specific answers.
 
-About NASCLA 5The commercial exam 5Licensing 4Studying 5Ordering 3State by state 1131
+About NASCLA 5The commercial exam 5Licensing 4Studying 5Ordering 3State by state 1129
 
 ## Key takeaways
 
-- 1153 answers in all: 22 about NASCLA exams in general and 1131 for individual states and exams.
+- 1151 answers in all: 22 about NASCLA exams in general and 1129 for individual states and exams.
 - The NASCLA commercial exam is 115 scored questions in 330 minutes, open book, with 70% to pass.
 - Accepted in 16 states and the U.S. Virgin Islands: Alabama, Arizona, Arkansas, Florida, Georgia, Louisiana, Mississippi, Nevada, New Mexico, North Carolina, Oregon, South Carolina, Tennessee, Utah, Virginia, West Virginia.
 - Most states that accept NASCLA still require their own business and law exam.
@@ -145,7 +145,7 @@ Answers for each state and exam, taken from our product descriptions: who issues
 - [Ohio](https://passyournasclaexam.com/faq/ohio/business-and-law/) [Business & Law 9](https://passyournasclaexam.com/faq/ohio/business-and-law/)
 - [Oklahoma](https://passyournasclaexam.com/faq/oklahoma/business-and-law/) [Business & Law 12](https://passyournasclaexam.com/faq/oklahoma/business-and-law/)
 - [Oregon](https://passyournasclaexam.com/faq/oregon/commercial-general-building-contractor/) [Commercial GC 9](https://passyournasclaexam.com/faq/oregon/commercial-general-building-contractor/) · [Business & Law 22](https://passyournasclaexam.com/faq/oregon/business-and-law/)
-- [South Carolina](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/) [Commercial GC 10](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/) · [Business & Law 28](https://passyournasclaexam.com/faq/south-carolina/business-and-law/)
+- [South Carolina](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/) [Commercial GC 8](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/) · [Business & Law 28](https://passyournasclaexam.com/faq/south-carolina/business-and-law/)
 - [Tennessee](https://passyournasclaexam.com/faq/tennessee/commercial-general-building-contractor/) [Commercial GC 20](https://passyournasclaexam.com/faq/tennessee/commercial-general-building-contractor/) · [Master Electrical 25](https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/) · [Journeyman 13](https://passyournasclaexam.com/faq/tennessee/journeyman-electrician/) · [Business & Law 16](https://passyournasclaexam.com/faq/tennessee/business-and-law/)
 - [Utah](https://passyournasclaexam.com/faq/utah/commercial-general-building-contractor/) [Commercial GC 21](https://passyournasclaexam.com/faq/utah/commercial-general-building-contractor/) · [Business & Law 13](https://passyournasclaexam.com/faq/utah/business-and-law/)
 - [Virginia](https://passyournasclaexam.com/faq/virginia/commercial-general-building-contractor/) [Commercial GC 21](https://passyournasclaexam.com/faq/virginia/commercial-general-building-contractor/) · [Master Electrical 31](https://passyournasclaexam.com/faq/virginia/master-electrical-contractor/) · [Business & Law 18](https://passyournasclaexam.com/faq/virginia/business-and-law/)

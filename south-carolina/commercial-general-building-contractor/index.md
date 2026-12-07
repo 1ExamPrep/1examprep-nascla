@@ -44,7 +44,7 @@ South Carolina · Commercial GC
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/online-exam-prep-course/)
 
-Prepare for the South Carolina NASCLA Commercial General Building Contractor exam with an online exam prep course built around organized study, commercial construction review,…
+sc-exam{--navy:#0c214e;--red:#df1529;--line:#dce3eb;--muted:#526174;--light:#f4f7fa;font-family:inherit;color:#233247;font-size:16px;line-height:1.7;max-width:1400px;margin:0 auto;overflow-wrap:anywhere} .sc-exam *{box-sizing:border-box} .sc-exam h2,.sc-exam h3,.sc-exam h4{color:var(--navy);line-height:1.3;margin:0 0 16px;font-weight:700;text-transform:none;letter-spacing:normal} .sc-exam h2{font-size:clamp(24px,3vw,32px)} .sc-exam h3{font-size:21px} .sc-exam p{margin:0 0 16px} .sc-exam section{margin:36px 0} .sc-exam a{color:var(--navy);text-decoration:underline;text-underline-offset:3px} .sc-exam…
 
 $395.00 (was $495.00) Save 20% options to $695.00
 [Buy now](https://1examprep.com/cart/44193748254777:1) · [Details](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/online-exam-prep-course/)
@@ -116,7 +116,7 @@ No. The NASCLA examination satisfies an accepted technical examination component
 
 ### Does South Carolina Require a Business Management and Law Exam?
 
-Yes. South Carolina requires individuals to pass the South Carolina Business Management and Law for Commercial Contractors Exam before requesting qualifying-party certification.
+Yes. Individuals requesting qualifying-party certification must pass the South Carolina Business Management and Law for Commercial Contractors Exam.
 
 ### Why Are Highlighted and Tabbed Books Helpful for an Open-Book Exam?
 
@@ -126,7 +126,7 @@ Highlighting and tabs can make important sections easier to identify and navigat
 
 Please allow up to 15 business days for tabbed and highlighted book package orders.
 
-[All 10 answers for South Carolina Commercial GC](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/)
+[All 8 answers for South Carolina Commercial GC](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/)
 
 ### Other South Carolina exams
 
@@ -148,7 +148,7 @@ Please allow up to 15 business days for tabbed and highlighted book package orde
 
 ### Questions
 
-- [South Carolina Commercial GC FAQ (10 answers)](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/)
+- [South Carolina Commercial GC FAQ (8 answers)](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

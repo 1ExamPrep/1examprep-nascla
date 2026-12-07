@@ -255,7 +255,7 @@ No. The highlighted and tabbed book set provides organized reference materials t
 
 ### Questions
 
-- [South Carolina Commercial GC FAQ (10 answers)](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/)
+- [South Carolina Commercial GC FAQ (8 answers)](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

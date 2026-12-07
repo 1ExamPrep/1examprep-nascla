@@ -234,7 +234,7 @@ Use the editions named in the current NASCLA candidate information. Questions ar
 
 The same reference books, already tabbed and highlighted so you can flip to the right section fast. Most people find it saves hours of setup and a lot of time on exam day.
 
-[All 1153 questions](https://passyournasclaexam.com/faq/)
+[All 1151 questions](https://passyournasclaexam.com/faq/)
 
 Talk to an advisor
 

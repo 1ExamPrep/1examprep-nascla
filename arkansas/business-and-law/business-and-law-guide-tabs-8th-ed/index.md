@@ -33,7 +33,7 @@ The *Arkansas NASCLA Contractors Guide to Business, Law and Project Management, 
 
 Our permanent, quick reference tabs will help you navigate quickly through this book during your exam.
 
-If you are interested in purchasing a both the tabs andthe *Arkansas **NASCLA Contractors Guide to Business, Law and Project Management *book you can purchase our [T](https://1examprep.com/products/arkansas-nascla-contractors-guide-to-business-law-and-project-management-arkansas-7th-edition-tabs-bundle-pak) · [abs Bundle Pak](https://1examprep.com/products/arkansas-nascla-contractors-guide-to-business-law-and-project-management-arkansas-8th-edition-tabs-bundle-pak).
+If you are interested in purchasing a both the tabs andthe *Arkansas **NASCLA Contractors Guide to Business, Law and Project Management *book you can purchase our [T](https://1examprep.com/products/arkansas-nascla-contractors-guide-to-business-law-and-project-management-arkansas-8th-edition-tabs-bundle-pak) · [abs Bundle Pak](https://1examprep.com/products/arkansas-nascla-contractors-guide-to-business-law-and-project-management-arkansas-8th-edition-tabs-bundle-pak).
 
 *NOTE: TABS ONLY. NO HIGHLIGHTS FOR THE BOOK ARE INCLUDED*
 

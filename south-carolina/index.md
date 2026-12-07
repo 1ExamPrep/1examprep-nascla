@@ -259,7 +259,7 @@ South Carolina · Commercial GC
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/online-exam-prep-course/)
 
-Prepare for the South Carolina NASCLA Commercial General Building Contractor exam with an online exam prep course built around organized study, commercial construction review,…
+sc-exam{--navy:#0c214e;--red:#df1529;--line:#dce3eb;--muted:#526174;--light:#f4f7fa;font-family:inherit;color:#233247;font-size:16px;line-height:1.7;max-width:1400px;margin:0 auto;overflow-wrap:anywhere} .sc-exam *{box-sizing:border-box} .sc-exam h2,.sc-exam h3,.sc-exam h4{color:var(--navy);line-height:1.3;margin:0 0 16px;font-weight:700;text-transform:none;letter-spacing:normal} .sc-exam h2{font-size:clamp(24px,3vw,32px)} .sc-exam h3{font-size:21px} .sc-exam p{margin:0 0 16px} .sc-exam section{margin:36px 0} .sc-exam a{color:var(--navy);text-decoration:underline;text-underline-offset:3px} .sc-exam…
 
 $395.00 (was $495.00) Save 20% options to $695.00
 [Buy now](https://1examprep.com/cart/44193748254777:1) · [Details](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/online-exam-prep-course/)

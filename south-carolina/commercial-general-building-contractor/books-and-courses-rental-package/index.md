@@ -273,7 +273,7 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 
 ### Questions
 
-- [South Carolina Commercial GC FAQ (10 answers)](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/)
+- [South Carolina Commercial GC FAQ (8 answers)](https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/)
 - [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---

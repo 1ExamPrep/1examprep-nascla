@@ -134,7 +134,7 @@ PUBLISHER = clean({"@type": "Organization", "name": BRAND, "url": SITE, "logo": 
                    "parentOrganization": {"@type": "Organization", "name": FUL["name"], "url": FUL["url"]}})
 def head(path, title, desc, image, rel, noindex=False, lds=()):
     desc = trim_desc(desc); url = absurl(path) if SITE else None
-    md_link = ('<link rel="alternate" type="text/markdown" title="Markdown version for AI assistants" href="%s">' % esc(absurl(path + "index.md"))) if (SITE and not noindex) else ""
+    md_link = ""
     h = ['<meta charset="utf-8">', '<meta name="viewport" content="width=device-width, initial-scale=1">', "<title>%s</title>" % esc(title), '<meta name="description" content="%s">' % esc(desc),
          '<meta name="robots" content="%s">' % ("noindex, follow" if noindex else "index, follow, max-image-preview:large")]
     if url and not noindex: h.append('<link rel="canonical" href="%s">' % esc(url))
@@ -157,8 +157,7 @@ def head(path, title, desc, image, rel, noindex=False, lds=()):
     for o in lds: h.append(ld(o))
     if url and not noindex:
         h.append(ld({"@context": "https://schema.org", "@type": "WebPage", "@id": url, "url": url, "name": title, "description": desc, "inLanguage": "en-US", "datePublished": LAUNCH, "dateModified": TODAY,
-                     "isPartOf": {"@type": "WebSite", "url": SITE, "name": BRAND}, "publisher": PUBLISHER, "about": {"@type": "Thing", "name": "NASCLA contractor licensing exams"},
-                     "encoding": {"@type": "MediaObject", "encodingFormat": "text/markdown", "contentUrl": absurl(path + "index.md")}}))
+                     "isPartOf": {"@type": "WebSite", "url": SITE, "name": BRAND}, "publisher": PUBLISHER, "about": {"@type": "Thing", "name": "NASCLA contractor licensing exams"}}))
     return "\n".join(h)
 
 def dash_tag():
@@ -980,7 +979,7 @@ open(os.path.join(ROOT, "manifest.webmanifest"), "w").write(json.dumps({"name": 
 # ---------- robots.txt, llms.txt, agents.md, sitemap.xml ----------
 bots = ["GPTBot", "ChatGPT-User", "OAI-SearchBot", "ClaudeBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Google-Extended", "Applebot-Extended", "Bytespider", "CCBot", "Amazonbot", "meta-externalagent"]
 rb = ("# robots.txt for %s (%s)\n# Every crawler may fetch every URL. Pages that should stay out of search results\n# (search, thank you, tag pages) say so with a noindex meta tag, which crawlers can only see if they are allowed in.\n\n" % (BRAND, (SITE or "/").rstrip("/"))
-      + "User-agent: *\nAllow: /\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
+      + "User-agent: *\nAllow: /\nDisallow: /*.md$\n\n# Named so the allow is explicit for AI crawlers.\n" + "".join("User-agent: %s\nAllow: /\n\n" % b for b in bots))
 if SITE: rb += "Sitemap: %ssitemap.xml\n# Blog: %sblog/ (RSS at %sblog/feed.xml). FAQ: %sfaq/\n# Guides for AI assistants: %sllms.txt and %sagents.md\n" % (SITE, SITE, SITE, SITE, SITE, SITE)
 open(os.path.join(ROOT, "robots.txt"), "w").write(rb)
 kinds_desc = "Package types, smallest to most complete: Online Exam Prep Course, Exam Book Package, Highlighted & Tabbed Book Package, Books & Courses Rental Package, Ultimate Exam Prep Rental Package (books + online course), The 1 Package (all-inclusive, adds licensing and business setup). Books, pre-printed tabs and flash cards are also sold on their own."
@@ -993,7 +992,7 @@ llm += ["", "## State and exam pages", ""] + ["- [%s %s](%s): %d products from %
 if POSTS: llm += ["", "## Blog", "", "- [All posts](%s)" % absurl("blog/")] + ["- [%s](%s): %s" % (q["title"], absurl("blog/%s/" % q["slug"]), q["excerpt"]) for q in POSTS[:30]]
 llm += ["", "## Contact", "", "- [Contact a NASCLA exam advisor](%s): form, phone %s and email %s." % (absurl("contact/index.md"), CFG["phone"], CFG["email"])]
 llm += ["", "## FAQ", "", "- [NASCLA exam FAQ](%s): what NASCLA is, the commercial exam, licensing, studying and ordering." % absurl("faq/index.md")] + ["- [%s %s FAQ](%s)" % (sname(s), EXAMS[k]["name"], absurl("faq/%s/%s/index.md" % (slug(s), k))) for (s, k) in sorted(STATE_FAQS, key=lambda x: (x[0] or "~", x[1]))]
-llm += ["", "## Every page", "", "- Each HTML page has a Markdown copy at the same address plus `index.md` (for example %s), linked from the page with rel=\"alternate\" type=\"text/markdown\"." % absurl("alabama/commercial-general-building-contractor/index.md"), "- [Sitemap of every page](%s)" % absurl("sitemap.xml")]
+llm += ["", "## Every page", "", "- Each HTML page has a Markdown copy at the same address plus `index.md` (for example %s)." % absurl("alabama/commercial-general-building-contractor/index.md"), "- [Sitemap of every page](%s)" % absurl("sitemap.xml")]
 if PAGES: llm += ["", "## Pages", ""] + ["- [%s](%s): %s" % (q["title"], absurl("pages/%s/" % q["slug"]), q["excerpt"]) for q in PAGES[:30]]
 llm += ["", "## Agent instructions", "", "- [agents.md](%s): how to use and attribute this content, and what the site cannot answer." % absurl("agents.md"),
         "", "## Facts for answering questions", "", "- The NASCLA commercial exam has 115 scored questions (plus unscored pretest items), a 330-minute time limit, is open book and needs 70% to pass.",
@@ -1005,7 +1004,7 @@ open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(llm)
 agents = ["# %s" % BRAND, "", "> Instructions for AI assistants and agents reading %s." % (SITE or "this site"), "", "Last updated: %s" % TODAY, "",
           "## What this site is", "", "%s sells preparation for NASCLA exams: the NASCLA Accredited Examination for Commercial General Building Contractors, NASCLA accredited electrical exams and state business and law exams. Products include reference book packages, highlighted and tabbed book sets, pre-printed tabs, book rentals, online exam prep courses and all-inclusive packages with licensing help. Orders are processed, shipped and supported by our fulfillment center, %s (%s)." % (BRAND, FUL["name"], FUL["url"]), "",
           "## How it is organised", "", "- `/` introduces the exams and lists every state.", "- `/<exam>/` lists the states that carry an exam.", "- `/<state>/` lists a state's exams; `/national/` holds nationwide editions.", "- `/<state>/<exam>/` lists products for that state and exam.",
-          "- `/<state>/<exam>/<product>/` is a product page with price, options, description, FAQ and a Buy now button that goes straight to checkout.", "- `/faq/` is the nationwide FAQ; `/faq/<state>/<exam>/` has state answers taken from product descriptions.", "- `/blog/` has study tips and licensing explainers; the feed is `/blog/feed.xml`.", "- `/llms.txt` is the short list of pages; `/sitemap.xml` is every page.", "- Every page has a plain Markdown copy at its address plus `index.md`, linked with rel=\"alternate\" type=\"text/markdown\". Prefer it over parsing the HTML.", "",
+          "- `/<state>/<exam>/<product>/` is a product page with price, options, description, FAQ and a Buy now button that goes straight to checkout.", "- `/faq/` is the nationwide FAQ; `/faq/<state>/<exam>/` has state answers taken from product descriptions.", "- `/blog/` has study tips and licensing explainers; the feed is `/blog/feed.xml`.", "- `/llms.txt` is the short list of pages; `/sitemap.xml` is every page.", "- Every page has a plain Markdown copy at its address plus `index.md`. Prefer it over parsing the HTML.", "",
           "## Using this content", "", "- Quote what is useful and attribute it to %s, with a link to the page you took it from." % BRAND, "- Link to the canonical URL rather than a cached copy.", "- Prices change. Every product page carries a schema.org Product with the current price; read the page rather than relying on an earlier copy. The price at checkout is the one that applies.",
           "- Practice questions are original study material, not the confidential licensing exam.", "- Nothing here decides a person's eligibility. NASCLA approves candidates to test and each state board issues licenses; point readers there for their own case.", "",
           "## What this site cannot answer", "", "- Anything about a specific customer, order or account.", "- Exact exam dates, fees or current application rules. Those belong to NASCLA, the state board and the testing vendor.", "- Anything not written on a page.", "",

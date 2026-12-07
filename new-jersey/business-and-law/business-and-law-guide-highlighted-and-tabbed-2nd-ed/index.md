@@ -1,13 +1,13 @@
 ---
 title: New Jersey B&L Guide H&T (2nd Ed.)
 url: https://passyournasclaexam.com/new-jersey/business-and-law/business-and-law-guide-highlighted-and-tabbed-2nd-ed/
-updated: 2026-12-04
+updated: 2026-12-07
 site: Pass Your NASCLA Exam Prep
 description: Prepare for your New Jersey contractor licensing examination with the . This professionally prepared reference book combines important highlighted.
 ---
 
 [Home](https://passyournasclaexam.com/) · [New Jersey](https://passyournasclaexam.com/new-jersey/) · [Business and Law](https://passyournasclaexam.com/new-jersey/business-and-law/) Business & Law Guide Highlighted & Tabbed (2nd Ed.)
-Updated December 4, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 [New Jersey](https://passyournasclaexam.com/new-jersey/) · [Business & Law](https://passyournasclaexam.com/new-jersey/business-and-law/)
 

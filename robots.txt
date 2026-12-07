@@ -4,6 +4,7 @@
 
 User-agent: *
 Allow: /
+Disallow: /*.md$
 
 # Named so the allow is explicit for AI crawlers.
 User-agent: GPTBot

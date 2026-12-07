@@ -1,13 +1,13 @@
 ---
 title: Tennessee Book | NASCLA Journeyman
 url: https://passyournasclaexam.com/tennessee/journeyman-electrician/book/
-updated: 2026-12-04
+updated: 2026-12-07
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Examination for Journeyman Electricians with the from 1 Exam Prep. Discover a more interactive way to study electrical.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Tennessee](https://passyournasclaexam.com/tennessee/) · [Journeyman Electrician](https://passyournasclaexam.com/tennessee/journeyman-electrician/) Book
-Updated December 4, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 [Tennessee](https://passyournasclaexam.com/tennessee/) · [Journeyman](https://passyournasclaexam.com/tennessee/journeyman-electrician/)
 

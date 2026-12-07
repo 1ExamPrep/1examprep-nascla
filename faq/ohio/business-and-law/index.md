@@ -1,13 +1,13 @@
 ---
 title: Ohio NASCLA Business & Law FAQ
 url: https://passyournasclaexam.com/faq/ohio/business-and-law/
-updated: 2026-12-04
+updated: 2026-12-07
 site: Pass Your NASCLA Exam Prep
 description: 9 answers about the Ohio business and law exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Ohio Business & Law
-Updated December 4, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 # Ohio Business and Law exam: frequently asked questions
 

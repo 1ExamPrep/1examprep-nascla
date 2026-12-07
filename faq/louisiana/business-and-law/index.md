@@ -1,13 +1,13 @@
 ---
 title: Louisiana NASCLA Business & Law FAQ
 url: https://passyournasclaexam.com/faq/louisiana/business-and-law/
-updated: 2026-12-04
+updated: 2026-12-07
 site: Pass Your NASCLA Exam Prep
 description: 29 answers about the Louisiana business and law exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Louisiana Business & Law
-Updated December 4, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 # Louisiana Business and Law exam: frequently asked questions
 

@@ -1,13 +1,13 @@
 ---
 title: Tennessee NASCLA Journeyman FAQ
 url: https://passyournasclaexam.com/faq/tennessee/journeyman-electrician/
-updated: 2026-12-04
+updated: 2026-12-07
 site: Pass Your NASCLA Exam Prep
 description: 13 answers about the Tennessee journeyman electrician exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Tennessee Journeyman
-Updated December 4, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 # Tennessee Journeyman Electrician exam: frequently asked questions
 

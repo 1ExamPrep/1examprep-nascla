@@ -1,13 +1,13 @@
 ---
 title: NASCLA Master Electrical Contractor Exam Prep
 url: https://passyournasclaexam.com/master-electrical-contractor/
-updated: 2026-12-04
+updated: 2026-12-07
 site: Pass Your NASCLA Exam Prep
 description: NASCLA accredits trade examinations for electrical contractor licenses in participating states. Our master. 105 products across 15 states, from $0.00.
 ---
 
 [Home](https://passyournasclaexam.com/) Master Electrical Contractor
-Updated December 4, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 NASCLA accredited electrical contractor exam
 
 # NASCLA Master Electrical Contractor Exam Prep

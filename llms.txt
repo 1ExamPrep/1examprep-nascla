@@ -200,7 +200,7 @@
 
 ## Every page
 
-- Each HTML page has a Markdown copy at the same address plus `index.md` (for example https://passyournasclaexam.com/alabama/commercial-general-building-contractor/index.md), linked from the page with rel="alternate" type="text/markdown".
+- Each HTML page has a Markdown copy at the same address plus `index.md` (for example https://passyournasclaexam.com/alabama/commercial-general-building-contractor/index.md).
 - [Sitemap of every page](https://passyournasclaexam.com/sitemap.xml)
 
 ## Agent instructions

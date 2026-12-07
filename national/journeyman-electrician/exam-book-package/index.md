@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam Book Package | NASCLA Journeyman
 url: https://passyournasclaexam.com/national/journeyman-electrician/exam-book-package/
-updated: 2026-12-04
+updated: 2026-12-07
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Examination for Journeyman Electricians with a coordinated collection of approved reference materials designed for the.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Journeyman Electrician](https://passyournasclaexam.com/national/journeyman-electrician/) Exam Book Package
-Updated December 4, 2026 · prices checked against the 1 Exam Prep store
+Updated December 7, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Journeyman](https://passyournasclaexam.com/national/journeyman-electrician/)
 

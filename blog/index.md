@@ -17,12 +17,20 @@ Study plans for open-book NASCLA exams, state licensing steps, business and law 
 
 ## Key takeaways
 
-- 6 posts on NASCLA study plans, state licensing steps and the business and law exam.
+- 7 posts on NASCLA study plans, state licensing steps and the business and law exam.
 - The NASCLA commercial exam is 115 scored questions in 330 minutes, open book, with 70% to pass.
 - Prep for 29 states plus nationwide editions is on the exam and state pages.
 - Every Buy now button opens secure checkout at our fulfillment center, 1 Exam Prep.
 
 [
+How to Register for the NASCLA Exam in Alabama: Step-by-Step
+
+December 7, 2026 10 min read
+
+## How to Register for the NASCLA Exam in Alabama: Step-by-Step Guide
+
+Getting ready to register for the NASCLA exam in Alabama? This process is essential for contractors and electrical professionals aiming to become licensed in the state. To start off, you need basic details like your full name, valid email, and ready payment for the $65 application fee. The exam you
+](https://passyournasclaexam.com/blog/how-to-register-nascla-exam-alabama/) · [
 How to Choose and Use NASCLA Study Materials to Pass Your Co
 
 December 4, 2026 10 min read

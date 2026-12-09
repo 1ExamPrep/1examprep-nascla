@@ -1,13 +1,13 @@
 ---
 title: Georgia NASCLA Business and Law Exam Prep
 url: https://passyournasclaexam.com/georgia/business-and-law/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your NASCLA Exam Prep
 description: Georgia business and law exam prep: 11 products from $19.95 to $309.99. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Georgia](https://passyournasclaexam.com/georgia/) Business and Law
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 # Georgia Business and Law Exam Prep
 

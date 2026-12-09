@@ -1,13 +1,13 @@
 ---
 title: South Carolina Commercial GC Online Exam Prep Course
 url: https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/online-exam-prep-course/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your NASCLA Exam Prep
 description: sc-exam{--navy:#0c214e;--red:#df1529;--line:#dce3eb;--muted:#526174;--light:#f4f7fa;font-family:inherit;color:#233247;font-size:16px;line-height:1.7;max-width.
 ---
 
 [Home](https://passyournasclaexam.com/) · [South Carolina](https://passyournasclaexam.com/south-carolina/) · [Commercial General Building Contractor](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/) Online Exam Prep Course
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 [South Carolina](https://passyournasclaexam.com/south-carolina/) · [Commercial GC](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/)
 

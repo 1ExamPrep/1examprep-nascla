@@ -1,13 +1,13 @@
 ---
 title: Alabama NASCLA Master Electrical FAQ
 url: https://passyournasclaexam.com/faq/alabama/master-electrical-contractor/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your NASCLA Exam Prep
 description: 19 answers about the Alabama master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Alabama Master Electrical
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 # Alabama Master Electrical Contractor exam: frequently asked questions
 

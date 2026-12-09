@@ -1,13 +1,13 @@
 ---
 title: Arizona NASCLA Residential Electrical Contractor Exam Prep
 url: https://passyournasclaexam.com/arizona/residential-electrical-contractor/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your NASCLA Exam Prep
 description: Arizona residential electrical contractor exam prep: 8 products from $79.99 to $4,020.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Arizona](https://passyournasclaexam.com/arizona/) Residential Electrical Contractor
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 # Arizona Residential Electrical Contractor Exam Prep
 

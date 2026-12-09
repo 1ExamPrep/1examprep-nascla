@@ -1,13 +1,13 @@
 ---
 title: Arizona Online Exam Prep Course | NASCLA Commercial GC
 url: https://passyournasclaexam.com/arizona/commercial-general-building-contractor/online-exam-prep-course/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with online exam preparation from 1 Exam Prep. Designed for general.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Arizona](https://passyournasclaexam.com/arizona/) · [Commercial General Building Contractor](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/) Online Exam Prep Course
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 [Arizona](https://passyournasclaexam.com/arizona/) · [Commercial GC](https://passyournasclaexam.com/arizona/commercial-general-building-contractor/)
 

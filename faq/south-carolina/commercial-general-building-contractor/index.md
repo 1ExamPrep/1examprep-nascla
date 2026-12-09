@@ -1,13 +1,13 @@
 ---
 title: South Carolina NASCLA Commercial GC FAQ
 url: https://passyournasclaexam.com/faq/south-carolina/commercial-general-building-contractor/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your NASCLA Exam Prep
 description: 8 answers about the South Carolina commercial general building contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) South Carolina Commercial GC
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 # South Carolina Commercial General Building Contractor exam: frequently asked questions
 

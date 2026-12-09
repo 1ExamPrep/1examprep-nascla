@@ -1,13 +1,13 @@
 ---
 title: NASCLA Business and Law Exam Prep
 url: https://passyournasclaexam.com/business-and-law/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your NASCLA Exam Prep
 description: Most states pair the trade exam with a business and law exam, usually written from NASCLA's Contractor's. 141 products across 20 states, from $19.95.
 ---
 
 [Home](https://passyournasclaexam.com/) Business and Law
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 Contractor's Guide to Business, Law and Project Management
 
 # NASCLA Business and Law Exam Prep

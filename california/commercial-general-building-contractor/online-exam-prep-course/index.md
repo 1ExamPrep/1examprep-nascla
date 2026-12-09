@@ -1,13 +1,13 @@
 ---
 title: California Online Exam Prep Course | NASCLA Commercial GC
 url: https://passyournasclaexam.com/california/commercial-general-building-contractor/online-exam-prep-course/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with an organized online exam prep course focused on commercial.
 ---
 
 [Home](https://passyournasclaexam.com/) · [California](https://passyournasclaexam.com/california/) · [Commercial General Building Contractor](https://passyournasclaexam.com/california/commercial-general-building-contractor/) Online Exam Prep Course
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 [California](https://passyournasclaexam.com/california/) · [Commercial GC](https://passyournasclaexam.com/california/commercial-general-building-contractor/)
 

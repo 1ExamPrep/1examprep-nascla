@@ -1,13 +1,13 @@
 ---
 title: Tennessee Master Electrical Books & Courses Rental Package
 url: https://passyournasclaexam.com/tennessee/master-electrical-contractor/books-and-courses-rental-package/
-updated: 2026-12-07
+updated: 2026-12-09
 site: Pass Your NASCLA Exam Prep
 description: The is designed for electrical professionals preparing for the NASCLA Accredited Trade Examination for Electrical Contractors while using a structured.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Tennessee](https://passyournasclaexam.com/tennessee/) · [Master Electrical Contractor](https://passyournasclaexam.com/tennessee/master-electrical-contractor/) Books & Courses Rental Package
-Updated December 7, 2026 · prices checked against the 1 Exam Prep store
+Updated December 9, 2026 · prices checked against the 1 Exam Prep store
 
 [Tennessee](https://passyournasclaexam.com/tennessee/) · [Master Electrical](https://passyournasclaexam.com/tennessee/master-electrical-contractor/)
 

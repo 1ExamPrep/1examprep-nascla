@@ -1016,3 +1016,14 @@ if SITE:
 elif os.path.exists(os.path.join(ROOT, "sitemap.xml")): os.remove(os.path.join(ROOT, "sitemap.xml"))
 if GUIDE_STATS: print("State guides: %d (words min %d, max %d)" % (len(GUIDE_STATS), min(w for _, w, _ in GUIDE_STATS), max(w for _, w, _ in GUIDE_STATS)))
 print("Built %d pages (%d listings, %d products, %d FAQ pages, %d posts), robots.txt, llms.txt, agents.md%s" % (len(GENERATED) + 1, len(LISTINGS), len(CATALOG), len(STATE_FAQS) + 1, len(POSTS), (", sitemap.xml with %d URLs" % len(URLS)) if SITE else ""))
+
+
+# --- Trust badges under the main Buy now button on every product page (tools/trust_badges.py, same file on every 1 Exam Prep site) ---
+if __name__ == "__main__":
+    try:
+        import sys as _tb_sys
+        _tb_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+        import trust_badges as _tb
+        _tb.inject_all(ROOT)
+    except Exception as _tb_err:  # never let the badges stop a build
+        print("Trust badges skipped:", _tb_err)

@@ -1,13 +1,13 @@
 ---
 title: Georgia NASCLA Commercial GC Exam Prep
 url: https://passyournasclaexam.com/georgia/commercial-general-building-contractor/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Georgia commercial general building contractor exam prep: 8 products from $0.00 to $4,694.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Georgia](https://passyournasclaexam.com/georgia/) Commercial General Building Contractor
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # Georgia Commercial General Building Contractor Exam Prep
 

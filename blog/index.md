@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam Prep Blog
 url: https://passyournasclaexam.com/blog/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Study plans, licensing steps and exam strategy for NASCLA commercial, electrical and business and law exams.
 ---
 
 [Home](https://passyournasclaexam.com/) Blog
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # The NASCLA Exam Prep Blog
 
@@ -17,12 +17,20 @@ Study plans for open-book NASCLA exams, state licensing steps, business and law 
 
 ## Key takeaways
 
-- 7 posts on NASCLA study plans, state licensing steps and the business and law exam.
+- 8 posts on NASCLA study plans, state licensing steps and the business and law exam.
 - The NASCLA commercial exam is 115 scored questions in 330 minutes, open book, with 70% to pass.
 - Prep for 29 states plus nationwide editions is on the exam and state pages.
 - Every Buy now button opens secure checkout at our fulfillment center, 1 Exam Prep.
 
 [
+How to Register for the NASCLA Exam in Arizona: Step-by-Step
+
+December 10, 2026 9 min read
+
+## How to Register for the NASCLA Exam in Arizona: Step-by-Step Guide
+
+If you’re looking to become a licensed commercial building or electrical contractor in Arizona using the NASCLA exam, this guide simplifies the registration steps. The NASCLA exam is a key part of licensing, accepted in multiple states including Arizona and designed to test your knowledge of constru
+](https://passyournasclaexam.com/blog/how-to-register-nascla-exam-arizona/) · [
 How to Register for the NASCLA Exam in Alabama: Step-by-Step
 
 December 7, 2026 10 min read

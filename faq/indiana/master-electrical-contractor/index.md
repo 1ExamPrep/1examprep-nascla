@@ -1,13 +1,13 @@
 ---
 title: Indiana NASCLA Master Electrical FAQ
 url: https://passyournasclaexam.com/faq/indiana/master-electrical-contractor/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: 35 answers about the Indiana master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Indiana Master Electrical
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # Indiana Master Electrical Contractor exam: frequently asked questions
 

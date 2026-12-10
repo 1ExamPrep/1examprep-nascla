@@ -1,13 +1,13 @@
 ---
 title: South Carolina Complete Book Set | NASCLA Commercial GC
 url: https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/complete-book-set/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: South Carolina NASCLA Commercial General Building Contractors - Complete Book Set Prepare for the South Carolina NASCLA Examination for Commercial General.
 ---
 
 [Home](https://passyournasclaexam.com/) · [South Carolina](https://passyournasclaexam.com/south-carolina/) · [Commercial General Building Contractor](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/) Complete Book Set
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 [South Carolina](https://passyournasclaexam.com/south-carolina/) · [Commercial GC](https://passyournasclaexam.com/south-carolina/commercial-general-building-contractor/)
 

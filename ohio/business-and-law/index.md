@@ -1,13 +1,13 @@
 ---
 title: Ohio NASCLA Business and Law Exam Prep
 url: https://passyournasclaexam.com/ohio/business-and-law/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Ohio business and law exam prep: 4 products from $124.99 to $309.99. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Ohio](https://passyournasclaexam.com/ohio/) Business and Law
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # Ohio Business and Law Exam Prep
 

@@ -1,13 +1,13 @@
 ---
 title: NASCLA Master Electrical Exam Flash Cards (Option 2)
 url: https://passyournasclaexam.com/national/master-electrical-contractor/exam-flash-cards-2/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Take the next step toward advancing your electrical contracting career with the from 1 Exam Prep. This convenient electrical exam preparation package.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Master Electrical Contractor](https://passyournasclaexam.com/national/master-electrical-contractor/) Exam Flash Cards
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Master Electrical](https://passyournasclaexam.com/national/master-electrical-contractor/)
 

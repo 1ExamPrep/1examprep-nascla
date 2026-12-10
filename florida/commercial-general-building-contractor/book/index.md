@@ -1,13 +1,13 @@
 ---
 title: Florida Book | NASCLA Commercial GC
 url: https://passyournasclaexam.com/florida/commercial-general-building-contractor/book/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Prepare for your next step toward general contractor licensing with the from 1 Exam Prep. Discover a personalized approach to studying for the NASCLA.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Florida](https://passyournasclaexam.com/florida/) · [Commercial General Building Contractor](https://passyournasclaexam.com/florida/commercial-general-building-contractor/) Book
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 [Florida](https://passyournasclaexam.com/florida/) · [Commercial GC](https://passyournasclaexam.com/florida/commercial-general-building-contractor/)
 

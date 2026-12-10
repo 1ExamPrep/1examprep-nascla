@@ -1,13 +1,13 @@
 ---
 title: Register for the NASCLA Exam in Alabama - Easy Step-by-Step
 url: https://passyournasclaexam.com/blog/how-to-register-nascla-exam-alabama/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Learn how to register for the NASCLA exam in Alabama with our easy, step-by-step guide. Get tips on applications, scheduling, and next steps.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Blog](https://passyournasclaexam.com/blog/) How to Register for the NASCLA Exam in Alabama: Step-by-Step Guide
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # How to Register for the NASCLA Exam in Alabama: Step-by-Step Guide
 
@@ -175,6 +175,14 @@ Book packages, tabbed sets, rentals and online courses.
 ## Keep reading
 
 [
+How to Register for the NASCLA Exam in Arizona: Step-by-Step
+
+December 10, 2026 9 min read
+
+## How to Register for the NASCLA Exam in Arizona: Step-by-Step Guide
+
+If you’re looking to become a licensed commercial building or electrical contractor in Arizona using the NASCLA exam, this guide simplifies the registration steps. The NASCLA exam is a key part of licensing, accepted in multiple states including Arizona and designed to test your knowledge of constru
+](https://passyournasclaexam.com/blog/how-to-register-nascla-exam-arizona/) · [
 How to Choose and Use NASCLA Study Materials to Pass Your Co
 
 December 4, 2026 10 min read
@@ -190,14 +198,7 @@ December 2, 2026 9 min read
 ## What Topics Are Covered in the NASCLA Contractor Test for Georgia? A Step-by-Step Study Guide
 
 The Georgia NASCLA contractor exam covers a broad range of detailed topics that test your readiness to work legally and competently as a commercial general contractor in the state. The exam challenges candidates on core construction knowledge, including project procurement, site work, concrete and m
-](https://passyournasclaexam.com/blog/nascla-contractor-test-topics-georgia/) · [
-
-November 26, 2026 10 min read
-
-## How Do the NASCLA Exams Differ for General Building and Electrical Contractors?
-
-NASCLA exams provide a standardized, nationally accepted pathway for contractor licensing in multiple states. While both general building and electrical NASCLA exams share a common format and are open book, they differ mainly in the trade knowledge and codes tested. General building contractors prep
-](https://passyournasclaexam.com/blog/nascla-exams-general-building-vs-electrical/)
+](https://passyournasclaexam.com/blog/nascla-contractor-test-topics-georgia/)
 
 ---
 

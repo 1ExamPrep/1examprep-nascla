@@ -1,13 +1,13 @@
 ---
 title: NASCLA Contractor Exam Study Guide Topics Explained
 url: https://passyournasclaexam.com/blog/nascla-contractor-exam-study-guide-topics/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Discover the key topics covered in the NASCLA contractor exam study guides, from contracts to electrical systems for effective exam prep.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Blog](https://passyournasclaexam.com/blog/) What Topics Are Covered in the NASCLA Contractor Exam Study Guides?
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # What Topics Are Covered in the NASCLA Contractor Exam Study Guides?
 
@@ -180,6 +180,14 @@ Book packages, tabbed sets, rentals and online courses.
 ## Keep reading
 
 [
+How to Register for the NASCLA Exam in Arizona: Step-by-Step
+
+December 10, 2026 9 min read
+
+## How to Register for the NASCLA Exam in Arizona: Step-by-Step Guide
+
+If you’re looking to become a licensed commercial building or electrical contractor in Arizona using the NASCLA exam, this guide simplifies the registration steps. The NASCLA exam is a key part of licensing, accepted in multiple states including Arizona and designed to test your knowledge of constru
+](https://passyournasclaexam.com/blog/how-to-register-nascla-exam-arizona/) · [
 How to Register for the NASCLA Exam in Alabama: Step-by-Step
 
 December 7, 2026 10 min read
@@ -195,15 +203,7 @@ December 4, 2026 10 min read
 ## How to Choose and Use NASCLA Study Materials to Pass Your Contractor Exam
 
 Passing your NASCLA contractor or electrical exam starts with picking the right study materials. NASCLA exams allow open books, but only specific, approved references. That means using the official code books, business and law guides, and other materials your state authorizes. Many candidates find t
-](https://passyournasclaexam.com/blog/choose-use-nascla-study-materials/) · [
-What Topics Are Covered in the NASCLA Contractor Test for Ge
-
-December 2, 2026 9 min read
-
-## What Topics Are Covered in the NASCLA Contractor Test for Georgia? A Step-by-Step Study Guide
-
-The Georgia NASCLA contractor exam covers a broad range of detailed topics that test your readiness to work legally and competently as a commercial general contractor in the state. The exam challenges candidates on core construction knowledge, including project procurement, site work, concrete and m
-](https://passyournasclaexam.com/blog/nascla-contractor-test-topics-georgia/)
+](https://passyournasclaexam.com/blog/choose-use-nascla-study-materials/)
 
 ---
 

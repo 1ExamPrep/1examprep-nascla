@@ -1,13 +1,13 @@
 ---
 title: Customer Reviews | Pass Your NASCLA Exam Prep
 url: https://passyournasclaexam.com/reviews/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Read real Google and Shopper Approved reviews from people who used 1 Exam Prep books and courses to pass the NASCLA exam.
 ---
 
 [Home](https://passyournasclaexam.com/) Reviews
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # Customer reviews
 

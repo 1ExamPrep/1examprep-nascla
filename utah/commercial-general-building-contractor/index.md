@@ -1,13 +1,13 @@
 ---
 title: Utah NASCLA Commercial General Building Contractor Exam Prep
 url: https://passyournasclaexam.com/utah/commercial-general-building-contractor/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Utah commercial general building contractor exam prep: 6 products from $395.00 to $4,334.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Utah](https://passyournasclaexam.com/utah/) Commercial General Building Contractor
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # Utah Commercial General Building Contractor Exam Prep
 

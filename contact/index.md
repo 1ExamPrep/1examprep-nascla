@@ -1,13 +1,13 @@
 ---
 title: Contact a NASCLA Exam Advisor | Pass Your NASCLA
 url: https://passyournasclaexam.com/contact/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: Contact a NASCLA exam advisor by form, phone or email. Get the right books, tabs or course for your state and a study timeline, usually within one business day.
 ---
 
 [Home](https://passyournasclaexam.com/) Contact
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # Contact Pass Your NASCLA Exam Prep
 

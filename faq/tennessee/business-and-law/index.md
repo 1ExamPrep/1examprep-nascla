@@ -1,13 +1,13 @@
 ---
 title: Tennessee NASCLA Business & Law FAQ
 url: https://passyournasclaexam.com/faq/tennessee/business-and-law/
-updated: 2026-12-09
+updated: 2026-12-10
 site: Pass Your NASCLA Exam Prep
 description: 16 answers about the Tennessee business and law exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Tennessee Business & Law
-Updated December 9, 2026 · prices checked against the 1 Exam Prep store
+Updated December 10, 2026 · prices checked against the 1 Exam Prep store
 
 # Tennessee Business and Law exam: frequently asked questions
 

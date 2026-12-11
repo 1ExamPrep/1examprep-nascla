@@ -36,55 +36,6 @@ This online exam prep course is designed to help candidates work through those s
 
 Because the NASCLA examination is open book, successful preparation also includes learning how to work efficiently with approved references. Open book does not mean every answer should be searched from scratch. Candidates benefit from understanding the concept first, recognizing which reference applies, and using the book to confirm technical details when necessary.
 
-## Exam Details
-
-The **NASCLA Accredited Examination for Commercial General Building Contractors** is a standardized commercial construction examination accepted by participating licensing jurisdictions, including New Mexico for applicable contractor licensing purposes.
-
-- **Exam:** NASCLA Accredited Examination for Commercial General Building Contractors
-- **Number of Questions:** 115
-- **Time Allowed:** 330 minutes
-- **Minimum Passing Score:** 70%, or 81 correct answers
-- **Exam Format:** Open book
-
-The examination covers broad commercial construction knowledge, including general requirements, site construction, concrete, masonry, metals, wood construction, thermal and moisture protection, doors and glazing, finishes, mechanical and plumbing systems, electrical systems, and procurement and contracting requirements.
-
-The size of the exam means candidates should prepare for both content and pacing. A strong study routine includes reviewing major construction concepts, practicing exam-style questions, and becoming familiar with the references associated with each subject area.
-
-With 115 questions and 330 minutes available, efficient use of time is important. Candidates should practice recognizing questions they can answer from knowledge, identifying questions that require reference confirmation, and avoiding unnecessary searches that consume too much time.
-
-## Open Book Test
-
-The NASCLA Commercial General Building Contractor exam is an **Open Book Test**. Approved reference materials may be used during the examination, subject to the applicable testing-center rules.
-
-Open-book testing rewards familiarity. A candidate who understands the subject and knows which reference applies can usually locate information more efficiently than someone attempting to research every question from the beginning.
-
-Reference navigation should therefore become part of your regular study routine. Practice using each book's table of contents, index, chapter headings, definitions, technical tables, code sections, and major subject areas. Over time, this helps build an association between a question topic and the book most likely to contain the answer.
-
-For example, accessibility questions may direct you toward the accessibility standard, while structural concrete questions may require a concrete code or concrete construction reference. OSHA questions require familiarity with construction safety regulations, while building-code questions may require quick navigation through the International Building Code.
-
-The goal is not to memorize every page. The goal is to know enough about the reference library that you can locate supporting information efficiently when needed.
-
-## Licensing Steps
-
-1. **Choose the applicable New Mexico contractor classification.** Contractor licensing in New Mexico is based on specific classifications and scopes of work.
-2. **Identify the appropriate Qualifying Party.** New Mexico contractor businesses must have a properly qualified individual associated with the applicable classification.
-3. **Complete the required application process.** Submit the documentation and information required for the classification being pursued.
-4. **Receive approval for required testing.** Applicants must complete the applicable eligibility process before scheduling examinations.
-5. **Prepare for the accepted trade examination.** For applicable commercial building licensing purposes, candidates may use the NASCLA Accredited Examination for Commercial General Building Contractors.
-6. **Complete applicable New Mexico Business & Law requirements.** Candidates must also satisfy the state-specific requirements associated with the licensing process.
-7. **Complete required examinations.** Schedule and take the applicable contractor examinations after approval.
-8. **Finish the licensing process.** Submit any remaining documents and complete the requirements associated with the contractor license and classification.
-
-## State Requirements
-
-New Mexico contractor licensing is administered through the **Construction Industries Division of the New Mexico Regulation and Licensing Department**. Licensing requirements vary according to the classification and scope of construction work being performed.
-
-New Mexico uses a Qualifying Party structure for contractor licensing. The Qualifying Party is the individual who satisfies applicable experience and examination requirements for the classification under which the contractor business operates.
-
-New Mexico accepts the NASCLA Accredited Examination for Commercial General Building Contractors for applicable commercial building licensing purposes. Passing the NASCLA exam can satisfy the accepted trade examination component, but candidates must still complete all remaining New Mexico licensing requirements.
-
-New Mexico also requires applicants to satisfy the applicable Business & Law requirement. The licensing process may include application review, experience verification, qualifying-party approval, testing, and submission of required business documentation.
-
 ## Reference Books
 
 - **Mechanical and Electrical Systems for Construction Managers, 4th Edition**
@@ -135,36 +86,6 @@ Reviews concrete planning, placement, finishing, quality control, and proper con
 Provides standards for exterior insulation and finish systems, drainage applications, and related building-envelope work.
 - **Developing Your Stormwater Pollution Prevention Plan – A Guide for Construction Sites, United States Environmental Protection Agency**
 Provides guidance for developing and implementing stormwater pollution prevention plans on construction sites.
-
-## Test Information and Study Materials
-
-The NASCLA Commercial General Building Contractor examination is broad enough that candidates benefit from studying by subject instead of treating the reference list as one large reading assignment. Connect each major exam topic with the references that address that area.
-
-**Build subject knowledge first.** Understand the basic construction principle before relying on a reference lookup. This helps you determine what the question is asking and which book is most relevant.
-
-**Practice find-and-confirm navigation.** When completing practice questions, answer from your understanding when possible. Use the appropriate reference to confirm important technical details, code provisions, tables, or standards.
-
-**Learn the structure of your references.** Become familiar with tables of contents, indexes, chapter headings, definitions, technical tables, and frequently used sections. Knowing how a book is organized can significantly reduce unnecessary searching.
-
-**Connect references to construction topics.** Practice associating accessibility with the ICC accessibility standard, safety with OSHA, structural concrete with ACI materials, building-code questions with the International Building Code, and other subjects with their corresponding references.
-
-**Practice timed questions.** With 115 questions and 330 minutes available, pacing is an important component of preparation. Develop the ability to move forward when a lookup is taking too long and return to difficult questions later when appropriate.
-
-**Use practice to reinforce decision-making.** NASCLA preparation is not simply about remembering facts. Candidates should become comfortable reading a scenario, identifying the underlying construction issue, applying trade knowledge, and determining whether reference confirmation is necessary.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps New Mexico contractor candidates approach the NASCLA Commercial General Building Contractor exam with a more organized study structure. The exam covers a wide range of commercial construction topics, and preparation becomes easier to manage when those subjects are divided into focused areas.
-
-**Organized study guidance** helps candidates work through major knowledge areas without becoming overwhelmed by the size of the exam scope or reference list.
-
-**Trade-focused review** reinforces commercial construction knowledge across project management, safety, building codes, concrete, masonry, carpentry, roofing, steel systems, accessibility, site work, and additional construction subjects.
-
-**Practice-oriented preparation** helps candidates apply what they are learning. Working with exam-style questions can improve recognition of construction concepts and support stronger problem-solving habits.
-
-**Reference-navigation support** helps candidates become more familiar with the books associated with the exam. Repeatedly working with indexes, chapters, technical tables, and standards can make open-book navigation more efficient.
-
-**Confidence-building study structure** develops through repetition and consistent preparation. A clear study routine can help candidates approach the examination with better awareness of pacing, reference use, and question strategy.
 
 ## What Is the New Mexico NASCLA Commercial General Building Contractor Online Exam Prep Course?
 

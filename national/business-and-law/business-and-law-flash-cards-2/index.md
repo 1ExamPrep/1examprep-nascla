@@ -71,18 +71,6 @@ Preparing for a contractor Business and Law examination involves developing know
 
 Understanding these business principles is valuable for both examination preparation and the everyday responsibilities associated with operating a professional contracting business.
 
-## Open Book Test
-
-Several state contractor Business and Law examinations that use NASCLA reference publications are administered as open-book examinations. For example, the New Jersey and Oregon Business and Law examinations permit designated editions of the applicable NASCLA contractor reference guide.
-
-During an open-book examination, candidates may consult authorized reference materials according to the examination rules established by their licensing authority and testing provider.
-
-Although approved reference books are permitted, effective examination preparation requires more than bringing books into the testing room. Candidates should understand construction business terminology, recognize relevant financial concepts, and develop efficient reference navigation skills.
-
-Practice locating information related to construction contracts, financial management, business organization, employment responsibilities, and applicable state regulations within your authorized NASCLA reference guide.
-
-The included 150 NASCLA Business and Law flash cards encourage active recall, while the cram sheet provides another resource for concentrated review before your scheduled examination.
-
 ## Closed Book Test
 
 Not every contractor Business and Law examination permits reference books. Hawaii, for example, administers a closed-book Business and Law examination that uses a state-specific NASCLA contractor guide as a preparation reference.
@@ -202,18 +190,6 @@ The NASCLA Business & Law Contractor Exam Study Flash Cards + Cram Sheet Combo i
 - Contractors pursuing licensing in additional jurisdictions.
 - Individuals studying construction business management.
 - Students who prefer flash card-based learning.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At Pass Your NASCLA Exam Prep, we understand that becoming a licensed contractor requires more than technical construction experience. Preparing for a Business and Law examination involves developing knowledge of construction accounting, business administration, legal responsibilities, and professional contractor regulations.
-
-Our approach encourages organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and consistent reinforcement of important business and financial concepts.
-
-The NASCLA Business & Law Contractor Exam Study Flash Cards + Cram Sheet Combo supports this approach by providing two complementary resources for contractor examination preparation.
-
-Use your 150 NASCLA Business and Law flash cards to challenge your knowledge and identify subjects requiring additional attention. Incorporate your cram sheet into focused review sessions and supplement your preparation with applicable contractor reference materials and practice questions.
-
-Explore additional NASCLA contractor exam preparation courses, reference books, and study resources at [Pass Your NASCLA Exam Prep](https://1examprep.com/) to develop a comprehensive study plan that supports your professional licensing goals.
 
 ## Frequently asked questions
 

@@ -37,65 +37,6 @@ Because the NASCLA Electrical Contractor examination is open book, candidates sh
 
 The Virginia NASCLA Master Electrical Contractor Exam Book Package provides a practical foundation for that preparation. Candidates can use the references to strengthen technical knowledge, practice electrical calculations, build National Electrical Code navigation skills, review workplace safety requirements, and become more comfortable moving between electrical, safety, project-management, and energy-related resources.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is intended for Electrical Contractors, Master Electricians, and Unlimited Electricians. The examination evaluates the technical and professional knowledge associated with performing and managing electrical work in accordance with applicable codes, standards, and industry practices.
-
-- **Examination:** NASCLA Accredited Trade Examination for Electrical Contractors
-- **Classification:** Electrical Contractors / Master Electricians / Unlimited Electricians
-- **Scored Questions:** 100
-- **Minimum Passing Score:** 70
-- **Time Allowed:** 270 minutes
-- **Exam Type:** Open book
-
-The examination content includes several major areas of electrical knowledge. Candidates should be prepared for questions involving electrical theory, personal and jobsite safety, project design and management, grounding and bonding, special systems and equipment, tools and test equipment, circuit protection, wiring methods, equipment for general use, and energy-efficiency concepts.
-
-These subjects require candidates to work with multiple references. Some questions can be solved through electrical knowledge or calculation, while others require a precise Code lookup or information contained in a safety, project-management, or energy standard. Preparation should therefore involve both technical study and repeated use of the books.
-
-The 270-minute testing period requires consistent pacing. Candidates should practice identifying which questions can be answered from knowledge and which require a reference search. Developing that judgment can reduce unnecessary lookup time and help preserve additional time for calculations or more difficult Code questions.
-
-## Open Book Test
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is an open-book examination. Candidates may use approved reference materials during testing in accordance with current NASCLA and testing-center requirements.
-
-An open-book format does not eliminate the need for focused preparation. The reference collection contains a large amount of technical information, and the examination operates under a fixed time limit. Candidates should know how their books are organized before arriving at the testing center.
-
-The National Electrical Code should receive extensive navigation practice. Become comfortable using the index, definitions, chapters, articles, tables, exceptions, and cross-references. Candidates should practice finding information involving branch circuits, feeders, services, conductor sizing, overcurrent protection, grounding and bonding, wiring methods, raceways, cables, motors, transformers, equipment, and special installations.
-
-Supporting references also play an important role. OSHA Part 1926 covers construction safety requirements, while NFPA 70E addresses electrical workplace safety practices. Electrical theory and calculation references can support problem solving, and project-management books address planning, estimating, coordination, risk, and other responsibilities associated with professional contracting.
-
-Approved NASCLA references may be subject to rules regarding highlighting, underlining, indexing, tabs, and additional papers. Candidates should prepare their books in accordance with the current examination rules and practice with the same type of reference setup they plan to use on exam day.
-
-One effective study method is to time individual lookups. Read a practice question, determine the subject, select the appropriate book, locate the applicable information, and confirm the answer. Repeating this process helps build familiarity with the references and can reduce time spent searching during the actual exam.
-
-## Licensing Steps
-
-1. **Determine the Virginia credential you are pursuing.** Virginia regulates individual master electricians separately from contractor business licenses. Candidates should understand whether they are pursuing a master electrician license, serving as a contractor's qualified individual, or completing requirements for both.
-2. **Meet the applicable Virginia experience qualifications.** Applicants for master electrician licensure must satisfy the qualification pathways established by the Virginia Board for Contractors.
-3. **Complete the applicable electrical examination requirement.** Virginia participates in the NASCLA Accredited Electrical Examination Program and accepts the Electrical Contractor/Master Electrician examination.
-4. **Prepare with the approved reference materials.** Study the National Electrical Code, electrical theory, safety, project-management, energy-efficiency, and supporting electrical references.
-5. **Take and pass the applicable examination.** Candidates must achieve the passing score required for the NASCLA Electrical Contractor examination.
-6. **Complete the Virginia master electrician licensing process.** Submit the applicable application and supporting experience documentation through the Virginia Department of Professional and Occupational Regulation.
-7. **Complete contractor licensing requirements when operating a business.** A Virginia contractor firm performing electrical contracting must obtain the appropriate contractor license class and Electrical Contractors specialty and designate a qualified individual who meets Virginia requirements.
-
-## State Requirements
-
-The Virginia Board for Contractors, operating through the Department of Professional and Occupational Regulation, regulates contractor businesses and individual tradesmen engaged in electrical work. Virginia separates the individual master electrician credential from the contractor firm's business license.
-
-Virginia is a participating agency in the NASCLA Accredited Electrical Examination Program and accepts the Electrical Contractor/Master Electrician examination. Passing the NASCLA exam can satisfy an accepted electrical examination component, but candidates must still complete Virginia's licensing process and meet the state's applicable qualifications.
-
-For individual master electrician licensure, Virginia regulations establish experience pathways that include holding a valid journeyman license in the applicable trade for at least one year or documenting nine years of practical experience in the trade. Applicants must provide the documentation required by the Board for the qualification pathway they use.
-
-Contractor licensing is separate. Virginia contractor licenses consist of a license class and a classification or specialty. The license class determines the monetary level of projects that a contractor may perform, while the classification or specialty determines the type of construction work the contractor may undertake.
-
-Virginia contractor firms may hold Class A, Class B, or Class C licenses. Applicants for all three classes must complete eight hours of Board-approved pre-license education. For Class A and Class B applicants, the required pre-license education must be completed by a member of responsible management or the designated employee. For Class C applicants, a member of responsible management must complete the course.
-
-Every Virginia contractor must designate a qualified individual for each classification or specialty held by the business. For the Electrical Contractors specialty, the qualified individual must hold a valid Virginia Master Electrician tradesman license issued through the Board for Contractors.
-
-Virginia also establishes experience requirements for qualified individuals associated with contractor firms. The required experience depends on the contractor license class: one year for a Class C license, three years for a Class B license, and five years for a Class A license.
-
-Passing the NASCLA examination alone does not issue a Virginia master electrician or contractor license. Candidates must complete the appropriate Virginia application process and satisfy all requirements associated with the individual credential and contractor business license they intend to obtain.
-
 ## Reference Books
 
 This Virginia NASCLA Master Electrical Contractor Exam Book Package includes the following reference materials for exam preparation:
@@ -118,36 +59,6 @@ An electrical workplace-safety standard addressing practices and procedures desi
 A compact electrical field reference containing commonly used formulas, calculations, conversions, tables, and technical information useful for electrical problem solving and review.
 - **Understanding Electrical Theory for NEC Applications**
 A study reference connecting electrical theory, calculations, and fundamental electrical principles with practical applications of National Electrical Code requirements.
-
-## Test Information and Study Materials
-
-A reference-book package becomes most useful when candidates work with the materials throughout their preparation. Waiting until exam day to become familiar with the books can make an open-book examination significantly more difficult.
-
-Begin with the National Electrical Code. Review commonly tested electrical subjects such as branch circuits, feeders, services, conductor sizing, ampacity, overcurrent protection, grounding and bonding, wiring methods, raceways, cables, boxes, motors, transformers, and general equipment requirements. Practice finding the actual controlling provisions rather than memorizing article numbers without context.
-
-Electrical theory should be studied through active problem solving. Use the theory and calculation references to review voltage, current, resistance, power, circuit relationships, motors, transformers, and other principles. Work through calculations by identifying known values, choosing the correct formula, maintaining consistent units, and determining whether an NEC provision affects the final answer.
-
-Safety should be studied through both OSHA Part 1926 and NFPA 70E. Candidates should understand that these references address different aspects of construction and electrical workplace safety. Learning the organization of each book helps make safety lookups more efficient.
-
-Project-management study should address planning, estimating, communication, coordination, risk, scheduling, and other responsibilities associated with professional electrical contracting. The NASCLA Contractors Guide and project-management reference help expand preparation beyond technical installation topics.
-
-The ASHRAE/IES energy standard adds an energy-management component to the reference set. Candidates should become comfortable with its layout and terminology so that questions involving efficiency requirements can be researched more efficiently.
-
-Use timed reference practice as the examination approaches. Choose questions from different subject areas, identify the appropriate book, locate the answer, and track the time required. If a particular subject repeatedly requires long searches, devote additional study time to learning that portion of the reference.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical professionals prepare for the Virginia NASCLA Master Electrical Contractor examination with an organized approach to reference navigation, trade knowledge, electrical calculations, safety, Code application, and project-management review.
-
-Having the correct books is only one part of open-book exam preparation. Candidates also need to understand when each reference should be used and how to locate information quickly. Repeated work with the reference collection can help turn unfamiliar books into practical tools for solving examination questions.
-
-Trade-focused review helps reinforce the connection between electrical theory and Code requirements. Understanding the electrical principle behind a rule can make it easier to interpret a question, perform the correct calculation, and determine where supporting information is located.
-
-Practice-oriented preparation also helps identify individual weaknesses. One candidate may need additional work with grounding and bonding, while another may need more calculation practice. Other candidates may be comfortable with the NEC but need greater familiarity with OSHA, NFPA 70E, project-management resources, or energy-efficiency standards.
-
-Reference navigation should remain part of the study process from beginning to end. Becoming familiar with indexes, tables, article organization, formulas, terminology, and subject layout can reduce unnecessary searching and help candidates manage examination time more effectively.
-
-Pass Your NASCLA Exam Prep supports candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and a confidence-building study structure. The objective is to help candidates develop stronger preparation habits without guaranteeing examination results, licensing approval, or specific outcomes.
 
 ## Frequently asked questions
 

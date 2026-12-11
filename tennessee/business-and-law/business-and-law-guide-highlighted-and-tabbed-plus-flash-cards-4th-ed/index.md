@@ -84,129 +84,6 @@ The NASCLA Tennessee 4th Edition brings these subjects together in an organized 
 
 These preparation resources work together. Read the appropriate chapter, review the highlighted material, use the installed tabs to find supporting information, and reinforce important concepts with the flash cards.
 
-## Exam Details
-
-The **Tennessee Board for Licensing Contractors**, within the Tennessee Department of Commerce and Insurance, oversees contractor licensing for regulated construction activities.
-
-Contractor applicants generally complete the Tennessee Contractor Business and Law examination. Certain classifications also require a separate technical trade examination.
-
-Beginning July 1, 2026, **Prov became the examination administrator** for new Tennessee contractor examination scheduling.
-
-**Tennessee Contractor Business and Law Examination Information:**
-
-- **Examination:** Tennessee Contractor Business and Law
-- **Licensing Authority:** Tennessee Board for Licensing Contractors
-- **Testing Provider:** Prov
-- **Examination Format:** Open book, computer-based
-- **Number of Questions:** 50
-- **Time Allowed:** 150 minutes
-- **Passing Score:** 73%
-- **Authorized Reference:** NASCLA Contractors Guide to Business, Law and Project Management, Tennessee 4th Edition
-
-**Tennessee Business and Law Examination Content Outline:**
-
-- Business Organization — 4 questions
-- Licensing — 5 questions
-- Estimating and Bidding — 7 questions
-- Contracts — 6 questions
-- Project Management — 4 questions
-- Risk Management — 4 questions
-- OSHA Safety — 5 questions
-- Financial Management — 3 questions
-- Labor Law — 5 questions
-- Tax Law — 5 questions
-- Lien Law — 2 questions
-
-Estimating, contracts, licensing, safety, labor law, and taxation represent important areas of examination preparation. Candidates should review every subject while allocating sufficient attention to unfamiliar concepts.
-
-Technical trade examinations cover separate construction subjects. The Tennessee NASCLA 4th Edition supports Business and Law preparation rather than replacing specialized trade references.
-
-## Open Book Test
-
-The **Tennessee Contractor Business and Law examination is an open-book test**. Candidates may consult the authorized NASCLA Tennessee 4th Edition reference during testing.
-
-Prov permits highlighting and permanent tabs in authorized reference books. Movable tabs and Post-it notes are prohibited, and candidates may not mark the reference during testing.
-
-**Important Tennessee Open-Book Examination Guidelines:**
-
-- Bring the authorized NASCLA Tennessee 4th Edition reference.
-- Become familiar with the table of contents and chapter organization before examination day.
-- Highlighting is allowed in approved reference publications.
-- Permanent tabs must comply with examination-center requirements.
-- Movable tabs and sticky notes are not permitted.
-- Marking reference materials during the examination is prohibited.
-- Reference books are subject to inspection by testing personnel.
-- Only authorized examination materials may be used in the testing room.
-
-**IMPORTANT: TESTING FACILITY TAB ACCEPTANCE**
-
-Please note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-**Flash Cards:** The included flash cards are supplemental study materials for use before the examination. They are not authorized examination-room references.
-
-Open-book preparation involves learning the material and practicing how to locate information. The professionally prepared manual supports both activities through highlighted passages and convenient chapter indexing.
-
-## Licensing Steps
-
-The Tennessee Board for Licensing Contractors administers contractor licensing through a process involving classification selection, examinations, business documentation, and Board approval.
-
-**Step 1: Identify Your Contractor Classification**
-
-Determine which Tennessee license classification corresponds to the construction services your business intends to perform.
-
-**Step 2: Review Examination Requirements**
-
-Identify the Business and Law examination and any technical trade examination required for the requested classification.
-
-**Step 3: Identify the Qualifying Agent**
-
-Determine which individual will complete the required examination or examinations on behalf of the contractor business.
-
-**Step 4: Prepare for Business and Law**
-
-Study the highlighted NASCLA Tennessee 4th Edition and use the installed tabs and flash cards to reinforce important subjects.
-
-**Step 5: Prepare for the Applicable Trade Examination**
-
-Review construction methods, technical subjects, and authorized trade references associated with the selected classification.
-
-**Step 6: Complete the Required Examinations**
-
-Schedule and pass the applicable examinations through the authorized testing provider.
-
-**Step 7: Prepare Business Documentation**
-
-Assemble the required financial statements, business registration information, and supporting materials.
-
-**Step 8: Submit the Contractor License Application**
-
-Complete the Board's application process and provide the required examination and business documentation.
-
-**Step 9: Obtain Licensing Approval**
-
-Satisfy the remaining Board requirements before performing construction activities requiring a Tennessee contractor license.
-
-## State Requirements
-
-The **Tennessee Board for Licensing Contractors** regulates contractor licensing and establishes professional requirements for construction businesses operating within applicable classifications.
-
-Licensing obligations depend on the type of construction work, the requested classification, and the contractor's business structure.
-
-**Important Tennessee Contractor Licensing Responsibilities:**
-
-- **Appropriate Classification:** Obtain authorization corresponding to the construction work performed.
-- **Business and Law Examination:** Meet the applicable examination requirement.
-- **Trade Examination:** Complete a technical examination when required.
-- **Qualifying Agent:** Identify an individual who meets the relevant examination qualification requirements.
-- **Business Documentation:** Provide the required organizational and registration information.
-- **Financial Responsibility:** Submit financial information associated with the requested licensing authorization.
-- **Insurance:** Meet applicable insurance requirements.
-- **Professional Compliance:** Follow Tennessee contractor licensing laws and Board regulations.
-
-Tennessee recognizes contractor classifications covering residential, commercial, industrial, mechanical, electrical, and other construction activities.
-
-Certain mechanical and plumbing examination classifications require Board preapproval before testing. Contractors must follow the procedures associated with their intended classifications.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Tennessee 4th EditionIncluded Book:** The professionally highlighted and tabbed Tennessee NASCLA 4th Edition reference manual. It addresses business organization, contractor licensing, insurance, estimating, contracts, scheduling, project management, safety, financial administration, taxation, labor law, and construction liens. ISBN-13: 978-1-948558-36-5.
@@ -214,30 +91,6 @@ Certain mechanical and plumbing examination classifications require Board preapp
 **Included Study Materials:** One professionally highlighted and tabbed NASCLA Tennessee 4th Edition reference book and supplemental flash cards.
 
 Technical examination books and online preparation courses are separate resources.
-
-## Test Information and Study Materials
-
-The NASCLA Tennessee 4th Edition organizes contractor business and law information into major subject areas that support examination preparation and professional business knowledge.
-
-**Business Planning and Startup**
-
-This material introduces the fundamentals of establishing and organizing a construction business.
-
-Topics include developing business plans, choosing organizational structures, understanding licensing and insurance responsibilities, and gaining fundamental management and marketing knowledge.
-
-**Construction Business Operations**
-
-This portion focuses on everyday construction business responsibilities, including estimating, construction contracts, scheduling, project management, safety, environmental responsibilities, and relationships with employees, subcontractors, and customers.
-
-These concepts help candidates understand how projects are planned, coordinated, supervised, and administered.
-
-**Business Administration**
-
-Administrative subjects include financial management, taxation fundamentals, and construction lien laws.
-
-These areas address responsibilities associated with maintaining business records, managing finances, and understanding legal obligations.
-
-The Tennessee-specific material also helps readers understand state contracting requirements alongside broader construction business principles.
 
 ## How to Study with the Included Flash Cards
 
@@ -304,20 +157,6 @@ This bundle is designed for Tennessee contractor licensing candidates preparing 
 - Construction business owners reviewing administrative responsibilities
 
 The combination of a professionally prepared reference and supplemental flash cards is particularly useful for candidates who prefer organized reading, chapter indexing, and active-recall study techniques.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that contractor licensing preparation requires knowledge beyond technical construction methods. Candidates must also understand licensing, business organization, construction contracts, estimating, financial administration, and project management.
-
-The Tennessee NASCLA Highlighted & Tabbed Contractor's Guide to Business, Law and Project Management, 4th Edition + Flash Cards Bundle supports these preparation goals by combining an authorized examination reference with complementary study materials.
-
-Professional highlighting helps direct attention toward important passages. Pre-installed chapter tabs make it easier to locate information, while supplemental flash cards encourage regular review and active recall.
-
-Pass Your NASCLA Exam Prep supports students through organized study guidance, trade-focused review, practice-oriented preparation, reference-navigation strategies, and confidence-building study structure.
-
-For experienced construction professionals, Business and Law subjects may require a different approach from technical fieldwork. Dedicated preparation helps connect construction experience with the administrative responsibilities of operating a contracting business.
-
-Our goal is to help candidates develop productive study habits, strengthen their understanding of important concepts, and approach Tennessee contractor licensing examinations with greater confidence.
 
 ## Frequently asked questions
 

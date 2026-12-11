@@ -52,59 +52,6 @@ The package price is **$3,155** plus an **$850 refundable deposit**, for a **tot
 - **Total Initial Payment:** $4,005.
 - **Order Processing:** Please allow up to 15 business days for The 1 Package book orders.
 
-## Exam Details
-
-The NASCLA Accredited Electrical Examination Program includes an examination for Electrical Contractors, Master Electricians, and Unlimited Electricians. New Mexico participates in the program through the Construction Industries Division and accepts the NASCLA Electrical Contractor/Master Electrician examination in lieu of the trade examination for the **EE98** classification when applicable New Mexico requirements are met.
-
-New Mexico also places an additional condition on candidates using the NASCLA electrical examination pathway. Candidates must provide a letter of good standing from another state agency showing that they have been licensed for at least one year. Passing the NASCLA examination by itself does not issue a New Mexico EE98 contractor license. The applicant must still complete the qualifying-party, Business and Law, application, and contractor licensing requirements established by New Mexico.
-
-NASCLA electrical preparation requires broad technical knowledge. Candidates should prepare for subjects involving electrical theory, National Electrical Code requirements, wiring and protection, wiring methods and materials, electrical equipment, grounding and bonding, calculations, electrical safety, project management, special occupancies, special equipment, and other concepts associated with professional electrical contracting.
-
-The electrical references included with The 1 Package allow candidates to prepare across several knowledge areas rather than relying on a single code book. The 2023 National Electrical Code supports code navigation, while references such as *Delmar's Standard Textbook of Electricity*, *Ugly's Electrical References*, and *Understanding Electrical Theory for NEC Applications* reinforce theory, calculations, practical electrical concepts, and code application.
-
-Safety preparation is supported by OSHA 29 CFR Part 1926 and NFPA 70E. Project-management and business references help students prepare for responsibilities beyond electrical installation, including planning, coordination, contracts, estimating, financial organization, safety management, and professional business operations.
-
-## Open Book Test
-
-The NASCLA Electrical Contractor/Master Electrician examination is an **open book test** using authorized reference materials under the examination program's testing rules. New Mexico's Contractor Business and Law examination is also an **open book examination** using approved references.
-
-Open-book testing requires more than simply having the references available. Candidates need to recognize the subject of a question, determine which book is most likely to contain the applicable information, locate the correct section, and apply that information within the time allowed.
-
-Electrical candidates may work with multiple references covering code requirements, theory, safety, project management, energy standards, calculations, and business responsibilities. Efficient navigation becomes an important exam-preparation skill. A candidate who understands the organization of the NEC and supporting references can spend less time searching and more time interpreting the question and confirming the answer.
-
-**All books included with The 1 Package are highlighted and tabbed** to support organized preparation. Candidates should use the prepared books throughout their study program so they become familiar with the tabs, highlighted sections, indexes, tables, chapters, and common reference locations.
-
-For the New Mexico Contractor Business and Law examination, permitted references include the NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition; New Mexico Construction Industries Licensing Act; and New Mexico Contractor's License Requirement. Candidates should become comfortable navigating these materials for questions involving licensing, business operations, contracts, project management, and contractor responsibilities.
-
-## Licensing Steps
-
-The NASCLA examination provides an accepted trade-examination pathway, but New Mexico electrical contractor licensing involves additional requirements. The Construction Industries Division regulates contractor licensing, while licensing and examination services are handled through PSI.
-
-1. **Identify the appropriate classification.** The NASCLA Electrical Contractor/Master Electrician examination is accepted in lieu of the trade examination for the New Mexico EE98 classification when applicable requirements are satisfied.
-2. **Prepare for the NASCLA electrical examination.** Study electrical theory, NEC requirements, safety, wiring, equipment, calculations, project management, and other examination subjects using the included references and course materials.
-3. **Complete the NASCLA examination process.** Candidates must follow the applicable NASCLA examination application and testing procedures.
-4. **Meet New Mexico's NASCLA acceptance condition.** Candidates using this pathway must provide a letter of good standing from another state agency showing at least one year of licensure.
-5. **Complete the qualifying-party requirements.** New Mexico requires the qualifying party to meet applicable experience, documentation, examination, and application requirements.
-6. **Satisfy the Contractor Business and Law requirement.** New Mexico contractors must satisfy the applicable Business and Law requirement in addition to the trade requirement.
-7. **Complete the contractor license application.** Once the qualifying-party requirements are satisfied, the business entity proceeds through the applicable New Mexico contractor licensing process.
-8. **Establish the business entity.** The 1 Package includes Business Formation support for an LLC or Corporation.
-9. **Obtain an EIN.** EIN Filing with the IRS is included to support business banking, taxes, employee hiring, and professional business operations.
-10. **Organize contractor compliance.** Contractor Compliance Guidance is included to help customers understand responsibilities associated with operating a licensed electrical contracting business in New Mexico.
-
-Application Service is included to help organize the licensing paperwork involved in moving through the process. This allows candidates to work on exam preparation while receiving support with the administrative side of the contractor licensing path.
-
-## State Requirements
-
-New Mexico construction contracting is regulated by the Construction Industries Division of the Regulation and Licensing Department. Businesses performing regulated construction work must operate under the appropriate contractor classification and meet the requirements connected with that license.
-
-A qualifying party is the individual whose experience and qualifications support the licensed business entity for a particular classification. Electrical contractor applicants must follow the experience, application, examination, and documentation requirements applicable to the classification they are pursuing.
-
-For the EE98 pathway covered by this package, New Mexico accepts the NASCLA Electrical Contractor/Master Electrician examination in lieu of the state trade examination when the applicable acceptance requirements are satisfied. Candidates using this pathway must also provide the required letter of good standing from another state agency documenting at least one year of licensure.
-
-The Contractor Business and Law requirement remains an important part of New Mexico contractor qualification. Contractors need to understand licensing obligations, contracts, financial management, project responsibilities, safety, business organization, and compliance in addition to possessing technical electrical knowledge.
-
-Passing the NASCLA electrical examination should not be interpreted as receiving a national electrical contractor license. NASCLA provides an examination credential accepted by participating jurisdictions. New Mexico retains authority over whether an applicant meets the state's EE98 licensing requirements.
-
 ## Reference Books
 
 Plan your study schedule accordingly so you have your materials in hand before scheduling your exam date. Please allow up to 15 business days for The 1 Package book orders.
@@ -148,36 +95,6 @@ Supports questions involving New Mexico construction licensing statutes and cont
 Supports questions involving New Mexico contractor licensing rules and administrative requirements.
 
 Approved New Mexico examination references must comply with testing-center requirements. Reference materials may be highlighted, underlined, and indexed before the examination. Candidates should become familiar with the specific examination rules before test day.
-
-## Test Information and Study Materials
-
-A strong NASCLA Master Electrical Contractor preparation plan should combine technical electrical study with repeated reference navigation. Candidates should avoid relying exclusively on NEC memorization. Preparation should include electrical theory, calculations, safety, wiring methods, grounding and bonding, electrical equipment, energy requirements, project management, and practical contracting concepts.
-
-Use the **2023 National Electrical Code** regularly during study sessions. Practice locating articles, definitions, tables, notes, exceptions, and cross-references. Learning how the NEC is organized can help candidates approach unfamiliar questions more efficiently.
-
-Electrical theory should be studied alongside code material. Use *Delmar's Standard Textbook of Electricity*, *Understanding Electrical Theory for NEC Applications*, and *Ugly's Electrical References* to strengthen familiarity with circuits, voltage, current, resistance, power, loads, conductors, formulas, conversions, and other electrical fundamentals.
-
-Safety preparation should include both general construction safety and electrical workplace safety. OSHA 29 CFR Part 1926 supports construction safety study, while NFPA 70E addresses electrical workplace safety practices.
-
-Project-management material should also receive dedicated study time. Electrical contractors may coordinate employees, materials, schedules, subcontractors, safety responsibilities, documentation, and customer requirements. Understanding project-management concepts helps connect technical electrical knowledge with professional contractor operations.
-
-Use the highlighted and tabbed books during practice-oriented review. Read the question, identify the subject, determine the most likely reference, locate the applicable section, and confirm the answer. Repeating this process helps develop a consistent method for open-book testing.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep combines electrical exam preparation, contractor licensing support, and business setup services to create a more organized path for candidates pursuing the New Mexico EE98 licensing process through the NASCLA electrical examination pathway.
-
-**All included books are highlighted and tabbed** to support organized study and efficient reference navigation. This allows students to spend more time learning how electrical concepts, code requirements, safety standards, and business subjects connect instead of beginning with unorganized reference materials.
-
-The package includes **1 year of course access**, giving students time to study electrical theory, NEC navigation, safety, calculations, wiring requirements, electrical equipment, project-management concepts, and business-law material through a structured preparation process.
-
-**Application Service is included** to support the licensing process alongside exam preparation. This helps customers organize the paperwork associated with pursuing the applicable New Mexico contractor license.
-
-**Business Formation for an LLC or Corporation is included** to help establish the legal business entity used for professional electrical contracting operations. **EIN Filing with the IRS is also included**, supporting common business needs such as opening business bank accounts, managing taxes properly, hiring employees, and operating the company professionally.
-
-**Contractor Compliance Guidance is included** to assist customers in understanding New Mexico contractor responsibilities and organizing the compliance side of operating a licensed contracting business.
-
-Pass Your NASCLA Exam Prep supports candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, licensing assistance, and business setup support. The package does not guarantee an examination result or contractor license approval, but it provides a structured system for candidates who want to prepare seriously for the technical, licensing, and business responsibilities involved in electrical contracting.
 
 ## Frequently asked questions
 

@@ -41,44 +41,6 @@ This product is the **book set** only. It is not an online course. If you also w
 - **Better open-book workflow:** A single “home base” for building navigation habits (table of contents, index, and quick section familiarity) across every major topic tested.
 - **Less last-minute scrambling:** Fewer delays caused by missing books when you shift from studying to timed practice.
 
-## Exam Details
-
-Georgia uses the **NASCLA – Accredited Examination for Commercial General Building Contractors** to satisfy the trade exam requirement for **General Contractor** and **General Contractor Limited Tier** licensing paths. Georgia also requires a separate **Georgia Business & Law** exam. Your licensing path may vary by application type, but the exam structure is consistent: you must plan for **two exams**.
-
-- **NASCLA Commercial General Building Contractors exam:** 115 questions
-- **Time allowed:** 330 minutes
-- **Minimum passing score:** 70% (81 correct)
-- **Georgia Business & Law exam (separate requirement):** 50 questions, 120 minutes, minimum passing score 70% (35 correct)
-
-**Code edition rule (critical for test day):** For code questions, the exam is based only on the code edition listed for the exam. For non-code references, later editions may be acceptable as they become available. Because this impacts what you’re allowed to use (and what the exam is built from), always match your books to your testing window.
-
-## Open Book Test
-
-The Georgia NASCLA Commercial General Building Contractors exam is an **Open Book Test**. That does not mean “easy,” and it does not mean “look everything up.” It means you can bring approved references into the exam room and use them strategically to confirm details.
-
-**Reference handling rules you must follow:**
-
-- References may be **highlighted**, **underlined**, and/or **indexed**, but must be otherwise unmarked (not written in).
-- References may not contain additional papers (loose or attached).
-- References may be tabbed/indexed with **permanent tabs only**. Temporary tabs must be removed before the exam begins.
-- References are not provided in the examination center—candidates must supply their own.
-
-**How this Complete Book Set helps:** Having the full reference library reduces the chances you lose points because a question references a topic covered in a book you don’t have. It also helps you build repetition with the same material, which is one of the fastest ways to improve open-book speed and reduce second-guessing.
-
-## Licensing Steps
-
-1. **Choose your Georgia license path:** General Contractor or General Contractor Limited Tier (and whether you are applying as an individual or qualifying agent).
-2. **Submit your Georgia application:** Exam eligibility is determined by the state board process, and you will follow the state’s application requirements.
-3. **Plan for two exams:** Schedule preparation for both the NASCLA Commercial General Building exam and the Georgia Business & Law exam.
-4. **Prepare with compliant references:** Match your books to the published reference list and your testing window—especially code editions.
-5. **Practice timed navigation:** Use your complete library to build “find-and-confirm” speed before exam day.
-
-## State Requirements
-
-Georgia contractor licensing is regulated through the state’s professional licensing system. Requirements can vary based on your license classification and application type (such as individual vs. qualifying agent). This Complete Book Set is designed to support the **exam portion** of the process by helping you prepare with the correct scope of materials for the NASCLA Commercial General Building Contractors exam and the Business & Law reference you listed.
-
-**Important:** Approvals and timelines are controlled by the State of Georgia and the applicable licensing board. This product is a study resource and does not guarantee eligibility, approval, or exam outcomes.
-
 ## Reference Books
 
 This Complete Book Set includes the following titles exactly as you provided. Where the exam reference list allows later editions for non-code references, you may be able to use newer printings; for code books, the exam is based on the listed code edition for your test window.
@@ -133,23 +95,6 @@ Stormwater compliance fundamentals used for sitework/environmental responsibilit
 EIFS standards that support building envelope concepts and moisture protection considerations.
 - **Mechanical and Electrical Systems for Construction Managers, 4th Edition, 2023**
 MEP systems overview for construction managers, supporting mechanical/plumbing/electrical systems questions and coordination concepts.
-
-## Test Information and Study Materials
-
-- **Train for pace, not just knowledge:** With 115 questions in 330 minutes, you need a system. Practice moving forward, flagging tough questions, and avoiding time traps.
-- **Use open-book strategically:** Answer from understanding first. Use your books to confirm details (tables, exceptions, specific code language) instead of searching for every answer.
-- **Build a clean navigation setup:** Permanent tabs and careful indexing can help, but over-tabbing can slow you down. Keep your system readable and consistent.
-- **Keep books exam-compliant:** Avoid loose papers, taped inserts, photocopies, or handwritten notes added to the books. Those can create check-in issues.
-- **Plan for Georgia’s second exam:** Don’t wait until after NASCLA to start Business & Law. Build a schedule that keeps both requirements moving.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps you turn a large reference library into an organized study plan. The NASCLA Commercial General Building exam is broad by design, which is why many capable contractors still struggle—too much material, not enough structure, and not enough timed practice. Pass Your NASCLA Exam Prep supports your goal by helping you study the right way: focused, practice-oriented, and aligned to the exam’s real demands.
-
-- **Organized study guidance:** A clearer plan for working through major knowledge areas without getting scattered.
-- **Practice-oriented preparation:** Reinforces learning through application so you’re training for exam-style decisions, not just reading.
-- **Reference navigation habits:** Supports efficient “find-and-confirm” lookups when you truly need the book, helping protect pace on a long exam.
-- **Confidence-building structure:** A steady routine reduces overwhelm and helps you approach test day with clearer timing and less second-guessing.
 
 ## Frequently asked questions
 

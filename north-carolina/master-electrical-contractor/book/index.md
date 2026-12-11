@@ -41,65 +41,6 @@ Review electrical principles, explore practical installation scenarios, strength
 
 **Explore ACE:** [Meet Your Personal AI Exam Coach](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach).
 
-## Exam Details
-
-The NASCLA Master Electrical Contractor examination is administered by **PSI** through the NASCLA Accredited Electrical Examination Program.
-
-North Carolina accepts passing results from this examination for several electrical contractor classifications, including Limited, Intermediate, and Unlimited.
-
-- **Examination:** NASCLA Accredited Trade Examination for Electrical Contractors (Master Electricians/Unlimited Electricians).
-- **Accrediting Organization:** National Association of State Contractors Licensing Agencies (NASCLA).
-- **Testing Provider:** PSI Services.
-- **North Carolina Licensing Authority:** North Carolina State Board of Examiners of Electrical Contractors.
-- **Scored Questions:** 100.
-- **Additional Questions:** 10 unscored experimental questions.
-- **Time Allowed:** 270 minutes, or 4 hours and 30 minutes.
-- **Passing Score:** 75 correct answers out of 100 scored questions.
-- **Examination Format:** Open book.
-- **Testing Method:** Computer-based.
-- **Electrical Code Reference:** National Electrical Code, 2020 or 2023 Edition.
-
-The examination covers electrical installation principles, technical calculations, equipment, wiring methods, special occupancies, project management, and safety.
-
-**Examination content update:** NASCLA has published a revised subject outline effective January 1, 2027. Candidates testing through December 31, 2026, use the earlier outline described below.
-
-## Open Book Test
-
-The **NASCLA Master Electrical Contractor examination is an open book test**. Candidates may bring designated technical publications into the PSI examination center.
-
-Open book testing requires familiarity with the National Electrical Code, safety standards, electrical reference materials, and the organization of technical information.
-
-Approved reference publications must be supplied by the candidate. The testing center does not provide these books.
-
-References may be highlighted, underlined, and indexed before examination day. Permanent tabs are permitted, but handwritten notes, temporary tabs, and additional loose papers are prohibited.
-
-Optional electrical code indexes are permitted under separate restrictions and must not contain highlighting, markings, or tabs.
-
-PSI supplies a physical diagram and blueprint packet for applicable examination questions. Candidates may also use a permitted silent, nonprinting, nonprogrammable calculator.
-
-Practice locating conductor tables, grounding requirements, equipment provisions, and calculation procedures. Efficient reference navigation supports better use of the examination time.
-
-ACE introduces structured technical explanations and study guidance to reinforce these skills. The AI tutor is not an approved examination-room reference.
-
-## Licensing Steps
-
-North Carolina recognizes NASCLA Master Electrical Contractor examination results as an alternative route for satisfying the applicable technical examination requirement.
-
-1. **Review NASCLA examination requirements:** Understand the electrical examination content, reference publications, and testing rules.
-2. **Apply through NASCLA:** Submit the examination application through NASCLA's National Examination Database.
-3. **Receive examination authorization:** Obtain approval to schedule through PSI.
-4. **Prepare for the examination:** Review electrical codes, calculations, installation procedures, and safety requirements.
-5. **Schedule with PSI:** Select an examination appointment after receiving authorization.
-6. **Complete the examination:** Take the NASCLA Master Electrical Contractor examination and meet the passing score.
-7. **Submit your transcript:** Arrange electronic delivery of the passing NASCLA examination transcript to the North Carolina electrical licensing Board.
-8. **Select your license classification:** Apply for the appropriate North Carolina electrical contractor classification.
-9. **Complete state-specific requirements:** Submit qualifying information, character statements, and the North Carolina Laws, Rules and Business Practices examination.
-10. **Complete licensing procedures:** Provide the additional documentation applicable to the selected classification before license issuance.
-
-NASCLA examination approval provides one year of eligibility, with up to three examination attempts during that period.
-
-Passing the NASCLA examination satisfies an accepted technical examination requirement but does not independently issue a North Carolina electrical contractor license.
-
 ## North Carolina State Requirements
 
 The **North Carolina State Board of Examiners of Electrical Contractors** regulates electrical contractor licensing under Chapter 87, Article 4 of the North Carolina General Statutes.
@@ -155,22 +96,6 @@ An optional electrical code index intended to help locate NEC information effici
 An optional NEC keyword reference for locating electrical code topics and provisions.
 
 Optional indexes must remain unmarked, without highlighting or tabs. The physical diagram and blueprint packet is supplied by PSI at the examination center.
-
-## Test Information and Study Materials
-
-The examination content outline effective through December 31, 2026, contains 100 scored questions across nine categories:
-
-- **Project Design and Management:** 8 questions.
-- **Safety:** 9 questions.
-- **Electrical Theory and Principles:** 11 questions.
-- **General Code Requirements:** 17 questions.
-- **Wiring and Protection:** 17 questions.
-- **Wiring Methods and Materials:** 16 questions.
-- **Equipment for General Use:** 13 questions.
-- **Special Occupancies, Special Equipment and Special Conditions:** 8 questions.
-- **Communication Systems:** 1 question.
-
-General code requirements, wiring and protection, and wiring methods represent major preparation priorities.
 
 ## Electrical Theory and Calculations
 
@@ -243,22 +168,6 @@ Study electrical drawings, specifications, estimating concepts, and project admi
 Review the relationship between construction plans, electrical installations, and contractor responsibilities.
 
 Practice interpreting simplified diagrams and identifying the technical information required for electrical planning.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports electrical professionals preparing for contractor licensing examinations through organized study guidance, trade-focused technical review, and practice-oriented preparation.
-
-With ACE, Pass Your NASCLA Exam Prep introduces personalized AI-supported learning designed to reinforce electrical theory, NEC requirements, wiring methods, safety, equipment installation, and technical calculations.
-
-The **North Carolina NASCLA Master Electrical Contractor Exam Prep Free Demo Personal AI Tutor** provides an introduction to structured preparation for the NASCLA electrical examination accepted by North Carolina.
-
-ACE encourages candidates to revisit difficult subjects, explore explanations, and build consistent study habits.
-
-Reference navigation is particularly valuable for an open book examination with multiple technical publications. Organized review supports familiarity with electrical code provisions and related standards.
-
-Whether you are pursuing Limited, Intermediate, or Unlimited electrical contractor licensing, the ACE free demo introduces an interactive way to strengthen examination preparation.
-
-**Explore NASCLA Master Electrical Contractor exam preparation with ACE by 1 Exam Prep.** Visit the [ACE Personal AI Exam Coach page](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach) to discover the learning experience.
 
 ## Frequently asked questions
 

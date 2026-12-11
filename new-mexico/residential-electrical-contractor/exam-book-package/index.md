@@ -49,81 +49,6 @@ This exam book package includes the National Electrical Code 2023, Code of Feder
 
 The package gives candidates references for National Electrical Code navigation, construction safety, electrical safe-work practices, electrical formulas, theory, fire alarm systems, product safety communication, residential construction, business operations, and project management. Studying from a complete reference library helps candidates connect technical subjects instead of treating each code or standard as an isolated source.
 
-## Exam Details
-
-The NASCLA Accredited Electrical Examination Program offers standardized electrical trade examinations for participating licensing agencies. The program includes examinations for Electrical Contractors or Master Electricians, Journeyman Electricians, and **Residential Electrical Contractors**.
-
-The New Mexico Construction Industries Division currently accepts all three NASCLA electrical examination categories, including the Residential Electrical Contractor examination. The examination may be used in place of the applicable trade examination for New Mexico's EE-98 license and journeyman certificate pathway, but the applicant must still meet state licensing requirements.
-
-The Residential Electrical Contractor examination is designed around electrical installations, service, repair, maintenance, safety, and other responsibilities commonly associated with residential electrical work. Candidates should prepare across a broad range of subjects, including:
-
-- Electrical theory and practical calculations
-- Personal and jobsite safety
-- Project design, estimating, and management
-- National Electrical Code requirements
-- Grounding and bonding
-- Circuit protection and installation
-- Residential wiring methods and practices
-- Electrical tools and test equipment
-- Special electrical systems and equipment
-- Fire alarm and signaling systems
-- Residential construction requirements
-- Contractor business and project management concepts
-
-NASCLA examination applications are submitted through the NASCLA National Examination Database. The current application fee is **$65**. NASCLA states that applications are typically processed within seven business days, and approved applications are valid for **one year from the approval date**.
-
-Candidates currently receive **three attempts** to take the examination during the one-year eligibility period. After an application is approved, the testing provider sends the candidate scheduling information and the applicable test-taker identification information.
-
-After passing, candidates can have their NASCLA transcript electronically transmitted to a participating regulatory agency through the National Examination Database. New Mexico then pairs the transcript with the applicant's licensing materials and evaluates the remaining requirements.
-
-## Open Book Test
-
-The NASCLA Residential Electrical Contractor examination is an **open book test**. NASCLA identifies all three examinations in its Accredited Electrical Examination Program as open-book electrical trade examinations.
-
-Open-book testing makes reference navigation an important part of preparation. Candidates should become familiar not only with the content of the books but also with how each reference is organized. The goal is to recognize a question's subject, choose the correct book, locate the applicable provision, table, definition, formula, or technical requirement, and apply that information correctly.
-
-The **National Electrical Code, NEC, 2023** should receive substantial attention. Candidates should practice using the index, Article 100 definitions, individual articles, tables, exceptions, notes, and cross-references. Residential electrical questions can involve services, feeders, branch circuits, conductor sizing, grounding and bonding, overcurrent protection, wiring methods, equipment, and special systems.
-
-Electrical theory should also be studied actively. Understanding voltage, current, resistance, power, series and parallel circuits, alternating-current fundamentals, motors, transformers, and electrical loads can make it easier to determine which formula or NEC requirement applies to a problem.
-
-OSHA 29 CFR Part 1926 supports preparation involving construction-industry safety. NFPA 70E focuses specifically on electrical safety in the workplace. NFPA 72 supports fire alarm and signaling-system study. The International Residential Code provides broader residential construction context.
-
-Ugly's Electrical References and Understanding Electrical Theory for NEC Applications support formulas, calculations, and electrical principles. ANSI Z535.4-2023 addresses product safety signs and labels, while the NASCLA Contractors Guide supports study of contractor business, law, and project-management concepts.
-
-A useful open-book study routine is to work practice-oriented questions with the books nearby. Identify the technical subject first, choose the appropriate reference, find the supporting information, and then solve or confirm the answer. Repeated navigation builds familiarity with the library while reinforcing trade knowledge.
-
-## Licensing Steps
-
-Passing the NASCLA Residential Electrical Contractor examination does not automatically issue a New Mexico electrical license. Applicants must complete the licensing or certification process administered through the New Mexico Construction Industries Division.
-
-1. **Determine the New Mexico credential you are pursuing.** Identify whether your intended work requires an EE-98 contractor license, a journeyman certificate, or another applicable electrical classification.
-2. **Review the qualification requirements.** Experience and documentation requirements depend on the specific credential being requested.
-3. **Confirm that the NASCLA pathway applies.** New Mexico accepts the NASCLA Residential Electrical Contractor examination in lieu of the applicable trade examination for the EE-98 license and journeyman certificate pathway.
-4. **Meet the good-standing requirement.** Candidates using the NASCLA pathway must provide a letter of good standing from another state licensing agency demonstrating at least one year of licensure.
-5. **Apply for the NASCLA examination.** Submit the application through the NASCLA National Examination Database.
-6. **Study the examination references.** Prepare using the NEC, safety standards, electrical theory resources, residential code, fire alarm reference, and contractor business material.
-7. **Take and pass the examination.** Follow the current testing-provider procedures and authorized-reference requirements.
-8. **Transmit the NASCLA transcript.** Send the passing examination transcript to the applicable New Mexico licensing authority through the National Examination Database.
-9. **Complete the New Mexico application process.** Submit the required experience, qualifying-party, business, or journeyman documentation associated with the credential being requested.
-
-## State Requirements
-
-Electrical contractor licensing and journeyman certification in New Mexico are administered through the **Construction Industries Division of the New Mexico Regulation and Licensing Department**. New Mexico maintains several electrical contractor and journeyman classifications covering different scopes of electrical work.
-
-The **EE-98 Residential and Commercial Electrical** contractor classification is a broad electrical classification covering qualifying residential and commercial electrical work within the scope established by New Mexico law. New Mexico currently requires **four years of experience** for the EE-98 contractor classification.
-
-New Mexico also maintains the **ER-1 Residential Electrical Wiring** contractor classification. This classification is limited to qualifying residential electrical wiring and currently requires **two years of experience**. Its scope includes one- and two-family dwelling units and certain qualifying multifamily dwelling configurations. It does not authorize commercial-use wiring such as hotels, motels, and similar occupancies.
-
-The NASCLA Residential Electrical Contractor examination is accepted by New Mexico in lieu of the applicable trade examination for the EE-98 license and journeyman certificate pathway. Applicants using NASCLA must also provide the required letter of good standing showing at least one year of licensure through another state agency.
-
-New Mexico contractor licensing and individual journeyman certification are separate credentials. A contractor license applies to the contracting business and qualifying party, while a journeyman certificate applies to an individual performing electrical work within the scope of the applicable certificate.
-
-New Mexico also maintains a reciprocity pathway for the **EE-98J Residential and Commercial Electrical journeyman classification**. The Construction Industries Division identifies EE-98J as the only journeyman classification currently reciprocated and requires 8,000 hours of experience for the reciprocity pathway.
-
-New Mexico currently recognizes EE-98J reciprocity from Alaska, Arkansas, Colorado, Idaho, Montana, Nebraska, Oklahoma, South Dakota, Texas, and Wyoming. Reciprocity is separate from NASCLA examination acceptance and should not be confused with the NASCLA trade-exam waiver process.
-
-Applicants must perform electrical work only within the scope of the credential issued and comply with applicable New Mexico permitting, inspection, code, and licensing requirements.
-
 ## Reference Books
 
 - **National Electrical Code, NEC, 2023**
@@ -144,36 +69,6 @@ A study resource focused on strengthening electrical theory and connecting volta
 A safety standard addressing product safety signs and labels used to communicate hazards, warnings, cautions, and other important safety information.
 - **International Residential Code (IRC), 2024**
 A residential construction code reference supporting understanding of dwelling construction and the building conditions in which residential electrical systems and equipment are installed.
-
-## Test Information and Study Materials
-
-A strong New Mexico NASCLA Residential Electrician preparation plan should combine electrical code review, theory, calculations, construction safety, workplace electrical safety, residential construction, fire alarm systems, and contractor business knowledge.
-
-Begin with the **2023 National Electrical Code**. Focus on residential branch circuits, services, feeders, conductor ampacity, grounding and bonding, overcurrent protection, wiring methods, receptacles, lighting outlets, boxes, raceways, cables, appliances, motors, and equipment.
-
-Practice NEC navigation as part of every study session. Learn how to use the index, Article 100 definitions, individual articles, tables, exceptions, and cross-references. Efficient navigation can be just as important as remembering individual provisions on an open-book examination.
-
-Electrical theory should be reviewed alongside code study. Practice Ohm's law, voltage, current, resistance, power, circuit relationships, alternating-current fundamentals, electrical loads, motors, and transformers. Ugly's Electrical References and Understanding Electrical Theory for NEC Applications can reinforce this material.
-
-Use OSHA 29 CFR Part 1926 for construction-safety preparation and NFPA 70E for electrical workplace safety. NFPA 72 supports preparation involving fire alarm and signaling systems. ANSI Z535.4-2023 adds product safety communication concepts, while the International Residential Code provides broader residential building context.
-
-The NASCLA Contractors Guide to Business, Law and Project Management adds contractor-focused subjects such as business organization, estimating, contracts, project administration, financial management, and employment responsibilities.
-
-Practice-oriented preparation should involve active reference use. Identify the subject of each question, decide which book applies, locate the supporting code provision, safety rule, formula, or technical requirement, and then apply the information. This method helps strengthen both knowledge and reference-navigation skills.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports residential electrical candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. The New Mexico NASCLA Residential Electrician Exam Book Package provides the reference foundation candidates can use to prepare systematically for the NASCLA Residential Electrical Contractor examination.
-
-Trade-focused study helps connect electrical subjects that frequently overlap. A residential service problem may require load calculations, conductor sizing, grounding and bonding, overcurrent protection, electrical theory, and several NEC provisions. Studying these topics together can make the material easier to apply.
-
-Practice-oriented preparation encourages candidates to use the books actively rather than simply reading through them. Working technical questions, identifying the correct reference, locating the applicable provision, and applying it reinforces both technical understanding and reference familiarity.
-
-Reference navigation is particularly important for an open-book examination. Regular use of the NEC, OSHA regulations, NFPA standards, theory resources, residential code, and contractor guide helps candidates develop a more organized way to find information.
-
-The study process can also help identify weaker topics that need additional attention. Candidates may choose to spend more time on grounding and bonding, conductor calculations, services, feeders, branch circuits, wiring methods, fire alarm systems, safety, theory, or contractor business topics based on their own preparation needs.
-
-Pass Your NASCLA Exam Prep is designed to help candidates build stronger residential electrical knowledge, improve familiarity with the reference library, and develop a practical study routine without guaranteeing a specific examination or licensing outcome.
 
 ## Does New Mexico accept the NASCLA Residential Electrical Contractor examination?
 

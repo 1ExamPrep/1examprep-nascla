@@ -51,50 +51,6 @@ The electrical contractor exam preparation process should focus on how electrica
 
 Open-book contractor exams require more than field experience. A contractor may understand electrical work from years in the field but still need practice using technical references under timed exam conditions. The exam may ask about NEC articles, OSHA safety rules, NFPA 70E electrical safety practices, 29 CFR 1910 workplace requirements, ASHRAE energy provisions, electrical theory, conductor sizing, project management, business law, or contractor responsibilities. Strong preparation means knowing which reference applies to each question and how to locate the correct information efficiently.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is a trade examination used for electrical contractor qualification. For Arizona C-11 and CR-11 preparation, students should focus on the electrical work connected to the classification being pursued and the exam references listed for this package.
-
-The exam is based on trade knowledge and reference materials. Students should be prepared for questions involving electrical safety, OSHA construction rules, OSHA general industry rules, National Electrical Code requirements, electrical calculations, electrical theory, wiring methods, boxes, fittings, raceways, conductors, grounding and bonding, overcurrent protection, services, feeders, branch circuits, equipment installation, energy standards, workplace electrical safety, business law, project management, and practical jobsite conditions.
-
-The electrical contractor exam is an open-book style examination. Candidates should prepare by studying the trade content and practicing how to navigate the listed references quickly. Open-book testing does not remove the need for study. It makes book familiarity, tabbing strategy when permitted, and practice with exam-style questions even more important.
-
-Electrical exams can include direct code questions, calculation-based questions, safety questions, management questions, and theory-based questions. Students should practice working through each type. Code questions often require identifying the correct NEC article, section, table, definition, or exception. Safety questions may require knowing whether the answer belongs in OSHA construction standards, OSHA general industry standards, or NFPA 70E. Management questions may point to project management or NASCLA business law content. Theory questions may require understanding the relationship between voltage, current, resistance, power, and circuit behavior.
-
-Arizona contractor licensing may also require the Arizona Statutes and Rules Exam, depending on the applicant and qualifying party requirements. The trade exam is one part of the licensing process. Passing an exam does not automatically issue a contractor license. Applicants must still complete the Arizona Registrar of Contractors application process and satisfy the requirements that apply to the C-11 or CR-11 classification.
-
-## Open Book Test
-
-The Arizona NASCLA Accredited Trade Examination for Electrical Contractors is an open-book style exam using reference materials. Open-book testing gives candidates access to books during the exam, but it still requires preparation, organization, and speed. Students need to understand electrical concepts, recognize which book applies to a question, and locate information efficiently while working under exam conditions.
-
-Each reference in this package supports a different part of the study plan. The National Electrical Code, NEC, 2020 supports electrical code questions, wiring methods, conductor sizing, grounding and bonding, overcurrent protection, services, feeders, branch circuits, boxes, equipment, motors, special occupancies, special equipment, and electrical safety requirements. OSHA 29 CFR Part 1926 supports construction jobsite safety. OSHA 29 CFR 1910 supports general industry safety topics that may apply to workplace conditions. NFPA 70E supports electrical safety in the workplace, including shock hazards, arc flash awareness, safe work practices, and electrically safe work conditions.
-
-A Guide to the Project Management Body of Knowledge supports project planning, scheduling, cost, risk, communication, and management concepts. ANSI/ASHRAE/IES 90.1-2022 supports energy standard provisions for sites and buildings except low-rise residential buildings. The NASCLA Contractors Guide to Business, Law and Project Management supports contractor business law, contracts, administrative duties, estimating, financial responsibilities, safety, and project management. Ugly's Electrical References supports formulas, conversions, tables, electrical math, symbols, and quick trade reference information. Understanding Electrical Theory for NEC Applications supports the theory behind code application and electrical calculations.
-
-Students should practice recognizing the correct reference before searching for an answer. A code question involving wiring methods, services, grounding, conductors, boxes, or overcurrent protection may belong in the NEC. A construction safety question may belong in OSHA 1926. A workplace safety question may point to OSHA 1910 or NFPA 70E. A calculation, formula, or quick reference question may point to Ugly's Electrical References. A theory question may point to Understanding Electrical Theory for NEC Applications. A project management or business law question may belong in the PMBOK guide or the NASCLA Contractors Guide. An energy question may require ANSI/ASHRAE/IES 90.1-2022.
-
-Book organization matters. Students should become familiar with each book’s table of contents, index, chapter layout, definitions, tables, figures, formulas, diagrams, and common subject headings. The NEC requires special attention because many exam questions depend on knowing which article, table, exception, or definition applies. When permitted by testing rules, permanent tabs can help speed up navigation. A useful tabbing system should be clean and focused on major exam topics instead of overloaded with labels that slow down the search process.
-
-## Licensing Steps
-
-The Arizona C-11 or CR-11 licensing path begins with selecting the correct contractor classification. C-11 is tied to commercial electrical work, while CR-11 is tied to residential and commercial electrical work. Contractors should make sure the classification matches the work they plan to perform before beginning the exam and application process.
-
-After identifying the correct classification, the qualifying party prepares for the required examination path. This may include the NASCLA Accredited Trade Examination for Electrical Contractors and any Arizona-specific exam requirements connected to the license application. Candidates should study from the references connected to the exam and follow the current scheduling process through the approved testing provider.
-
-Once examination requirements are completed, the applicant moves forward with the Arizona Registrar of Contractors license application. The application process may include business information, qualifying party information, financial responsibility requirements, bonding, background-related requirements, fees, and other supporting documentation required by the state. The exact application requirements depend on the applicant, business entity, qualifying party status, and license classification.
-
-Starting preparation early helps students build a stronger study routine. With 6 months of course access, candidates can review lessons, study the books, work through practice questions, revisit difficult areas, and improve reference-navigation speed before exam day. This approach is especially helpful for experienced electrical workers who understand the field but need to prepare for the timing and structure of a licensing exam.
-
-## State Requirements
-
-The Arizona Registrar of Contractors issues commercial, residential, and dual contractor licenses. The C-11 Electrical classification is connected to commercial electrical contracting. The CR-11 Electrical classification is connected to residential and commercial electrical contracting. Students should confirm that the classification they pursue matches the type of electrical work they intend to perform.
-
-Electrical work may include installation, alteration, and repair of electrical wiring, equipment, and systems within the limits of the classification. Students preparing for the C-11 or CR-11 exam should study electrical trade practices and the related safety, NEC, NFPA 70E, OSHA, project management, business law, energy standard, calculation, grounding, bonding, conductor, raceway, box, overcurrent protection, and service equipment topics reflected in the exam reference list.
-
-Because this package supports commercial and dual residential/commercial electrical exam preparation, students should prepare for a wider range of electrical project conditions. Commercial electrical work may involve larger services, feeders, raceway systems, equipment rooms, motors, energy requirements, jobsite coordination, workplace safety, specifications, and project management. Dual residential/commercial preparation may also involve dwelling-unit electrical systems, branch circuits, receptacles, lighting outlets, appliances, grounding electrodes, GFCI protection, AFCI protection, and practical installation procedures used in residential construction.
-
-Arizona licensing approval is separate from exam preparation. The state determines whether an applicant qualifies for the license, whether the qualifying party requirements have been met, and whether the application is complete. This package supports exam preparation, but applicants must still follow the Arizona Registrar of Contractors licensing process and satisfy the requirements that apply to the C-11 or CR-11 classification.
-
 ## Reference Books
 
 Please allow up to 15 business days for book & course rental package orders
@@ -117,32 +73,6 @@ This workplace electrical safety reference supports study of electrically safe w
 This electrical reference supports quick review of formulas, conversions, electrical math, conductor data, symbols, diagrams, tables, calculations, and field reference information used by electrical workers.
 - **Included Rental Book: Understanding Electrical Theory for NEC Applications**
 This electrical theory reference supports study of voltage, current, resistance, power, circuits, calculations, code-related theory, electrical relationships, and the concepts behind NEC applications.
-
-## Test Information and Study Materials
-
-Effective C-11 and CR-11 exam preparation should combine trade review, code study, safety review, electrical calculation practice, workplace electrical safety review, energy standard review, project management study, business law review, theory study, and open-book navigation practice. Students should begin by learning what each book is used for. The NEC supports code questions. OSHA 1926 supports construction safety. OSHA 1910 supports general industry workplace safety. NFPA 70E supports electrical safety in the workplace. Ugly's Electrical References supports formulas and tables. Understanding Electrical Theory for NEC Applications supports concept-based electrical reasoning. The PMBOK guide and NASCLA Contractors Guide support management and business questions. ASHRAE 90.1 supports energy standard questions.
-
-For NEC topics, review definitions, wiring methods, conductor sizing, conductor ampacity, box fill, raceway fill, grounding and bonding, service equipment, feeders, branch circuits, overcurrent protection, working clearances, motors, equipment, special occupancies, special systems, and electrical installation requirements. Many exam questions depend on locating the correct NEC article or table, so students should practice using the index, article layout, definitions, notes, and tables repeatedly.
-
-For OSHA and NFPA 70E topics, review electrical hazards, lockout-related concepts, personal protective equipment, fall protection, ladders, scaffolds, trenching, hand tools, temporary power, jobsite hazards, shock protection, arc flash awareness, safe work practices, and general construction safety. Electrical contractors must understand both construction site hazards and electrical safety hazards.
-
-For electrical theory and calculation topics, review Ohm’s law, power, voltage, current, resistance, conductor sizing, voltage drop awareness, box fill, raceway fill, load calculations, transformer concepts, motor calculations, grounding concepts, and unit conversions. These topics can require both calculation practice and code lookup.
-
-For management and business topics, review planning, scheduling, estimating, documentation, contracts, project controls, communication, financial responsibility, risk, procurement, and contractor duties. Electrical contractors must be prepared for questions that go beyond installation and into the responsibilities of managing electrical work as a contractor.
-
-For energy standard topics, review lighting, power, building energy requirements, and energy-related construction concepts addressed by ANSI/ASHRAE/IES 90.1-2022. Energy questions may require careful navigation of technical provisions, tables, definitions, and application rules.
-
-Practice should include timed book-navigation drills. When answering a practice question, decide which reference applies before opening the book. Then use the table of contents, index, headings, tabs, tables, figures, formulas, and familiar sections to find the answer. This process builds the speed needed for an open-book contractor exam.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps students prepare for the Arizona NASCLA Accredited Trade Examination for Electrical Contractors (C-11) (CR-11) through organized study guidance, trade-focused review, open-book reference practice, and structured course support. This rental package brings together the listed references and 6 months of course access so students can prepare with a clear plan instead of trying to manage the books alone.
-
-The course helps students connect exam topics to the correct references. Rather than searching through the NEC, OSHA standards, NFPA 70E, energy standards, electrical theory material, project management content, and business law guidance without direction, students can follow a study path that supports both understanding and exam navigation.
-
-Pass Your NASCLA Exam Prep also supports practical confidence-building. Students can review electrical concepts, practice questions, return to difficult topics, strengthen code-navigation skills, and become more comfortable with the open-book exam format. This is especially helpful for contractors who already understand electrical work but need to prepare for the way licensing exam questions are written and organized.
-
-This package is designed to support preparation, not guarantee a passing score, licensing approval, or a specific business result. Your progress depends on consistent study, careful review, practice, and completion of the Arizona licensing requirements that apply to your situation. With the included rental books and course access, students can build a stronger foundation before exam day.
 
 ## Frequently asked questions
 

@@ -41,59 +41,6 @@ Strengthen your understanding of commercial building methods, practice navigatin
 
 **Explore ACE:** [Meet Your Personal AI Exam Coach](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach).
 
-## Exam Details
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is administered by **PSI Services** and is accepted by the Georgia State Licensing Board for Residential and General Contractors for the applicable commercial general contractor trade examination requirement.
-
-The examination covers construction methods, building systems, project management, safety, and procurement responsibilities.
-
-- **Examination:** NASCLA Accredited Examination for Commercial General Building Contractors.
-- **Georgia Licensing Authority:** Georgia State Licensing Board for Residential and General Contractors.
-- **Testing Provider:** PSI Services.
-- **Examination Format:** Computer-based, multiple-choice.
-- **Number of Scored Questions:** 115.
-- **Time Allowed:** 330 minutes, or 5 hours and 30 minutes.
-- **Passing Score:** 81 correct answers.
-- **Test Type:** Open book.
-- **Primary Subjects:** General construction requirements, sitework, concrete, masonry, metals, wood, building finishes, mechanical and electrical systems, and contracting procedures.
-
-The NASCLA examination focuses on the trade and technical portion of commercial general contractor qualification. Georgia also requires the applicable **Georgia Business and Law examination** for its General Contractor and General Contractor Limited Tier licensing pathways.
-
-## Open Book Test
-
-The **NASCLA Commercial General Building Contractor examination is an open book test**. Candidates may consult the publications specifically approved in the current PSI candidate information bulletin.
-
-Approved references include construction codes, safety standards, technical manuals, and textbooks covering commercial construction and project management.
-
-Candidates must provide their own approved publications. Reference books are not supplied at the examination center.
-
-References may be highlighted, underlined, and indexed with permanent tabs before the examination. Handwritten notes, unauthorized inserted materials, and loose papers are prohibited.
-
-Temporary indexing tabs, including removable adhesive notes, are not permitted. Writing in references during the examination is prohibited.
-
-A silent, nonprinting, nonprogrammable calculator is permitted under the published examination rules.
-
-Because the examination covers numerous construction disciplines, familiarity with the organization of approved references is especially valuable. Practice identifying which publication addresses a subject before searching its index or table of contents.
-
-ACE helps introduce reference-navigation strategies and structured technical review. The AI tutor is an educational preparation resource and is not authorized for use during testing.
-
-## Licensing Steps
-
-Obtaining a Georgia commercial general contractor license requires satisfying the application, qualification, examination, and licensing requirements established by the Georgia State Licensing Board for Residential and General Contractors.
-
-1. **Identify the license classification:** Determine whether the General Contractor or General Contractor Limited Tier classification matches your business and project goals.
-2. **Review eligibility:** Understand the Board's education, experience, character, and financial qualifications.
-3. **Document commercial experience:** Gather records demonstrating qualifying commercial construction involvement.
-4. **Choose the applicant structure:** Determine whether to apply individually or as a qualifying agent for a business organization.
-5. **Prepare supporting documents:** Assemble experience verification, financial information, insurance documentation, and other required materials.
-6. **Submit the Georgia application:** Follow the Board's licensing application process.
-7. **Prepare for the NASCLA examination:** Review commercial construction subjects and the designated examination references.
-8. **Complete examination requirements:** Pass the NASCLA trade examination and the applicable Georgia Business and Law examination.
-9. **Arrange score reporting:** Follow the required procedure for submitting NASCLA examination results to Georgia.
-10. **Complete license issuance:** Satisfy the remaining Board requirements before performing regulated contracting work.
-
-Passing the NASCLA examination fulfills an examination component; it does not independently grant a Georgia contractor license.
-
 ## Georgia State Requirements
 
 The **Georgia State Licensing Board for Residential and General Contractors** regulates commercial general contractor licensing.
@@ -166,25 +113,6 @@ Approved contractor business and law reference.
 Approved masonry reference.
 - **Pipe and Excavation Contracting, 2011**
 Approved excavation and underground construction reference.
-
-## Test Information and Study Materials
-
-The NASCLA Commercial General Building Contractor examination contains 115 scored questions across twelve subject areas:
-
-- **General Requirements:** 25 questions.
-- **Site Construction:** 15 questions.
-- **Concrete:** 6 questions.
-- **Masonry:** 4 questions.
-- **Metals:** 6 questions.
-- **Wood:** 5 questions.
-- **Thermal and Moisture Protection:** 5 questions.
-- **Doors, Windows, and Glazing:** 4 questions.
-- **Finishes:** 5 questions.
-- **Mechanical and Plumbing Systems:** 6 questions.
-- **Electrical Systems:** 3 questions.
-- **Procurement and Contracting Requirements:** 31 questions.
-
-Procurement and contracting requirements represent the largest category, followed by general requirements and site construction. These three categories together account for 71 questions.
 
 ## Commercial Construction Fundamentals
 
@@ -281,22 +209,6 @@ Prioritize procurement, general requirements, and site construction while mainta
 Practice matching questions to the appropriate reference, identifying key construction terminology, and locating supporting provisions.
 
 Set aside dedicated time for construction management, code interpretation, safety, and practical construction methods.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports construction professionals preparing for contractor licensing examinations through organized study guidance, trade-focused technical explanations, and practice-oriented learning.
-
-With ACE, candidates can explore personalized AI-supported explanations covering commercial construction, concrete, masonry, steel, carpentry, site development, safety, and project management.
-
-The **Georgia NASCLA Commercial General Building Contractor Exam Prep Free Demo Personal AI Tutor** introduces an interactive approach to studying the broad construction subjects associated with the NASCLA examination.
-
-ACE encourages students to revisit challenging concepts, develop stronger technical understanding, and maintain consistent study habits.
-
-For an open-book examination with numerous approved references, organized reference navigation is especially valuable. ACE supports learning through focused review and explanations that connect construction principles with practical applications.
-
-Whether you are an experienced commercial builder, superintendent, estimator, or aspiring general contractor, the ACE free demo introduces educational support from 1 Exam Prep.
-
-**Explore Georgia NASCLA Commercial General Building Contractor exam preparation with ACE by 1 Exam Prep.** Visit the [ACE Personal AI Exam Coach page](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach) to explore the free demo.
 
 ## Frequently asked questions
 

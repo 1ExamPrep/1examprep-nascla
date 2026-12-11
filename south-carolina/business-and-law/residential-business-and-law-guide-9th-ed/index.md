@@ -75,133 +75,6 @@ The manual introduces concepts that apply throughout a construction project, fro
 
 The publication also serves as a useful resource for developing an understanding of the administrative side of residential construction.
 
-## Exam Details
-
-The **South Carolina Residential Builders Commission**, administered through the South Carolina Department of Labor, Licensing and Regulation, oversees residential builder licensing and related residential specialty contractor credentials.
-
-PSI Services administers the examinations associated with the Commission's licensing program.
-
-**South Carolina Residential Business Management and Law Examination Information:**
-
-- **Examination:** Business Management and Law for Residential Builders
-- **Licensing Authority:** South Carolina Residential Builders Commission
-- **Testing Provider:** PSI Services
-- **Examination Format:** Open book
-- **Number of Scored Questions:** 50 multiple-choice questions
-- **Time Allowed:** 120 minutes
-- **Passing Requirement:** 34 correct answers, equivalent to 68%
-- **Approved NASCLA Reference:** Contractors Guide to Business, Law and Project Management, South Carolina Residential Builders, 9th Edition
-
-The NASCLA Residential Builders 9th Edition became an accepted examination reference on October 9, 2026, alongside the 8th Edition. Beginning April 9, 2027, the examination is scheduled to use the 9th Edition exclusively.
-
-**Business Management and Law Examination Content:**
-
-- Business Management — 2 questions
-- Licensing Laws and Rules — 2 questions
-- Estimating and Bidding — 8 questions
-- Contracts and Agreements — 7 questions
-- Project Management — 7 questions
-- Insurance and Bonding — 5 questions
-- Safety Recordkeeping and Reporting — 1 question
-- Labor Laws and Employment Regulations — 3 questions
-- Financial Management — 4 questions
-- Tax Laws — 5 questions
-- Liens — 3 questions
-- Environmental Laws and Regulations — 3 questions
-
-The examination evaluates knowledge of residential construction business responsibilities rather than focusing exclusively on technical building methods.
-
-Residential builder applicants also prepare for a separate technical examination covering building construction, carpentry, concrete, roofing, masonry, electrical, HVAC, and plumbing fundamentals.
-
-The residential builder technical examination contains 110 scored questions and allows 360 minutes. The passing requirement is 70%.
-
-This NASCLA guide supports the Business Management and Law examination. Technical examination preparation involves additional construction references and trade knowledge.
-
-## Open Book Test
-
-The **South Carolina Business Management and Law for Residential Builders examination is an open-book test**. Candidates may consult the approved NASCLA South Carolina Residential Builders reference during testing.
-
-An open-book examination still requires preparation. Candidates must understand important construction business terminology, identify the subject of each question, and locate the relevant information efficiently.
-
-**Important Open-Book Examination Rules:**
-
-- Candidates must bring their approved reference materials to the examination center.
-- The NASCLA South Carolina Residential Builders 9th Edition is an authorized Business Management and Law reference.
-- Approved reference books may be highlighted or underlined before testing.
-- Reference books may be indexed with permanent tabs.
-- Temporary removable tabs, including sticky notes, are not permitted.
-- Unauthorized handwritten notes and additional loose or attached papers are prohibited.
-- Reference materials must meet PSI examination-center requirements.
-
-**Reference Tab Acceptance:** Please note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-The open-book format makes learning the publication's organization particularly valuable. Familiarity with chapter locations can help candidates find information about contracts, insurance, estimating, licensing, and financial administration.
-
-Practice identifying the correct subject and locating supporting information during your study sessions rather than relying on the reference book for the first time on examination day.
-
-## Licensing Steps
-
-The South Carolina Residential Builders Commission administers the process for obtaining a residential builder license. Applicants generally complete qualification, examination, and application requirements before receiving authorization.
-
-**Step 1: Determine Your License Classification**
-
-Identify whether the intended work falls within residential building or another residential specialty classification regulated by the Commission.
-
-**Step 2: Review Experience Requirements**
-
-Residential builder applicants generally need one year of Commission-approved experience under the supervision of a licensed builder or qualifying contractor.
-
-**Step 3: Submit the Examination Eligibility Application**
-
-Prepare the required application and supporting experience documentation for Commission review.
-
-**Step 4: Obtain Examination Authorization**
-
-After approval, receive the examination eligibility information needed to schedule testing through PSI Services.
-
-**Step 5: Prepare for Business Management and Law**
-
-Study the NASCLA South Carolina Residential Builders 9th Edition, focusing on licensing, estimating, contracts, project management, insurance, and financial responsibilities.
-
-**Step 6: Prepare for the Residential Builder Technical Examination**
-
-Review residential construction practices and the technical references identified for the separate residential builder examination.
-
-**Step 7: Complete the Required Examinations**
-
-Complete the applicable Business Management and Law and residential builder technical examinations within the examination eligibility period.
-
-**Step 8: Complete the Licensing Application**
-
-After satisfying the examination requirements, submit the remaining application documentation and meet the Commission's licensing obligations.
-
-**Step 9: Obtain License Approval**
-
-Complete the Commission's approval process before performing residential construction work that requires a South Carolina residential builder license.
-
-## State Requirements
-
-The **South Carolina Residential Builders Commission** regulates residential builders and applicable residential specialty contractors throughout the state.
-
-The licensing program establishes professional qualifications and examination requirements for individuals seeking authorization to perform regulated residential construction work.
-
-**Important South Carolina Residential Builder Licensing Requirements:**
-
-- **Applicable Classification:** Obtain the appropriate residential builder or specialty contractor credential.
-- **Qualifying Experience:** Demonstrate the experience required for the requested license.
-- **Commission Approval:** Receive examination eligibility before scheduling the required examinations.
-- **Business Management and Law Examination:** Pass the residential Business Management and Law examination.
-- **Technical Examination:** Pass the applicable residential builder technical examination unless an approved waiver applies.
-- **Examination Eligibility:** Complete the required examinations within the authorized eligibility period.
-- **Application Documentation:** Submit the required materials for licensing approval.
-- **Professional Compliance:** Follow South Carolina residential building laws and Commission regulations.
-
-South Carolina residential builder applicants generally have one year of examination eligibility and up to three examination attempts within a twelve-month period. Specific requirements also apply to retesting following unsuccessful attempts.
-
-Some applicants qualify for a residential builder technical examination waiver through an eligible existing license or recognized interstate licensing pathway. The Business Management and Law requirement remains applicable.
-
-Residential contractor licensing is separate from the licensing administered by the South Carolina Contractors Licensing Board for commercial general and mechanical contractors.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, South Carolina Residential Builders, 9th Edition**
@@ -210,34 +83,6 @@ The South Carolina-specific NASCLA manual covering construction business plannin
 **Included Product:** NASCLA Contractors Guide to Business, Law and Project Management, South Carolina Residential Builders, 9th Edition.
 
 The Business Management and Law reference is separate from the technical construction publications used for the residential builder examination.
-
-## Test Information and Study Materials
-
-The NASCLA South Carolina Residential Builders 9th Edition is organized into three major sections covering the responsibilities involved in establishing and operating a construction business.
-
-**Part 1: Business Planning and Startup**
-
-This section introduces the fundamentals of starting and organizing a residential construction business.
-
-Topics include preparing a business plan, selecting a business structure, understanding licensing and insurance requirements, and developing management and marketing skills.
-
-These subjects help candidates understand the planning decisions involved in creating professional construction operations.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on managing construction activities and coordinating residential projects.
-
-Topics include estimating, construction contracts, project scheduling, construction management, workplace safety, environmental responsibilities, and relationships with employees, subcontractors, and customers.
-
-These concepts help candidates understand the responsibilities involved in organizing and supervising residential construction work.
-
-**Part 3: Business Administration**
-
-The third section addresses financial management, taxation fundamentals, and construction lien laws.
-
-These subjects introduce important administrative responsibilities associated with maintaining records, managing finances, and understanding construction-related legal obligations.
-
-The manual provides a structured foundation for studying both examination concepts and everyday construction business responsibilities.
 
 ## Recommended Study Strategies for the South Carolina Residential Builder Exam
 
@@ -288,20 +133,6 @@ This publication is designed for residential construction professionals preparin
 - Individuals reviewing construction business, law, and project management concepts
 
 The publication is particularly useful for candidates who want a structured approach to understanding the business responsibilities associated with residential construction.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that preparing for a South Carolina residential builder license involves more than technical construction knowledge. Candidates must also understand business planning, contractor regulations, estimating, contracts, financial management, and project administration.
-
-The South Carolina Residential NASCLA Contractor's Guide to Business, Law and Project Management, Residential Builders, 9th Edition provides an organized resource for reviewing these important subjects.
-
-Pass Your NASCLA Exam Prep supports candidates through structured study guidance, trade-focused review, practice-oriented preparation, reference-navigation strategies, and confidence-building study habits.
-
-Because the Business Management and Law examination is open book, learning how to locate important information within the approved NASCLA guide is especially valuable.
-
-For experienced tradespeople, business and law subjects may require a different approach from technical fieldwork. Dedicated preparation helps connect practical construction experience with the legal and administrative responsibilities of managing a residential contracting business.
-
-Our goal is to help candidates develop productive study routines, strengthen their understanding of important concepts, and approach residential builder licensing examinations with greater confidence.
 
 ## Frequently asked questions
 

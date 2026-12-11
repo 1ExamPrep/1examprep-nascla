@@ -52,53 +52,6 @@ Please allow up to 15 business days for the rental books to be prepared before s
 - **Total Due at Purchase:** $3,964, including the $2,964 package price and the $1,000 refundable deposit.
 - **Preparation Time:** Allow up to 15 business days for the rental set to be prepared before shipment.
 
-## Exam Details
-
-This Ultimate package supports preparation for two examinations associated with the Alabama commercial general contractor licensing process: the Alabama Business and Law examination and the NASCLA Accredited Examination for Commercial General Building Contractors.
-
-The Alabama Business and Law examination addresses the responsibilities involved in operating a contracting business in Alabama. Preparation includes working with the Alabama contractor business-and-law reference and reviewing subjects related to licensing, business organization, financial management, contracts, estimating, bidding, project administration, employment practices, insurance, bonding, safety, and other contractor responsibilities.
-
-The NASCLA examination addresses the technical trade portion of commercial general building contractor preparation. It covers a broad range of commercial construction knowledge and requires candidates to use references dealing with project management, jobsite safety, building codes, accessibility, site work, concrete, masonry, steel, carpentry, roofing, mechanical and electrical systems, and other major construction areas.
-
-The NASCLA Accredited Examination Program allows passing candidates to transmit their examination results to participating licensing agencies through the NASCLA National Examination Database. An examination result does not automatically issue an Alabama contractor license. Applicants must still complete the Alabama licensing process and satisfy the requirements established by the Alabama Licensing Board for General Contractors.
-
-Alabama prime contractor applicants must complete the applicable Business and Law examination administered through PSI. Examination eligibility for Alabama licensing is determined through the state licensing process. Candidates should complete the required applications and follow the current scheduling instructions for each examination.
-
-## Open Book Test
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is an open-book examination. Candidates are responsible for obtaining and bringing approved references that comply with the current examination rules. The testing center does not provide the reference books.
-
-An open-book format allows candidates to consult approved publications, but it does not eliminate the need for focused preparation. The reference library is extensive, and searching every book for every answer is not practical. Candidates should learn which reference covers each major construction subject and practice moving efficiently through indexes, tables of contents, code sections, definitions, charts, and technical tables.
-
-The highlighted and tabbed rental books are prepared to support this process. Highlighting draws attention to useful material, while permanent tabs help identify important sections and subject areas. Students should practice with the books throughout the course-access period so the organization of the reference library becomes familiar before test day.
-
-Books used during testing must comply with the current rules established for the examination. Candidates should not add loose papers, removable notes, handwritten study sheets, or other prohibited materials. Rental books must also be protected from damage and returned in similar condition to qualify for the refundable deposit.
-
-## Licensing Steps
-
-1. **Determine the appropriate Alabama contractor classification.** The requested classification should match the type of commercial construction work the applicant intends to perform.
-2. **Review the Alabama licensing requirements.** Applicants should understand the application, examination, financial, experience, and business documentation required for the requested license.
-3. **Select the qualifying party.** The business must identify the individual who will qualify the company for the requested contractor classification.
-4. **Complete the required application forms.** The licensing application must be submitted with accurate business, ownership, qualifying-party, and supporting information.
-5. **Provide the required financial documentation.** Alabama applicants must satisfy the financial requirements that apply to the requested contractor license.
-6. **Receive examination eligibility.** Eligibility for the Alabama examination process is determined by the Alabama Licensing Board for General Contractors.
-7. **Pass the Alabama Business and Law examination.** Prime contractor applicants must complete the state-required Business and Law examination administered through PSI.
-8. **Pass the NASCLA Commercial General Building Contractor examination.** The NASCLA examination may be used for the applicable commercial general building trade examination requirement.
-9. **Transmit the NASCLA result when required.** Candidates who pass may send their examination transcript to a participating licensing agency through the NASCLA National Examination Database.
-10. **Complete the state licensing review.** The Alabama Licensing Board for General Contractors reviews the application, examination results, financial documentation, and other required materials before issuing a license.
-
-## State Requirements
-
-The Alabama Licensing Board for General Contractors regulates general contractor licensing in the state. Alabama law requires licensing for general contracting work when the total cost of the undertaking, including labor and materials, reaches the threshold established by state law.
-
-The contractor license is issued through the state licensing process, not solely by passing an examination. Applicants must submit the appropriate forms and meet the requirements connected with the business entity, qualifying party, requested classification, financial responsibility, and examination process.
-
-All Alabama prime contractor applicants must complete a Business and Law examination administered through PSI. Candidates using the NASCLA Commercial General Building Contractor examination must still satisfy Alabama’s Business and Law examination requirement and the remaining application requirements.
-
-The Alabama license application must be placed on file according to the Board’s application schedule. The Board meets on a quarterly basis, and applications must be submitted in time for review. Incomplete applications or missing supporting documents may delay the licensing process.
-
-Passing the NASCLA examination can satisfy the applicable technical examination component for participating agencies, but it does not replace Alabama’s application review. Candidates must follow Alabama’s policies and procedures before they may receive authority to operate as a licensed general contractor in the state.
-
 ## Reference Books
 
 - **Included Rental Book: Mechanical and Electrical Systems for Construction Managers, 4th Edition**
@@ -149,28 +102,6 @@ Reviews concrete materials, preparation, placement, finishing, curing, testing, 
 Explains stormwater planning, erosion controls, construction-site pollution prevention, inspections, and documentation.
 - **Included Rental Book: Alabama NASCLA Contractors Guide to Business, Law and Project Management**
 Provides Alabama-focused contractor business, law, licensing, financial, employment, safety, and project-management material.
-
-## Test Information and Study Materials
-
-A productive study plan should combine course lessons, live classes, individual review, and repeated practice with the reference books. Begin by separating the books into major subject groups, including business and law, project management, safety, codes, accessibility, site work, concrete, masonry, structural systems, carpentry, roofing, and mechanical and electrical systems.
-
-Practice identifying the reference most likely to contain an answer before opening a book. After choosing the reference, use the index, table of contents, chapter headings, and permanent tabs to locate the applicable material. Repeating this process can improve speed and help candidates avoid spending too much time searching through unrelated publications.
-
-Timed practice is especially valuable for an open-book examination. Candidates must read each question carefully, recognize the construction subject, select the correct book, locate the information, and choose the best answer within the available testing period.
-
-The business and trade courses provide one year of course access, allowing students to revisit lessons, review difficult subjects, attend live classes, and continue practicing reference navigation. The extended access period also gives candidates flexibility when balancing study with active construction projects and business responsibilities.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep brings the books, course structure, live instruction, and application support together in one complete contractor exam-preparation package. Students receive an organized rental library instead of starting with a large collection of unprepared references.
-
-The highlighted and tabbed books support focused reference navigation. Students can practice recognizing key terms, choosing the appropriate publication, using indexes, and moving efficiently between code sections, tables, chapters, and technical requirements.
-
-The Alabama business course helps candidates review state-focused contractor responsibilities, while the NASCLA trade course covers the broad commercial construction subjects associated with the technical examination. Live classes provide additional instruction and help students maintain a consistent preparation schedule.
-
-Application Service is included to help organize Alabama licensing forms and supporting information. The service helps candidates approach the application process with a clearer structure while avoiding promises of state approval or license issuance.
-
-Pass Your NASCLA Exam Prep does not guarantee a passing score, licensing approval, or a specific examination result. The package provides organized study guidance, trade-focused review, practice-oriented preparation, reference-navigation support, and a structured path toward the candidate’s examination and licensing goals.
 
 ## What is included in the Ultimate rental package?
 

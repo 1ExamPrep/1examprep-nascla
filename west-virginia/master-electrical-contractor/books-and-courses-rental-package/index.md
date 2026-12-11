@@ -49,58 +49,6 @@ The rental format can be especially useful for candidates who want access to the
 
 Because the NASCLA electrical examination is open book, familiarity with the references is an important part of preparation. Candidates should know which book is likely to contain a particular answer and how to reach the relevant section efficiently. The highlighted and tabbed format is intended to support that preparation while the course provides a structured way to review technical topics and practice working with the references.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is part of the NASCLA Accredited Electrical Examination Program. The program offers an open-book electrical trade examination for Electrical Contractors, Master Electricians, and Unlimited Electricians and is accepted by participating state and local licensing agencies.
-
-West Virginia's Contractors Licensing Board, Division of Labor participates in the NASCLA electrical examination program. Candidates pursuing the NASCLA route apply through the NASCLA National Examination Database and, after approval, receive scheduling instructions for the examination through PSI.
-
-The NASCLA electrical examination is designed around knowledge used by experienced electrical professionals. The examination contains 100 scored items and may include 10 additional pretest items. Candidates should be prepared for questions that require application of electrical principles, Code requirements, calculations, safety practices, and professional electrical knowledge.
-
-Preparation should include electrical theory, grounding and bonding, wiring methods, circuit protection, equipment, personal and jobsite safety, project design and management, special electrical systems, test equipment, and energy-related requirements. Candidates should also practice moving between multiple references rather than relying only on the National Electrical Code.
-
-West Virginia contractor licensing includes a separate Business and Law requirement. The West Virginia Division of Labor states that contractors must pass the Business and Law examination in addition to an applicable trade examination. This package therefore includes the West Virginia Contractor Licensing Act Study Guide to support preparation for the state-specific licensing component.
-
-## Open Book Test
-
-The NASCLA Electrical Contractor examination is an open-book examination. Approved references may be used during testing according to current NASCLA and testing-provider requirements.
-
-Open-book testing rewards familiarity with reference organization. Having the books available does not eliminate the need to understand electrical concepts or manage time effectively. Candidates should practice identifying the topic of a question first and then deciding which reference is most likely to contain the information needed.
-
-The 2023 National Electrical Code should receive extensive navigation practice. Candidates should become comfortable locating definitions, branch-circuit requirements, feeders, services, conductor sizing, ampacity, overcurrent protection, grounding and bonding, wiring methods, motors, transformers, electrical equipment, special occupancies, and specialized electrical systems.
-
-Supporting books also play important roles. OSHA Part 1926 addresses construction-safety requirements, while NFPA 70E addresses electrical safety in the workplace. Electrical theory references support calculations and fundamental principles. Project-management and contractor-business references address planning, communication, risk, organization, and professional responsibilities.
-
-Highlighted and tabbed references are useful when candidates actively use them throughout preparation. Practice questions should be completed with the books nearby so candidates learn which tab leads to a particular topic, how the reference is structured, and where related information can be found.
-
-The West Virginia Business and Law examination is also open book under the state's contractor testing program. Candidates should become familiar with the West Virginia-specific study material before testing and practice locating licensing, business, project-management, safety, and legal information efficiently.
-
-## Licensing Steps
-
-1. **Determine the West Virginia contractor classification you need.** Contractor licensing is administered through the West Virginia Contractors Licensing Board within the Division of Labor.
-2. **Review the applicable licensing requirements.** Identify the contractor classification, business documentation, examinations, and additional requirements associated with your intended scope of work.
-3. **Apply for the NASCLA electrical examination when using the NASCLA pathway.** Candidates apply through the NASCLA National Examination Database.
-4. **Prepare for the electrical trade examination.** Use the highlighted and tabbed rental references together with the included course access to study electrical theory, Code application, calculations, safety, project management, and reference navigation.
-5. **Take and pass the applicable electrical examination.** Complete the NASCLA Electrical Contractor examination according to current NASCLA and PSI testing procedures.
-6. **Complete the West Virginia Business and Law examination.** West Virginia contractors must satisfy the state Business and Law examination requirement in addition to the applicable trade examination.
-7. **Submit the contractor licensing application.** Complete the required West Virginia Division of Labor application and provide the required business and qualification documentation.
-8. **Complete additional business requirements.** Meet the registration, insurance, tax, workers' compensation, or other requirements that apply to the contractor business.
-9. **Receive licensing approval.** Passing the examinations does not itself issue the contractor license; the West Virginia Contractors Licensing Board must approve the application.
-
-## State Requirements
-
-West Virginia contractor licensing is administered by the Contractors Licensing Board within the West Virginia Division of Labor. The Board regulates contractor licensing and establishes the examination and application requirements associated with contractor classifications.
-
-West Virginia participates in the NASCLA Accredited Electrical Examination Program and accepts the NASCLA Electrical Contractor/Master Electrician examination. NASCLA examination results are not themselves a contractor license. After satisfying the examination requirement, applicants must still complete the West Virginia licensing process.
-
-The West Virginia Division of Labor requires contractors to pass the Business and Law examination in addition to applicable trade examinations. The Business and Law test covers business-management and contractor-law subjects such as business organization, contracts, estimating and bidding, financial management, labor law, licensing, lien law, project management, risk management, safety, and tax laws.
-
-West Virginia's contractor Business and Law examination is separate from the NASCLA electrical trade examination. Candidates preparing for both components should divide their study plan between technical electrical preparation and West Virginia-specific contractor law and business requirements.
-
-Individual electrician licensing is also separate from contractor licensing. West Virginia individual Master Electrician and other electrician credentials are administered through the West Virginia Office of the State Fire Marshal rather than the Contractors Licensing Board. Candidates should distinguish between the individual electrician credential and the contractor business license required for the work they intend to perform.
-
-The NASCLA examination can satisfy an accepted trade-examination component, but applicants remain responsible for completing the West Virginia application, Business and Law examination, and all other licensing requirements associated with their contractor classification.
-
 ## Reference Books
 
 The rental package includes the following highlighted and tabbed books for use during the rental period:
@@ -127,36 +75,6 @@ A technical study reference connecting electrical theory and calculation princip
 A West Virginia-specific study resource supporting preparation for contractor licensing and Business and Law requirements.
 
 **All rental books are highlighted and tabbed.Please allow up to 15 business days for book and courses rental package orders.**
-
-## Test Information and Study Materials
-
-The combination of highlighted and tabbed rental books with six months of course access gives candidates a structured way to approach both technical study and open-book navigation. The course can be used to organize preparation, while the reference books provide the source material for Code research, calculations, safety review, and practice questions.
-
-Start with the 2023 National Electrical Code and use it as a working reference. Practice locating requirements with the index, following cross-references, interpreting tables, and moving between related articles. Learn where major subjects are located rather than relying exclusively on memorized section numbers.
-
-Electrical theory should be reinforced through active calculations. Practice voltage, current, resistance, power, circuit relationships, motors, transformers, and other electrical problems. Identify the information provided, determine what must be solved, select the proper formula, complete the calculation, and then check whether a Code provision changes the result.
-
-Safety study should include both OSHA Part 1926 and NFPA 70E. Candidates should understand the difference between construction-safety requirements and electrical workplace-safety practices and know which reference is most appropriate for each type of question.
-
-Project-management and contractor-business subjects should remain part of the preparation schedule. Electrical contractors work within projects involving planning, communication, documentation, scheduling, financial considerations, risk management, and professional responsibilities.
-
-For the West Virginia Business and Law examination, devote separate study time to state-specific contractor requirements. Practice locating information related to licensing, business organization, contracts, project management, risk, labor, safety, and other subjects covered by the state examination.
-
-Timed reference drills can help candidates make better use of the highlighted and tabbed books. Select a practice question, identify the subject, choose the correct reference, navigate to the relevant section, and track how long it takes to find the supporting information. Repetition can help make the books more familiar before test day.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical professionals organize preparation for the West Virginia NASCLA Master Electrical Contractor examination through structured course guidance, trade-focused review, practice-oriented study, and hands-on reference navigation.
-
-The highlighted and tabbed rental books provide candidates with an organized reference set without requiring them to purchase each book individually. The tabs support faster movement between major subjects, while highlighting helps important material stand out during repeated study and practice.
-
-With **6 months of course access**, candidates can build a study schedule around their existing work and personal responsibilities. The course structure supports continued review of electrical theory, Code application, calculations, safety, project management, and other technical topics while the rental references remain central to the preparation process.
-
-Trade-focused preparation helps candidates connect electrical principles with practical Code application. Understanding the reasoning behind an electrical requirement can make it easier to determine whether a question requires a calculation, a Code lookup, a safety standard, or another reference.
-
-Practice-oriented preparation also helps reveal weaker areas. One candidate may need additional grounding and bonding review, while another may need more calculation practice. Other candidates may need greater familiarity with safety references, project-management material, or the West Virginia Business and Law requirements.
-
-Pass Your NASCLA Exam Prep supports candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and a confidence-building study structure. The program is designed to help candidates prepare effectively without guaranteeing a passing score, licensing approval, or specific examination result.
 
 ## Frequently asked questions
 

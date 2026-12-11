@@ -41,66 +41,6 @@ Review electrical code requirements, practice calculations, strengthen troublesh
 
 **Explore ACE:** [Discover Your Personal AI Exam Coach](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach).
 
-## Exam Details
-
-The **NASCLA Accredited Examination for Journeyman Electricians** is part of the NASCLA Accredited Electrical Examination Program.
-
-NASCLA developed the examination to assess the knowledge and skills required for the installation, maintenance, and repair of electrical systems in accordance with applicable electrical standards and codes.
-
-PSI administers the NASCLA examination. The program provides a standardized trade examination for participating licensing agencies.
-
-- **Examination Name:** NASCLA Accredited Examination for Journeyman Electricians.
-- **Examination Sponsor:** National Association of State Contractors Licensing Agencies (NASCLA).
-- **Testing Provider:** PSI.
-- **Scored Questions:** 100 multiple-choice questions.
-- **Additional Questions:** 10 unscored experimental questions.
-- **Time Allowed:** 300 minutes, or 5 hours.
-- **Minimum Passing Score:** 70 correct answers out of 100 scored questions.
-- **Examination Format:** Open book.
-- **Testing Method:** Computer-based examination.
-- **Code References:** 2020 or 2023 National Electrical Code.
-
-The examination addresses construction drawings, electrical safety, circuit theory, testing and troubleshooting, code requirements, wiring protection, wiring materials, equipment, and specialized electrical installations.
-
-The NASCLA Journeyman Electrician examination is separate from Tennessee's CE Electrical Contractor and Limited Licensed Electrician examinations.
-
-## Open Book Test
-
-The **NASCLA Journeyman Electrician examination is an open book test**. Candidates may bring authorized reference publications identified in the NASCLA and PSI candidate information bulletin.
-
-Open book testing requires both technical knowledge and effective reference navigation. Candidates must understand the electrical problem, identify the applicable code provision, and locate relevant information efficiently.
-
-For example, questions involving conductor ampacity, grounding, motor circuits, or special electrical installations may require different National Electrical Code articles and tables.
-
-Authorized reference books may be highlighted, underlined, and indexed using permanently attached tabs. Handwritten notes, removable tabs, Post-it notes, and inserted papers are prohibited.
-
-Candidates must bring their authorized reference publications to the testing center. A physical diagram and blueprint packet is supplied during the examination for applicable questions.
-
-A silent, nonprinting, nonprogrammable calculator meeting the examination rules is permitted.
-
-Study using the NEC index, definitions, article headings, conductor tables, and wiring requirements. Practice retrieving information while maintaining a consistent examination pace.
-
-ACE encourages students to develop reference-navigation habits through organized review and explanation-based practice. The AI tutor is designed for preparation rather than use during proctored testing.
-
-## Licensing Steps
-
-The NASCLA Journeyman Electrician examination is a nationally developed trade examination. Obtaining an electrical credential depends on the requirements of the licensing jurisdiction.
-
-Tennessee does not issue a separate statewide journeyman electrician license through its Board for Licensing Contractors. Local jurisdictions may maintain journeyman or master electrician licensing programs.
-
-1. **Identify the intended credential:** Determine whether your goal is local journeyman licensing, Tennessee Limited Licensed Electrician licensing, or statewide CE Electrical Contractor licensing.
-2. **Review examination acceptance:** Establish whether the intended licensing authority accepts the NASCLA Journeyman Electrician examination.
-3. **Review the examination outline:** Become familiar with the technical subjects covered by NASCLA.
-4. **Prepare authorized references:** Study the designated NEC edition, electrical safety publications, and supporting technical materials.
-5. **Apply through NASCLA:** Complete the examination application and obtain approval to test.
-6. **Schedule through PSI:** Register for the examination after receiving authorization.
-7. **Complete the examination:** Take the open book journeyman electrician test and achieve the required passing result.
-8. **Arrange transcript reporting:** Use NASCLA's National Examination Database when applying to an agency that accepts the examination.
-9. **Complete jurisdictional requirements:** Satisfy the experience, application, and other licensing requirements established by the relevant authority.
-10. **Obtain licensing authorization:** Complete the applicable credentialing process before performing regulated electrical work.
-
-Passing the NASCLA examination demonstrates the required trade examination result but does not automatically issue an electrical license.
-
 ## Tennessee State Requirements
 
 The Tennessee Board for Licensing Contractors regulates statewide electrical contractor licensing under Tennessee Code Annotated, Title 62, Chapter 6.
@@ -139,27 +79,6 @@ Provides requirements involving fire alarm systems, signaling equipment, system 
 Explains electrical theory and fundamental electrical principles used to interpret and apply electrical code requirements.
 
 The examination program also identifies optional NEC indexing publications. A strong study plan begins with understanding the authorized technical materials and locating the information most relevant to common electrical problems.
-
-## Test Information and Study Materials
-
-The NASCLA Accredited Examination for Journeyman Electricians contains 100 scored questions distributed across ten technical categories.
-
-- **Interpreting Plans and Specifications:** 6 questions.
-- **Basic Electrical Safety:** 8 questions.
-- **Electrical Theory and Principles:** 10 questions.
-- **Testing and Troubleshooting:** 7 questions.
-- **General Code Requirements:** 15 questions.
-- **Wiring and Protection:** 18 questions.
-- **Wiring Methods and Materials:** 16 questions.
-- **Equipment for General Use:** 10 questions.
-- **Special Occupancies and Special Equipment:** 8 questions.
-- **Special Conditions and Communication Systems:** 2 questions.
-
-**Wiring and Protection is the largest examination category, containing 18 questions.** Wiring Methods and Materials follows with 16 questions, while General Code Requirements contains 15 questions.
-
-These three categories account for 49 of the 100 scored questions, making them particularly important areas of preparation.
-
-Electrical Theory and Principles and Equipment for General Use each contribute another 10 questions. Candidates should review every category while dedicating sufficient attention to technical calculations, code navigation, and installation methods.
 
 ## Electrical Theory and Circuit Calculations
 
@@ -300,22 +219,6 @@ Become familiar with the purposes of NFPA 70E and protective measures used in el
 Practice identifying potentially hazardous conditions and recognizing appropriate safety principles.
 
 Basic Electrical Safety contributes eight questions to the examination outline.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports electrical professionals preparing for licensing examinations through organized study guidance, trade-focused review, and practice-oriented preparation.
-
-With ACE, students can explore AI-supported learning designed to explain electrical concepts, reinforce important technical knowledge, and encourage consistent study habits.
-
-The Tennessee NASCLA Journeyman Electrician Contractor Exam Prep Free Demo Personal AI Tutor introduces preparation centered on electrical theory, NEC requirements, wiring protection, conductors, raceways, grounding, bonding, troubleshooting, and safety.
-
-ACE encourages candidates to review explanations, identify challenging subjects, and build technical confidence through focused practice.
-
-Reference navigation is especially valuable for the NASCLA open book examination. Familiarity with the National Electrical Code and other designated publications supports organized study.
-
-Whether you are an electrical apprentice, experienced electrician, maintenance technician, or professional pursuing journeyman-level qualifications, ACE provides an interactive introduction to exam preparation.
-
-**Explore NASCLA Journeyman Electrician exam preparation with ACE by 1 Exam Prep.** Visit the [ACE Personal AI Exam Coach page](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach) to explore the free demo.
 
 ## Frequently asked questions
 

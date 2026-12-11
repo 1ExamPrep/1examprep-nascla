@@ -52,58 +52,6 @@ This course is intended to help candidates create a repeatable study structure. 
 
 The live training schedule is organized around the books and technical references used on the exam. [**Click Here to View the Current Live Class Schedule**](https://1examprep.com/pages/live-classes)
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is part of the NASCLA Accredited Electrical Examination Program. NASCLA identifies the examination for Electrical Contractors, Master Electricians, and Unlimited Electricians. West Virginia's Contractors Licensing Board, Division of Labor is a participating agency and accepts the Electrical Contractor/Master Electrician examination.
-
-The NASCLA program provides a standardized electrical trade examination that participating jurisdictions may accept in place of a separate state-specific trade examination. After passing an accredited examination, candidate results are stored in the NASCLA National Examination Database. A candidate may electronically transmit the applicable transcript to participating licensing agencies through that system.
-
-Passing the NASCLA examination does not create a national contractor license. West Virginia remains responsible for its contractor licensing requirements, application procedures, classifications, and final licensing decisions. Candidates must complete the applicable West Virginia process in addition to satisfying the accepted trade-examination requirement.
-
-The electrical examination requires preparation across multiple subject areas. Candidates should build a working understanding of electrical theory and practical Code application while becoming comfortable with references covering construction safety, workplace electrical safety, project management, contractor responsibilities, electrical calculations, and energy-efficiency requirements.
-
-For an open-book examination, time management begins with recognizing what the question is testing. Candidates should practice deciding whether they need the NEC, OSHA, NFPA 70E, an electrical theory reference, project-management material, or another source before beginning a lookup.
-
-## Open Book Test
-
-The NASCLA Accredited Electrical Examination Program consists of open-book electrical trade examinations, including the Electrical Contractor examination. Approved references may be used during testing according to the applicable NASCLA and testing-provider rules.
-
-Open-book does not mean that preparation can be limited to looking up every answer. Electrical references are extensive, and searching unfamiliar books can consume valuable time. Candidates should know the basic concepts well enough to identify the likely reference and narrow the search before opening a book.
-
-The 2023 National Electrical Code should be a central part of preparation. Candidates should practice using the index, definitions, articles, tables, exceptions, and cross-references. Study should include branch circuits, feeders, services, conductor requirements, overcurrent protection, grounding and bonding, wiring methods, electrical equipment, and other areas associated with professional electrical work.
-
-Safety preparation should incorporate both OSHA Part 1926 and NFPA 70E. These resources serve different purposes. OSHA Part 1926 addresses federal construction-safety requirements, while NFPA 70E addresses electrical safety in the workplace. Learning the organization of each reference can make it easier to determine where a safety-related answer is most likely to be found.
-
-Electrical theory should be studied with active problem solving. Candidates can strengthen preparation by working through voltage, current, resistance, power, circuits, motors, transformers, and related calculations rather than simply reading formulas. The goal is to understand the steps required to reach an answer and recognize when an NEC provision must also be applied.
-
-Live virtual instruction can help demonstrate how these subjects connect, while self-study provides additional time for repetition. Candidates can review the material covered in class, repeat calculations, revisit difficult Code sections, and practice locating information until the reference process becomes more familiar.
-
-## Licensing Steps
-
-1. **Determine the West Virginia contractor classification you need.** Contractor licensing is administered through the West Virginia Contractors Licensing Board, Division of Labor.
-2. **Review the applicable licensing requirements.** Candidates should identify the requirements associated with the contractor classification and business structure they intend to use.
-3. **Prepare for the accepted electrical trade examination.** West Virginia accepts the NASCLA Electrical Contractor/Master Electrician examination through its participation in the NASCLA Accredited Electrical Examination Program.
-4. **Apply for the NASCLA examination.** Candidates submit their NASCLA examination application through the NASCLA National Examination Database.
-5. **Complete live and self-study preparation.** Use the live virtual training, independent review, electrical references, calculations, and navigation exercises to build familiarity with the tested material.
-6. **Take and pass the NASCLA examination.** Complete the examination according to NASCLA and testing-provider procedures.
-7. **Transmit the NASCLA transcript when required.** Passing examination information is stored in the National Examination Database and can be electronically sent to participating licensing agencies.
-8. **Complete the West Virginia contractor licensing process.** Passing an accepted NASCLA examination does not replace the state's application and licensing requirements.
-9. **Address individual electrician licensing separately when applicable.** West Virginia individual electrician licensing is administered by the Office of the State Fire Marshal and is separate from contractor licensing through the Division of Labor.
-
-## State Requirements
-
-West Virginia's contractor licensing program is administered through the Contractors Licensing Board within the Division of Labor. NASCLA lists the West Virginia Contractors Licensing Board, Division of Labor as a participating agency that accepts the Electrical Contractor/Master Electrician examination.
-
-The contractor license and an individual West Virginia electrician license are separate credentials administered by different agencies. Individual electrician licensing is handled by the West Virginia Office of the State Fire Marshal, Regulatory and Licensing Division. The State Fire Marshal administers licenses for Master Electricians, Journeyman Electricians, and applicable specialty electricians.
-
-West Virginia's current State Fire Marshal rules require a person seeking a Master Electrician license through the state electrician-licensing process to have qualifying electrical experience before examination. The state's individual electrician examination is distinct from the NASCLA Electrical Contractor/Master Electrician examination used in the contractor-licensing context.
-
-Beginning January 1, 2026, West Virginia's State Fire Marshal electrical examinations are based on the 2023 National Electrical Code. The State Fire Marshal also changed its Master, Journeyman, and Single Family Dwelling examination format to 50 multiple-choice questions. Those state electrician examinations should not be confused with the separate NASCLA Accredited Trade Examination for Electrical Contractors.
-
-This distinction is important for candidates planning their licensing path. A person may encounter contractor-licensing requirements through the West Virginia Division of Labor as well as individual electrician-licensing requirements through the State Fire Marshal. Applicants should complete every requirement associated with the specific credential or business license they intend to obtain.
-
-Passing the NASCLA electrical examination can satisfy an accepted trade-examination component for participating agencies, but candidates still need to meet the applicable West Virginia application and licensing requirements before performing work under the requested license.
-
 ## Reference Books
 
 The West Virginia NASCLA Master Electrical Contractor Exam Prep - Live Virtual + Self Study Training is organized around the following electrical and professional references:
@@ -126,36 +74,6 @@ An electrical workplace-safety standard addressing practices designed to reduce 
 A compact electrical reference containing commonly used formulas, calculations, conversions, tables, and practical technical information.
 - **Understanding Electrical Theory for NEC Applications**
 A technical study reference connecting fundamental electrical theory and calculations with practical National Electrical Code applications.
-
-## Test Information and Study Materials
-
-A strong preparation strategy should combine instructor-led explanation with repeated independent practice. Live training can help candidates work through difficult subjects in a structured sequence, while self-study gives them the opportunity to reinforce those concepts between classes.
-
-Begin by building familiarity with the National Electrical Code. Do not limit study to reading individual articles. Practice using the index, following cross-references, locating tables, interpreting definitions, and recognizing which chapter or article is likely to address a particular electrical problem.
-
-Calculations should become another regular part of preparation. Work through electrical theory problems in a consistent sequence: identify the known values, determine what must be solved, select the appropriate formula, complete the calculation, and then determine whether a Code rule affects the final answer.
-
-Safety study should include both construction safety and electrical workplace safety. Candidates should become comfortable distinguishing between OSHA Part 1926 and NFPA 70E so they know which reference is appropriate when working through a particular question.
-
-Project-management and contractor-focused material should not be overlooked. Electrical contractors operate within projects that require planning, coordination, communication, documentation, risk management, and professional organization. These topics complement technical electrical knowledge and should remain part of the study plan.
-
-Live virtual instruction can provide structure for these study areas, while self-study preparation allows candidates to repeat difficult topics. A candidate who needs more work on calculations can dedicate additional independent time to theory problems, while another candidate may spend more time practicing NEC navigation, safety lookups, or project-management material.
-
-The most useful open-book preparation involves answering realistic questions while using the actual references. Instead of simply reading a chapter, select a question, identify the subject, determine the appropriate reference, locate the relevant information, and confirm how it applies. This creates a practical connection between subject knowledge and reference navigation.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical professionals organize NASCLA Master Electrical Contractor preparation through a combination of structured live virtual instruction and flexible self-study training. This approach gives candidates guided technical review while allowing them to continue working through difficult material at their own pace.
-
-Live training helps establish a study structure around the electrical books and technical references associated with the exam. Candidates can follow organized instruction covering Code application, electrical theory, calculations, safety, project management, and other trade-focused areas instead of trying to determine an entire preparation sequence on their own.
-
-Self-study training reinforces that structure. Candidates can revisit the subjects covered during live instruction, repeat calculations, practice NEC searches, and devote additional study time to topics that require more attention. This combination can be especially useful for electrical professionals balancing exam preparation with work and other responsibilities.
-
-Reference navigation is another important part of preparation. Pass Your NASCLA Exam Prep encourages candidates to work directly with the books, learn their organization, and practice locating information before test day. For an open-book examination, becoming familiar with the references can support a more organized approach to timed questions.
-
-Practice-oriented preparation also helps candidates identify weaknesses. One candidate may need additional grounding and bonding practice, while another may need more electrical theory or safety review. A structured study plan makes it easier to recognize those gaps and spend study time where it can be most productive.
-
-Pass Your NASCLA Exam Prep supports candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. The training is intended to strengthen preparation and familiarity with the examination material without guaranteeing a passing score, licensing approval, or specific examination outcome.
 
 ## Frequently asked questions
 

@@ -54,59 +54,6 @@ Open-book testing rewards familiarity, not simply access to books. Candidates wh
 - **Refundable Book Deposit:** $1,000.
 - **Total Due at Purchase:** $3,539.
 
-## Exam Details
-
-South Carolina commercial general contractor candidates using the NASCLA pathway should prepare for the **NASCLA Accredited Examination for Commercial General Building Contractors** as the commercial building trade examination. South Carolina also requires applicants seeking qualifying-party certification to pass the separate **South Carolina Business Management and Law for Commercial Contractors Exam**.
-
-- **NASCLA Commercial General Building Contractor Exam:** 115 questions
-- **Time Allowed:** 330 minutes
-- **Minimum Passing Score:** 70%, requiring 81 correct answers
-- **Additional South Carolina Requirement:** South Carolina Business Management and Law for Commercial Contractors Exam
-- **Testing Provider:** PSI
-
-The NASCLA examination covers a broad commercial construction scope. Major knowledge areas include general construction requirements, site construction, concrete, masonry, metals, wood construction, thermal and moisture protection, doors and glazing, finishes, mechanical and plumbing systems, electrical systems, and procurement and contracting requirements.
-
-The wide exam scope makes balanced preparation important. A contractor may have extensive experience with concrete, framing, roofing, project supervision, or another specialty while still needing additional review in accessibility, OSHA requirements, building codes, steel systems, project administration, or other subjects represented in the reference library.
-
-South Carolina's licensing process also requires candidates to understand state-specific business and law responsibilities. The South Carolina commercial contractors reference included in the rental package supports study for this separate portion of the licensing examination process.
-
-## Open Book Test
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is an **Open Book Test**. South Carolina commercial contractor examinations administered through PSI are open book, with candidates responsible for bringing permitted references to the testing center.
-
-Open-book testing should be approached strategically. The availability of reference books does not remove the need to understand the construction material. Searching through unfamiliar books for every answer can consume a substantial portion of the testing period.
-
-A better approach is to determine what the question is testing, identify the reference most likely to contain the information, locate the relevant section, confirm the technical detail, and move forward. Practicing this process repeatedly can help make reference use more deliberate and efficient.
-
-Reference materials used in South Carolina open-book commercial contractor examinations may be highlighted, underlined, and indexed according to applicable testing rules. References must otherwise remain free of prohibited writing and additional loose or attached papers. Permanent tabs may be used for indexing, while temporary removable tabs are not accepted.
-
-Build familiarity with tables of contents, indexes, definitions, technical tables, code chapters, and terminology before exam day. Accessibility questions should direct you toward ICC A117.1. OSHA safety questions should lead to 29 CFR Part 1926. Structural concrete questions may require ACI materials, while commercial building-code questions may involve the International Building Code.
-
-## Licensing Steps
-
-1. **Determine the appropriate South Carolina classification or subclassification.** South Carolina commercial contractor licenses are issued according to regulated construction classifications and subclassifications.
-2. **Identify the Primary Qualifying Party.** Applicants must designate a Primary Qualifying Party for each classification or subclassification for which licensure is requested.
-3. **Meet the experience requirement.** Applicants seeking qualifying-party certification by examination generally must document at least two years of applicable work experience performed within the previous five years.
-4. **Complete the technical examination requirement.** For classifications requiring technical testing, candidates must satisfy the accepted examination requirement. The NASCLA commercial examination provides a national commercial building trade exam option recognized by South Carolina.
-5. **Pass the South Carolina Business Management and Law exam.** Individuals seeking qualifying-party certification must complete this state-specific examination.
-6. **Prepare the required licensing documentation.** The application process includes the applicable contractor and qualifying-party documentation.
-7. **Provide the required financial documentation or surety bond.** South Carolina license group limitations are supported by applicable financial documentation or a qualifying surety bond.
-8. **Complete the licensing application.** After examination and qualification requirements are satisfied, submit the required materials to the South Carolina Contractor's Licensing Board.
-
-## State Requirements
-
-Commercial contractor licensing in South Carolina is administered by the **South Carolina Contractor's Licensing Board** through the Department of Labor, Licensing and Regulation. A General Contractor license is required for regulated commercial construction when the work falls within the state's applicable licensing requirements.
-
-Applicants must designate a Primary Qualifying Party for each classification or subclassification requested. The Primary Qualifying Party is the principal individual responsible for directing or reviewing the work performed by the licensee in that classification.
-
-To qualify through examination, applicants must complete the applicable technical examination requirement and the South Carolina Business Management and Law for Commercial Contractors Exam. Candidates generally must also provide at least two years of relevant work experience completed within the previous five years for the requested classification or subclassification.
-
-South Carolina contractor licenses also use financial group limitations. The applicable project and bid limitation depends on the financial documentation or surety bond submitted with the license application.
-
-After examination requirements have been completed, applicants submit the appropriate general contractor and qualifying-party applications, required financial documentation or bond, evidence of authority to conduct business in South Carolina when applicable, examination pass documentation, and the applicable licensing materials.
-
-Passing the NASCLA examination is an important examination credential, but it does not by itself issue a South Carolina contractor license. The contractor business and its qualifying party must satisfy the remaining South Carolina licensing requirements.
-
 ## Reference Books
 
 - **Included Rental Book: NASCLA South Carolina Commercial Contractors, 9th Edition**
@@ -159,34 +106,6 @@ Reviews concrete planning, placement, finishing, quality practices, and practica
 Provides standards addressing exterior insulation and finish systems, including EIFS applications incorporating drainage.
 - **Included Rental Book: Developing Your Stormwater Pollution Prevention Plan – A Guide for Construction Sites, United States Environmental Protection Agency**
 Provides construction-site guidance for developing and implementing stormwater pollution prevention plans.
-
-## Test Information and Study Materials
-
-The NASCLA Commercial General Building Contractor examination contains 115 questions and provides 330 minutes for completion. Candidates need at least 81 correct answers to reach the 70% passing requirement. Effective preparation should combine construction knowledge with repeated reference-navigation practice.
-
-**Study by construction subject.** Break the reference library into areas such as project management, safety, site construction, concrete, masonry, metals, carpentry, roofing, accessibility, mechanical and electrical systems, building codes, and contracting requirements.
-
-**Connect each subject to the correct reference.** Learn where to begin when you encounter a particular type of question. Strong topic-to-book associations reduce the time spent deciding which reference to search.
-
-**Practice find-and-confirm navigation.** Analyze the question first. Use your knowledge to determine what is being tested and narrow the possible answers. Use a reference when you need to confirm a specific standard, rule, table, code section, or technical detail.
-
-**Prepare separately for South Carolina Business Management and Law.** The South Carolina-specific exam is a separate requirement from the NASCLA commercial building trade exam. Spend dedicated study time with the South Carolina Commercial Contractors reference rather than assuming the NASCLA trade material covers the state examination.
-
-**Train for pacing.** Timed practice helps develop the discipline to move on when a difficult question or lookup begins consuming too much time. A strong open-book strategy protects your available time across the entire exam.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps South Carolina contractor candidates approach NASCLA preparation with an organized study structure built around trade-focused review, reference navigation, practice, and consistent preparation.
-
-**Organized study guidance** helps divide the broad commercial construction scope into manageable subjects. Instead of treating the rental library as one large stack of books, candidates can connect individual references to the construction areas they support.
-
-**Trade-focused review** reinforces knowledge across construction management, safety, concrete, masonry, carpentry, steel construction, roofing, accessibility, building codes, excavation, building systems, and other commercial construction areas.
-
-**Practice-oriented preparation** helps candidates apply information rather than relying only on passive reading. Working through exam-style scenarios can strengthen the ability to identify the construction issue being tested and determine which information is needed.
-
-**Reference-navigation habits** are especially important for open-book testing. Repeated practice helps candidates become more comfortable with indexes, chapter structures, technical tables, standards, and code sections.
-
-**Confidence-building study structure** develops through familiarity. Working consistently with the same rental library helps candidates establish a repeatable approach to identifying subjects, selecting references, confirming information, and managing exam time.
 
 ## What Is Included in the South Carolina NASCLA Exam Book Rental?
 

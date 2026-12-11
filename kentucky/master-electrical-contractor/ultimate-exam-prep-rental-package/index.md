@@ -51,68 +51,6 @@ The rental format gives candidates access to a broad technical reference collect
 
 Because the NASCLA Electrical Contractor examination is open book, learning how to use the references efficiently is an important part of preparation. Candidates should become familiar with what each book contains, how information is organized, and which reference is most likely to apply to a particular question. The highlighted and tabbed format provides a consistent system for working through the books during the one-year preparation period.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is designed for Electrical Contractors, Master Electricians, and Unlimited Electricians. It is part of the NASCLA Accredited Electrical Examination Program and is recognized by participating licensing agencies across multiple jurisdictions.
-
-The Kentucky Department of Housing, Buildings and Construction is a participating agency and accepts the NASCLA Electrical Contractor/Master Electrician examination. Kentucky also accepts the NASCLA Journeyman Electrician examination for the applicable individual licensing pathway.
-
-Kentucky began allowing Master Electrician and Electrician applicants to use NASCLA examinations as an examination option in 2025. Candidates using a NASCLA examination for Kentucky licensure must submit their passing score information and make their electronic NASCLA transcript available through the NASCLA National Examination Database as part of the licensing process.
-
-Kentucky adopted the 2023 National Electrical Code for statewide enforcement beginning January 1, 2025. Kentucky allowed a transition period for electrical licensing examinations during 2025, and beginning January 1, 2026, Kentucky electrical examinations are based on the 2023 NEC.
-
-The NASCLA Electrical Contractor examination covers a broad range of professional electrical knowledge. Candidates should prepare for electrical theory, personal and jobsite safety, project design and management, National Electrical Code requirements, wiring and protection, wiring methods and materials, equipment for general use, special electrical installations, and other technical subjects associated with Master Electrician and Electrical Contractor work.
-
-The breadth of the examination makes a multi-reference study strategy valuable. The National Electrical Code is central to preparation, but supporting references address construction safety, workplace electrical safety, electrical theory, calculations, project management, energy standards, and professional contractor responsibilities.
-
-## Open Book Test
-
-The NASCLA Electrical Contractor examination is an **open-book test**. Approved reference materials may be used during testing according to the current NASCLA and examination-provider requirements.
-
-Open-book testing rewards candidates who understand both the electrical material and the organization of the references. Having a book available does not eliminate the need to recognize what a question is asking. Candidates should first identify the subject, determine which reference is most appropriate, and then locate the applicable information efficiently.
-
-The 2023 National Electrical Code should receive extensive navigation practice. Candidates should become comfortable using definitions, the index, articles, tables, exceptions, notes, and cross-references. Study should include branch circuits, feeders, services, conductor sizing, ampacity, overcurrent protection, grounding and bonding, wiring methods, raceways, motors, transformers, equipment, special occupancies, and special electrical systems.
-
-Electrical theory should also be studied through active problem solving. Candidates should practice voltage, current, resistance, power, electrical circuits, motors, transformers, and related calculations. A consistent calculation method can help candidates identify the known values, determine the requested value, select the appropriate formula, complete the calculation, and determine whether a Code provision changes the result.
-
-Safety preparation should include both OSHA Part 1926 and NFPA 70E. OSHA Part 1926 addresses construction workplace safety, while NFPA 70E addresses electrical safety in the workplace. Learning which reference applies to a particular safety issue can make open-book research more efficient.
-
-The highlighted and tabbed references included with this package are intended to support repeated navigation practice. Candidates can work directly with the books during course exercises and practice questions, allowing the organization of the reference set to become increasingly familiar throughout the one-year course period.
-
-## Licensing Steps
-
-1. **Determine the Kentucky electrical license you need.** Kentucky separately licenses Electrical Contractors, Master Electricians, and Electricians.
-2. **Review the Master Electrician qualification requirements.** Candidates pursuing a Master Electrician license must satisfy Kentucky's qualifying electrical-experience requirements and provide acceptable documentation.
-3. **Prepare for the examination requirement.** Use the highlighted and tabbed rental books together with 1 year of course access to study electrical theory, NEC application, calculations, safety, project management, and reference navigation.
-4. **Use the NASCLA examination option when applicable.** Kentucky accepts the NASCLA Electrical Contractor/Master Electrician examination for the Master Electrician examination requirement.
-5. **Complete the NASCLA examination process.** Follow the current NASCLA application and testing procedures for the Electrical Contractor/Master Electrician examination.
-6. **Provide Kentucky with your passing examination information.** Applicants using the NASCLA route must submit their passing score information and electronic NASCLA transcript through the required process.
-7. **Document the required electrical experience.** Kentucky requires Master Electrician applicants to provide evidence of qualifying experience in the electrical trade.
-8. **Use the included Application Service.** Application Service is included with this Ultimate package to provide support with the application component associated with the licensing process.
-9. **Complete the Kentucky license application.** Submit the required application and supporting documentation to the Kentucky Department of Housing, Buildings and Construction.
-10. **Complete contractor requirements when applicable.** A Kentucky Electrical Contractor applicant must hold or employ the required Kentucky licensed Master Electrician and provide the documentation required for contractor licensure.
-11. **Receive licensing approval.** Passing the NASCLA examination does not by itself issue a Kentucky Master Electrician or Electrical Contractor license.
-
-## State Requirements
-
-Electrical licensing in Kentucky is administered through the Department of Housing, Buildings and Construction. Kentucky regulates Electrical Contractors, Master Electricians, and Electricians as separate licenses, so candidates should determine which credential or combination of credentials is needed for their professional plans.
-
-The current Kentucky application checklist for a Master Electrician license requires the applicant to pass an accepted Master Electrician examination through an approved pathway that includes NASCLA. The applicant must also submit proof of qualifying electrical experience and the required licensing documentation.
-
-Kentucky's current Master Electrician application materials identify a qualifying experience requirement totaling 16,000 hours in the electrical trade, with approved apprenticeship training and other qualifying documentation recognized under the applicable licensing rules. Candidates should maintain clear records of electrical employment and training so the required experience can be documented during the application process.
-
-Kentucky permits the NASCLA Master Electrician examination as one of the accepted examination options. Applicants using the NASCLA pathway are required to provide a copy of the passing examination results and an electronic transcript through the NASCLA National Examination Database.
-
-The state's current adopted electrical code is the 2023 National Electrical Code. Mandatory statewide enforcement of the 2023 NEC began January 1, 2025. As of January 1, 2026, Kentucky electrical licensing examinations are based on the 2023 NEC, making familiarity with the 2023 edition especially important for current preparation.
-
-A Kentucky Electrical Contractor license is separate from the Master Electrician credential. To apply for an Electrical Contractor license, the contractor must have a Kentucky Master Electrician license or employ a Kentucky licensed Master Electrician. The contractor application identifies the affiliated Master Electrician as part of the licensing process.
-
-Kentucky Electrical Contractor applicants must also submit the required proof of insurance. Business applicants are responsible for satisfying the contractor licensing requirements established by the Department in addition to the individual qualifications held by the affiliated Master Electrician.
-
-Candidates should therefore distinguish between passing the technical examination, receiving an individual Master Electrician license, and obtaining an Electrical Contractor license for a business. These are connected steps, but they are not interchangeable.
-
-The NASCLA examination can satisfy an accepted examination requirement, but final licensing authority remains with the Kentucky Department of Housing, Buildings and Construction. Applicants must complete the application and provide the experience and supporting documentation required for the license they are seeking.
-
 ## Reference Books
 
 The Kentucky NASCLA Master Electrical Contractor Ultimate Exam Prep Rental Package includes the following highlighted and tabbed rental references:
@@ -137,32 +75,6 @@ A compact electrical field reference containing commonly used formulas, conversi
 A technical study reference connecting electrical theory and calculation principles with practical applications of National Electrical Code requirements.
 
 **All rental books are highlighted and tabbed.Please allow up to 15 business days for ultimate book package orders.**
-
-## Test Information and Study Materials
-
-The Ultimate package combines a prepared reference collection with **1 year of course access**, allowing candidates to organize preparation in stages. Early study can focus on electrical fundamentals and National Electrical Code navigation, while later preparation can incorporate calculations, safety, project management, energy standards, and increasingly timed reference exercises.
-
-Use the 2023 National Electrical Code throughout preparation. Practice with the index, follow cross-references, identify tables, compare related articles, and work through realistic electrical problems. Regular use helps candidates become familiar with the structure of the Code instead of depending entirely on memorized section numbers.
-
-Use the electrical theory references for calculation practice and technical reinforcement. Review incorrect answers carefully and return to the appropriate book to understand why the original solution was incorrect. This makes practice questions part of the learning process rather than simply a score check.
-
-Safety study should include both OSHA Part 1926 and NFPA 70E. Project management, energy efficiency, and contractor-business concepts should also remain part of the preparation schedule so candidates develop familiarity with the entire reference set.
-
-Timed lookup exercises can strengthen open-book preparation. Select a practice question, identify its subject, choose the reference most likely to contain the answer, locate the supporting material, and record how long the process takes. Repeated practice can expose slower areas and help candidates become more efficient with their highlighted and tabbed books.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical professionals organize preparation for the Kentucky NASCLA Master Electrical Contractor examination through structured study guidance, trade-focused review, practice-oriented preparation, reference navigation, and application support.
-
-The highlighted and tabbed rental books provide an organized reference set that candidates can work with throughout preparation. Tabs help major sections become easier to locate, while highlighting helps important information stand out during repeated study and practice.
-
-With **1 year of course access**, candidates have an extended preparation period for reviewing electrical theory, calculations, National Electrical Code requirements, safety, wiring methods, project management, energy standards, and other professional electrical topics.
-
-The included **Application Service** complements the exam-preparation component by providing support with the application process associated with the Kentucky licensing pathway.
-
-Trade-focused review helps candidates connect electrical principles with practical Code application. Practice-oriented preparation also helps identify weaker topics so additional study time can be directed toward calculations, grounding and bonding, safety, wiring methods, equipment, or other subjects as needed.
-
-Pass Your NASCLA Exam Prep provides an organized preparation structure built around technical study, practical reference navigation, practice-oriented review, and application support. The package is designed to strengthen preparation and confidence without guaranteeing a passing examination score, license approval, or specific outcome.
 
 ## Frequently asked questions
 

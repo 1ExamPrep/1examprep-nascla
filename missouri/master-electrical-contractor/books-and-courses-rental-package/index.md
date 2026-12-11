@@ -49,49 +49,6 @@ This package brings your study materials and course structure together so you ca
 
 The refundable book deposit is tied to the rental reference set and is intended to support the return of the materials according to the rental terms.
 
-## Exam Details
-
-The Missouri NASCLA Master Unlimited Electrical Contractor exam is delivered as a computer-based test. Because it is open book and time-limited, your preparation should prioritize speed and accuracy with the approved references. Study time is best spent learning where answers live in each book and practicing how to confirm them quickly.
-
-Effective exam preparation usually includes three parallel tracks:
-
-- **Code mastery through navigation:** Instead of trying to memorize every requirement, practice locating the correct NEC sections, tables, and exceptions quickly and consistently.
-- **Safety and compliance fluency:** Know when a question is asking for an OSHA requirement versus an electrical safety practice standard, and learn the “entry points” that help you find the right subpart or chapter.
-- **Contractor-level decision making:** Strengthen your ability to answer questions about managing work, documentation, planning, and professional operations using the business/law/project management references.
-
-On exam day, your goal is to execute a repeatable routine: read the question carefully, identify the governing topic, go directly to the right reference, and verify your selection with the exact language in the book. This package is built to help you practice that approach until it feels natural.
-
-## Open Book Test
-
-This is an **open-book** exam format. Open-book testing rewards candidates who can use the references efficiently. Many candidates assume open book means relaxed pacing, but in reality it means the exam expects you to locate and apply information under time pressure.
-
-To make open-book testing work in your favor, focus your practice on these habits:
-
-- **Start with the right “home base”:** Decide immediately whether the question belongs in the NEC, OSHA construction, OSHA general industry, NFPA 70E, or the contractor business/project management resources.
-- **Use the index strategically:** The fastest answer often starts with the index keyword, then the section, then the subsection—rather than browsing entire chapters.
-- **Watch for exceptions and notes:** Many questions are designed to test whether you checked the exception, fine print, or table note that changes the outcome.
-- **Confirm before you commit:** The best open-book candidates verify the precise requirement, not a “close enough” idea.
-
-The objective is not just knowing what the code “generally says,” but proving the answer in the book—quickly.
-
-## Licensing Steps
-
-Most candidates approach licensure as a sequence of milestones. While the exam is a major step, it typically fits into a wider state licensing process. A clear way to think about the journey is:
-
-1. **Choose the correct license pathway:** Confirm you are pursuing the statewide electrical contractor license and determine the qualification route that matches your background.
-2. **Prepare your documentation:** Organize proof of experience, education, or other documentation required for the state application.
-3. **Submit your state application:** Complete the required state forms and provide supporting documents.
-4. **Take the trade exam:** Complete the NASCLA-accredited Master Unlimited Electrical Contractor exam requirement.
-5. **Complete remaining state requirements:** Provide any insurance documentation and other required items so the state can finalize your license.
-
-Because open-book exams depend on reference navigation, most candidates benefit from scheduling the exam only after they can consistently find answers quickly during timed practice. The goal is to walk into the test center already comfortable with your routine.
-
-## State Requirements
-
-Missouri’s statewide electrical contractor license process includes application and documentation requirements. Many applicants plan ahead for the items that can slow down approval, such as proof of qualifying experience, education documentation when applicable, and required insurance documentation. Staying organized early can help you move through the process with fewer delays.
-
-If you are using this package, you are likely preparing for the contractor-level responsibilities that go beyond installation knowledge—such as managing compliance, planning work, maintaining safe practices, and understanding contractor operations. These are exactly the kinds of competency areas reflected in the reference set.
-
 ## Reference Books
 
 These are the rental references included with this package. Each one supports a specific category of exam questions and contractor-level decision making. The most effective way to use this set is to practice switching between books with confidence—so you never waste time wondering where the answer belongs.
@@ -114,41 +71,6 @@ Electrical safety practices that support safe work concepts, risk awareness, and
 A quick-reference resource commonly used for formulas, tables, and fast electrical lookups that help confirm calculations and field concepts efficiently.
 - **Included Rental Book:** Understanding Electrical Theory for NEC Applications
 Strengthens the theory behind NEC application, supporting better interpretation of requirements and improved confidence on calculation and concept questions.
-
-## Test Information and Study Materials
-
-Because the exam is computer-based, a smart study approach mirrors the test environment: short, focused practice sets; repeated lookups; and a steady pace. Many candidates improve fastest by training how they search—not just what they know.
-
-Here are practical ways to use your materials effectively:
-
-- **Build a keyword habit:** Identify the best keyword from the question, then go directly to the index. Train yourself to pick strong keywords quickly.
-- **Practice “section ladders”:** Learn the structure of each book so you can move from chapter to article to section to subsection without hesitation.
-- **Track your most-used topics:** During practice, note which topics repeatedly slow you down. Then drill those sections until your speed improves.
-- **Separate lookup from learning:** Some study time should be “concept learning” (understanding why). Other study time should be “lookup training” (finding the exact rule fast). Both matter for open-book success.
-
-Common open-book pitfalls include over-searching, second-guessing, and spending too long on a single question. Your course guidance in this package supports a balanced approach: build strong navigation habits, develop a reliable method for eliminating incorrect choices, and keep moving to protect your time.
-
-Many candidates also benefit from a simple pacing plan, such as:
-
-- **First pass:** Answer the questions you can solve quickly with clean lookups.
-- **Second pass:** Return to the questions that require deeper searching.
-- **Final check:** Use remaining time to confirm the answers that were closest calls.
-
-The goal is to stay in control of the clock while maintaining accuracy.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports your exam preparation by turning a large reference set into an organized, practice-driven study experience. Instead of guessing what to study next, you follow a structured approach designed around how open-book trade exams are actually passed—by accurate lookups, steady pacing, and a consistent method for confirming answers.
-
-With this Books & Courses Rental Package, you strengthen the skills that matter most:
-
-- **Organized study guidance:** A clear path that helps you focus your study time on the areas that most impact open-book performance.
-- **Trade-focused review:** Reinforcement of electrical concepts, code application patterns, and safety expectations relevant to contractor-level work.
-- **Practice-oriented preparation:** Training that helps you interpret question wording, eliminate distractors, and verify the correct rule in the reference.
-- **Reference navigation confidence:** Better speed with indexes, tables, and internal structure—so you spend less time searching and more time answering.
-- **Confidence-building structure:** A repeatable routine that makes test-day performance feel familiar rather than overwhelming.
-
-This package is ideal for candidates who want a realistic, professional study plan that respects the exam format and helps build consistent performance under timed conditions.
 
 ## Frequently asked questions
 

@@ -54,50 +54,6 @@ This rental package gives you a coordinated library of the listed references rat
 - **Total Initial Payment:** $3,539.
 - **Processing:** Please allow an additional 15 business days for highlighted and tabbed book package orders.
 
-## Exam Details
-
-The Mississippi State Board of Contractors permits a general building contractor applicant to take the NASCLA Accredited Examination for Commercial General Building Contractors instead of the Mississippi Building Construction trade examination. Building Construction is a major Mississippi commercial contractor classification, and the NASCLA examination provides an alternative trade-exam path for this classification.
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is designed to evaluate knowledge relevant to commercial general building construction. Because the examination covers numerous construction disciplines, preparation requires more than concentrating on a single trade.
-
-Mississippi contractor examinations are administered through PSI after the applicant completes the appropriate licensing application process and receives eligibility to test. Mississippi also requires applicants to take the **Mississippi Law & Business Management Exam** in addition to any required trade examination.
-
-For candidates selecting the NASCLA examination, preparation should focus on understanding commercial construction principles while developing the ability to work efficiently with a substantial open-book reference library. The combination of books and course access in this package is designed to support that preparation structure.
-
-## Open Book Test
-
-Mississippi contractor examinations administered through PSI are **open-book tests**. This includes the contractor testing process applicable to candidates preparing for required Mississippi examinations.
-
-Open book does not eliminate the need to study. A large commercial contractor reference library can become difficult to manage when candidates do not know which book applies to a question or where important information is located. Efficient reference navigation is therefore an important part of preparation.
-
-Use the course to strengthen your understanding of major construction concepts, then practice finding supporting information inside the corresponding references. Over time, you can begin to associate topics such as concrete, masonry, accessibility, OSHA safety, roofing, steel deck, excavation, or building codes with the appropriate reference.
-
-The rental books provided with this package are highlighted and tabbed for exam preparation. These features are intended to provide an organized foundation for your study process. Candidates should still practice with the books regularly so the table of contents, index, chapters, technical sections, and commonly referenced information become increasingly familiar.
-
-Mississippi testing information states that exam references must comply with PSI's reference-handling requirements. Candidates should use only compliant materials and follow the current testing instructions regarding permitted markings, indexing, tabs, and other reference preparation.
-
-## Licensing Steps
-
-1. **Select the appropriate Mississippi contractor classification.** Building Construction is a major commercial contractor classification regulated by the Mississippi State Board of Contractors.
-2. **Submit your contractor license application.** Mississippi requires candidates to submit the applicable contractor licensing application before they can schedule required examinations.
-3. **Identify the qualifying party.** The qualifying party is the individual responsible for taking required examinations on behalf of the applicant.
-4. **Wait for examination eligibility.** The Mississippi State Board of Contractors reviews the application and notifies PSI of the candidate's eligibility to test.
-5. **Select the applicable trade examination.** A general building contractor applicant may choose the NASCLA Accredited Examination for Commercial General Building Contractors instead of the Mississippi Building Construction trade exam.
-6. **Prepare for Mississippi Law & Business Management.** Mississippi requires applicants to complete the Law & Business Management examination requirement in addition to the applicable trade exam.
-7. **Study with your course and reference books.** Use the included course access together with the highlighted and tabbed rental books to develop subject knowledge and reference familiarity.
-8. **Complete required examinations.** Follow PSI scheduling and testing procedures once your eligibility has been established.
-9. **Complete the licensing review process.** After the required examinations are passed and the application is complete, the application proceeds through the Mississippi State Board of Contractors review process.
-
-## State Requirements
-
-Commercial contractor licensing in Mississippi is administered by the **Mississippi State Board of Contractors**. Building Construction is listed as a major commercial contractor classification requiring an examination.
-
-Mississippi allows applicants pursuing this general building classification to use the NASCLA Accredited Examination for Commercial General Building Contractors as an alternative to the Mississippi Building Construction trade examination. This option can be particularly useful for contractors interested in the multi-state NASCLA examination pathway.
-
-All Mississippi contractor applicants are required to take the Mississippi Law & Business Management examination. A trade examination may also be required based on the requested classification. Candidates cannot schedule an examination until the Mississippi State Board of Contractors submits their eligibility information to PSI.
-
-Once the required examinations have been passed and the application is complete, the application moves to the Board for final review. Mississippi contractor licenses are valid for one year from the date of issuance and must be renewed annually.
-
 ## Reference Books
 
 - **Included Rental Book: Mississippi, 6th Edition**
@@ -150,34 +106,6 @@ Reviews concrete planning, placement, finishing, quality practices, and proper c
 Provides standards for exterior insulation and finish systems, including drainage applications and building-envelope considerations.
 - **Included Rental Book: Developing Your Stormwater Pollution Prevention Plan – A Guide for Construction Sites, United States Environmental Protection Agency**
 Provides guidance for developing and implementing stormwater pollution prevention planning on construction sites.
-
-## Test Information and Study Materials
-
-The size of the NASCLA reference library makes a structured study routine valuable. Rather than trying to memorize every reference, begin by learning which book covers each major subject area. This can help you determine where to look when a question involves a specific construction discipline.
-
-**Practice reference navigation regularly.** Become familiar with each book's index, table of contents, major chapters, terminology, and tab structure. The more familiar you become with the library, the less time you may spend deciding where to start a lookup.
-
-**Build construction knowledge before relying on the books.** Reference materials are most useful for confirming details. Understanding the underlying concept can make it easier to identify the correct book and section.
-
-**Use timed practice.** Open-book testing can encourage candidates to spend too much time searching for individual answers. Timed practice helps develop the discipline to move forward when a lookup is taking too long.
-
-**Connect your online course to your books.** When you study a subject in the course, locate that topic inside the relevant reference. This approach reinforces both technical understanding and book navigation.
-
-This package includes **6 months of course access**, giving you a structured period to combine course study, reference navigation, and practice-oriented preparation.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps Mississippi contractor candidates organize a large amount of commercial construction material into a more manageable preparation structure. The NASCLA Commercial General Building examination spans many subject areas, so having a clear study system can make preparation more focused and consistent.
-
-**Organized study guidance** helps you move through major construction subjects in a logical way instead of jumping randomly between a large number of references.
-
-**Trade-focused review** strengthens your familiarity with construction concepts relevant to commercial general building work. The goal is to develop understanding that can be applied when working through exam-style questions.
-
-**Practice-oriented preparation** encourages active learning. Working through questions and applying concepts can help you recognize how construction knowledge may be tested rather than relying only on passive reading.
-
-**Reference-navigation practice** is especially valuable for an open-book examination. The highlighted and tabbed rental books provide an organized foundation while repeated practice helps you learn which references to use and how to locate information efficiently.
-
-**Confidence-building structure** comes from consistent preparation. Combining course access, reference books, focused review, and navigation practice gives you a repeatable study routine as you work toward your Mississippi contractor examination requirements.
 
 ## What Is Included in This Mississippi NASCLA Rental Package?
 

@@ -52,69 +52,6 @@ All rental books are highlighted and tabbed for exam preparation. Please allow u
 - **Refundable Book Deposit:** $1,000.
 - **Total Initial Payment:** $3,964.
 
-## Exam Details
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is a standardized trade examination accepted by participating contractor licensing agencies. The Arkansas Contractors Licensing Board is one of the participating state agencies that accepts the NASCLA commercial examination for applicable licensing purposes.
-
-The NASCLA Commercial General Building Contractor examination contains **115 scored questions**. Candidates must answer at least **81 questions correctly** to achieve the required passing score. Candidates receive **330 minutes, or 5 hours and 30 minutes**, to complete the examination.
-
-The examination covers commercial construction knowledge across numerous technical and management areas, including:
-
-- Planning and estimating
-- Financial and project management
-- Procurement and contracting
-- Construction safety
-- Site construction
-- Concrete construction
-- Masonry
-- Structural metals
-- Wood construction
-- Thermal and moisture protection
-- Doors, windows, and glazing
-- Finishes
-- Mechanical and plumbing systems
-- Electrical systems
-
-The breadth of the examination means candidates should prepare across both practical construction knowledge and formal reference material. Contractors with extensive field experience may still encounter questions involving code provisions, technical standards, business practices, management concepts, safety regulations, and subjects outside their regular specialty.
-
-Studying from the examination references helps candidates become familiar with the language and organization used in these technical publications. Combined with practice questions and timed navigation exercises, this can create a more organized preparation strategy for the NASCLA commercial exam.
-
-## Open Book Test
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is an **open book test**. Candidates may bring permitted reference materials into the examination center in accordance with current testing-provider requirements.
-
-The open-book format makes reference navigation an important testing skill. Candidates should not expect to have enough time to begin researching every question from scratch. With 115 scored questions and 330 minutes available, efficient use of the reference books is essential to maintaining a steady testing pace.
-
-During preparation, candidates should practice identifying the topic of a question before opening a book. Once the subject is identified, they can select the reference most likely to contain the information and use the index, table of contents, chapter organization, technical tables, or prepared tabs to narrow the search.
-
-The rental books in this Ultimate package are highlighted and tabbed for exam preparation. Regular practice with the prepared references can help candidates become more comfortable moving among construction codes, safety regulations, management books, technical standards, and specialty trade publications.
-
-## Licensing Steps
-
-The Arkansas Contractors Licensing Board regulates applicable commercial contractor licensing in Arkansas. Passing the NASCLA Accredited Examination is an important trade-qualification step, but it does not automatically issue an Arkansas contractor license.
-
-1. **Determine the appropriate Arkansas contractor classification.** Select the commercial classification that corresponds with the scope of construction work the business intends to perform.
-2. **Prepare for the applicable trade examination.** Arkansas accepts the NASCLA Accredited Examination for Commercial General Building Contractors for applicable commercial building licensing purposes.
-3. **Complete Arkansas Business and Law requirements.** Arkansas requires commercial contractor applicants to satisfy the applicable state Business and Law examination requirement.
-4. **Identify the qualifying party.** The contractor application must identify the individual responsible for satisfying the required qualification and examination requirements.
-5. **Prepare the Arkansas contractor application.** Applicants must provide the business, classification, qualifying-party, financial, and supporting information required by the Arkansas Contractors Licensing Board.
-6. **Submit the required documentation.** The application and supporting materials must be submitted for Board review.
-7. **Complete the licensing process.** The Arkansas Contractors Licensing Board determines whether the applicant satisfies the requirements for the requested license and classification.
-
-The **Application Service** included with this Ultimate package provides support with the contractor application process. This allows candidates to combine exam preparation with assistance navigating the licensing paperwork instead of treating each part of the process as a completely separate project.
-
-## State Requirements
-
-The Arkansas Contractors Licensing Board administers contractor licensing for applicable commercial construction work in Arkansas. Arkansas is a participating state agency in the NASCLA Accredited Examination Program for Commercial General Building Contractors.
-
-Passing the NASCLA examination can satisfy the applicable commercial trade examination requirement accepted by participating agencies. It does not create a national contractor license. Applicants must still meet Arkansas-specific licensing requirements before performing work that requires an Arkansas contractor license.
-
-Arkansas commercial contractor applicants must also address state Business and Law requirements. The **NASCLA Arkansas, 8th Edition** included with this package provides Arkansas-specific business and law material for preparation.
-
-Applicants should keep the NASCLA trade examination and Arkansas Business and Law requirements organized as separate areas of preparation. The NASCLA trade examination focuses broadly on commercial general building construction, while the Arkansas-specific material addresses contractor business, law, and state licensing topics.
-
-NASCLA participation can also be valuable to contractors planning to pursue licensing in additional participating jurisdictions. A passing NASCLA examination result may be accepted for the trade examination component by participating agencies, but every jurisdiction retains its own application and licensing requirements.
-
 ## Reference Books
 
 The following rental references are included with the Arkansas NASCLA Commercial General Building Contractor Ultimate Exam Prep Rental Package:
@@ -177,28 +114,6 @@ The NASCLA Commercial General Building Contractor examination is open book and u
 The national commercial construction books included in this rental package provide the reference material associated with NASCLA exam preparation. The Arkansas-specific NASCLA 8th Edition supports preparation for Arkansas Business and Law requirements.
 
 All rental books supplied through this Ultimate package are highlighted and tabbed for exam preparation. Candidates should repeatedly practice with the prepared books throughout the one-year rental period so they become familiar with the location of major chapters, technical tables, definitions, code provisions, and specialty subjects.
-
-## Test Information and Study Materials
-
-A large open-book reference library becomes more manageable when candidates organize study around specific exam subjects. Begin by matching each content area with the books most likely to address it. This reduces unnecessary searching and helps build a repeatable process for researching questions.
-
-For commercial building-code topics, spend time navigating the 2021 International Building Code. OSHA questions should be paired with regular practice using 29 CFR Part 1926. Concrete preparation can combine practical concrete construction references with ACI 318 technical requirements.
-
-Masonry, structural steel, reinforcing steel, roofing, wood trusses, gypsum systems, accessibility, excavation, EIFS, mechanical systems, and electrical systems each have specialized references within the package. Construction-management books support preparation for planning, project administration, jobsite management, contracts, and related management subjects.
-
-The included **1 year of course access** provides an extended period for structured study. Candidates can combine course review with practice questions, reference-navigation exercises, and timed preparation sessions while working toward the examination.
-
-A useful practice routine is to identify the subject first, select the most likely book, locate the relevant section, and then evaluate the available answer choices. Repeating this process can improve familiarity with the reference library and build better time-management habits.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps Arkansas NASCLA candidates approach a demanding commercial contractor examination with an organized combination of books, course preparation, reference navigation, and licensing application support.
-
-The highlighted and tabbed rental library helps candidates spend more time learning how to locate information and less time beginning with completely unorganized references. The included course provides trade-focused review, practice-oriented preparation, and structured study guidance across the major NASCLA construction subjects.
-
-With **1 year of course access**, candidates can establish a realistic study schedule and revisit difficult subjects as needed. Reference-navigation practice reinforces how codes, standards, safety regulations, management publications, and specialty construction manuals connect to the types of questions encountered during contractor examination preparation.
-
-The included **Application Service** adds another layer of support by helping candidates address the licensing application process alongside exam preparation. This creates a more complete preparation package for contractors pursuing the applicable Arkansas commercial building license.
 
 ## Is the NASCLA Commercial General Building Contractor exam open book?
 

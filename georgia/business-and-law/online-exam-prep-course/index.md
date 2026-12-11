@@ -33,52 +33,10 @@ If you’re applying for a Georgia Residential or General Contractor license, th
 
 You’ll work through the same subject areas PSI lists for this exam—so you can build confidence in the rules, terms, and scenarios that show up on test day. If you’re taking a trade exam too, this course also helps you keep Business & Law on track so you can meet Georgia’s exam timeline requirements.
 
-## Exam Details
-
-- **Exam name:** Georgia Business & Law Exam
-- **Testing provider:** PSI
-- **Number of questions:** 50
-- **Time limit:** 120 minutes
-- **Minimum passing score:** 70% (35 correct)
-- **Exam fee:** $60
-- **Content areas:** Licensing Requirements; Estimating and Bidding; Business Organization and Financial Management; Tax Laws; Labor Laws; Project Management and Lien Law; Contracts; Risk Management; Environmental and Safety
-
-## Open Book Test
-
-The Georgia Business & Law exam is an **open-book** exam. Your prep should include learning the reference layout (index, headings, and key sections) so you can locate answers quickly within the time limit. As with all open-book contractor exams, the book rules at the test center must be followed exactly.
-
-## Licensing Steps
-
-1. **Choose your license path:** Georgia contractor licensing is handled through the State Licensing Board for Residential and Commercial General Contractors.
-2. **Submit your application:** Apply through the state’s licensing portal using the application type that matches your situation (exam, reciprocity, qualifying agent, etc.).
-3. **Receive exam approval:** Eligibility to test is determined by the Board. PSI scheduling follows approval.
-4. **Schedule with PSI:** Once approved, schedule your Georgia Business & Law exam at an authorized testing center.
-5. **Complete required exams within your eligibility window:** If your license path requires a trade exam in addition to Business & Law, plan your study schedule so you can complete both on time.
-
-## State Requirements
-
-Georgia’s contractor licensing process includes multiple application types and document requirements that vary by license classification and applicant role (for example, individual vs. qualifying agent). Always follow the checklist tied to your specific application type in the Georgia licensing portal so you submit the correct forms and supporting documents.
-
 ## Reference Books
 
 - **Georgia NASCLA Contractors Guide to Business, Law and Project Management, GA State Licensing Board for Residential and General Contractors (3rd Edition)**
 Primary reference used for Georgia Business & Law exam preparation. Use this book to build speed with indexing, key topic locations, and test-day navigation.
-
-## Test Information and Study Materials
-
-- **Open-book success = fast navigation:** Train yourself to find information quickly and accurately, not to “look everything up” from scratch.
-- **Practice by topic, then by mixed review:** Start with one subject area at a time, then switch to mixed practice so you can adapt to the exam’s question flow.
-- **Know the high-frequency areas:** Licensing requirements, contracts, lien/project-management concepts, risk management, and financial/tax fundamentals are common focus points for business-and-law style exams.
-- **Timed practice matters:** Build comfort answering questions under a 120-minute limit so you can manage pace and reduce second-guessing.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports your Georgia Business & Law preparation with structured, exam-focused study guidance—so you can spend less time guessing what matters and more time building real test-day readiness.
-
-- **Organized study flow:** A clear, step-by-step path that helps you cover the full Business & Law scope without getting overwhelmed.
-- **Practice-oriented preparation:** Reinforce key concepts through repetition designed to strengthen recall and decision-making under time pressure.
-- **Reference-driven study support:** When your exam allows a reference book, we emphasize practical navigation habits so you’re not wasting time on test day.
-- **Confidence-building structure:** A consistent plan helps you avoid last-minute cramming and keeps your momentum strong through scheduling and testing.
 
 ## Frequently asked questions
 

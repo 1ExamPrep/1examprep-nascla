@@ -71,121 +71,6 @@ The highlighted and tabbed NASCLA guide supports a structured approach to studyi
 
 Highlighted material helps organize reading sessions, while reference tabs support faster chapter identification and greater familiarity with the publication's structure.
 
-## Exam Details
-
-The **New Jersey NASCLA Contractors Guide to Business, Law and Project Management, 2nd Edition** is an examination reference for applicable New Jersey Business and Law examinations associated with several regulated trade professions.
-
-The publication is used for Business and Law examination preparation in the following professional areas:
-
-- Electrical contractors
-- HVACR contractors
-- Master plumbers
-- Fire alarm professionals
-- Burglar alarm professionals
-- Locksmiths
-
-These professions are regulated through New Jersey's occupational licensing framework, including the appropriate professional boards within the New Jersey Division of Consumer Affairs.
-
-**Reference and Examination Information:**
-
-- **Approved Publication:** NASCLA Contractors Guide to Business, Law and Project Management, New Jersey, 2nd Edition
-- **ISBN:** 978-1-948558-24-2
-- **Examination Focus:** Contractor business and law responsibilities
-- **Testing Provider:** PSI Services for the applicable examinations
-- **Examination Format:** Open book for designated New Jersey Business and Law examinations
-- **Reference Preparation:** Business planning, licensing, insurance, contracts, estimating, project management, and financial administration
-
-**New Jersey 2nd Edition Transition:** NASCLA established a transition period during which the first and second editions were accepted through May 31, 2025. Beginning June 1, 2025, the examinations covered by that transition were based on the New Jersey 2nd Edition.
-
-Examination question counts, testing time limits, and qualifying requirements depend on the specific profession and examination.
-
-The NASCLA guide supports Business and Law preparation. Technical trade examinations may require additional codebooks and profession-specific reference publications.
-
-## Open Book Test
-
-Applicable **New Jersey Business and Law examinations administered by PSI use an open-book format**. Candidates may consult designated publications according to the rules established for their specific examination.
-
-The New Jersey NASCLA 2nd Edition is identified as a reference for the examination programs that designate this publication.
-
-Open-book testing does not eliminate the need for preparation. Candidates must understand business concepts, recognize examination topics, and know how to locate information within the permitted materials.
-
-The professionally highlighted and tabbed edition supports those goals by making important passages easier to identify and chapter navigation more convenient.
-
-**Recommended Open-Book Preparation Techniques:**
-
-- Review the publication's table of contents and chapter organization.
-- Become familiar with the three major parts of the guide.
-- Practice locating important sections using the installed tabs.
-- Review highlighted information about licensing, insurance, contracts, and estimating.
-- Study project management, workplace safety, and financial administration.
-- Use practice questions to identify subjects and locate related reference material.
-- Follow the examination provider's requirements for permitted reference books and markings.
-
-**IMPORTANT: EXAMINATION TAB ACCEPTANCE**
-
-Please note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-Permanent reference tabs must comply with the applicable examination rules. Testing center personnel determine whether the reference materials meet the requirements for the examination.
-
-Consistent study with the highlighted and tabbed guide helps develop a repeatable approach to navigating the publication during preparation.
-
-## Licensing Steps
-
-New Jersey regulates several construction-related professions through specialized licensing boards. The application and examination process depends on the particular professional license or certification being pursued.
-
-**Step 1: Identify Your Professional Classification**
-
-Determine whether your goal involves electrical contracting, HVACR contracting, master plumbing, alarm systems, locksmith work, or another regulated trade.
-
-**Step 2: Review Licensing Qualifications**
-
-Review the education, experience, training, and professional eligibility requirements established by the applicable licensing authority.
-
-**Step 3: Prepare Your Application**
-
-Complete the application for your professional classification and gather the supporting documentation required by the appropriate New Jersey licensing board.
-
-**Step 4: Identify Required Examinations**
-
-Determine whether your profession requires a Business and Law examination, a technical examination, or multiple examinations.
-
-**Step 5: Study the Approved Reference Materials**
-
-Use the New Jersey NASCLA 2nd Edition to prepare for applicable business and law subjects. Review highlighted passages, practice with the chapter tabs, and study any additional technical publications required for your examination.
-
-**Step 6: Complete Examination Registration**
-
-Follow the authorization and scheduling procedures established by the appropriate licensing authority and examination provider.
-
-**Step 7: Complete the Examination and Licensing Process**
-
-Attend your scheduled examination with permitted materials and identification. After satisfying examination requirements, complete the remaining procedures established by your licensing board.
-
-Passing an examination is one part of obtaining a professional license. Final approval depends on meeting the applicable New Jersey licensing requirements.
-
-## State Requirements
-
-New Jersey regulates several skilled construction trades through the **New Jersey Division of Consumer Affairs** and its associated professional licensing boards.
-
-Electrical contractors, HVACR contractors, master plumbers, and certain alarm and locksmith professionals are subject to occupation-specific requirements.
-
-New Jersey also has separate registration rules for covered home improvement businesses. Professional trade licensing and home improvement business registration are distinct regulatory obligations.
-
-**Important New Jersey Contractor Responsibilities Include:**
-
-- **Professional Classification:** Identify the appropriate license, certification, or registration for the services performed.
-- **Licensing Qualifications:** Meet applicable experience, education, training, and professional eligibility requirements.
-- **Examinations:** Complete the required Business and Law or technical trade examinations.
-- **Business Organization:** Establish and maintain the appropriate business structure.
-- **Insurance:** Maintain coverage required for the profession or business activity.
-- **Contracts:** Understand contractual responsibilities and professional business obligations.
-- **Financial Management:** Maintain appropriate financial records and understand applicable tax responsibilities.
-- **Professional Compliance:** Follow the rules governing the regulated trade and licensed activities.
-
-The New Jersey NASCLA guide introduces business management principles that help readers understand these responsibilities.
-
-Learning how administrative decisions, contractual duties, and financial obligations affect construction operations is valuable both during examination preparation and throughout a contracting career.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, New Jersey, 2nd Edition**
@@ -194,34 +79,6 @@ The professionally highlighted and tabbed NASCLA reference publication supplied 
 **Product Inclusion:** This listing includes the professionally highlighted and tabbed New Jersey NASCLA Contractor's Guide to Business, Law and Project Management, 2nd Edition.
 
 Separate flash cards, technical trade publications, and online examination preparation courses are different study resources.
-
-## Test Information and Study Materials
-
-The NASCLA Contractor's Guide to Business, Law and Project Management, New Jersey, 2nd Edition, is organized into three major sections covering business planning, construction operations, and business administration.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces important concepts involved in establishing and organizing a professional contracting business.
-
-Subjects include developing a business plan, selecting a business structure, understanding licensing and insurance requirements, and developing basic management and marketing skills.
-
-These topics help readers understand the planning and organizational decisions involved in running a construction or trade business.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on the responsibilities associated with managing construction projects and daily business operations.
-
-Subjects include estimating, contract management, scheduling, project management, workplace safety, environmental responsibilities, and building professional relationships with employees, subcontractors, and customers.
-
-These topics connect business knowledge with practical construction management situations.
-
-**Part 3: Business Administration**
-
-The third section addresses financial management, taxation fundamentals, and lien laws.
-
-These subjects help contractors understand important financial and administrative obligations associated with professional construction operations.
-
-The publication's three-part structure provides an organized framework for studying important topics and building familiarity with the reference.
 
 ## How to Study with the Highlighted & Tabbed New Jersey NASCLA Guide
 
@@ -271,20 +128,6 @@ It is especially useful for individuals who prefer an organized publication with
 - Construction business owners reviewing management and administration
 
 Because the guide addresses business responsibilities in addition to examination subjects, it also serves as a valuable professional reference for contractors seeking to strengthen their business knowledge.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that contractor licensing preparation requires more than technical trade experience. Candidates must also understand business regulations, contracts, estimating, financial administration, workplace safety, and professional management responsibilities.
-
-The New Jersey NASCLA Highlighted & Tabbed Contractor's Guide to Business, Law and Project Management, 2nd Edition, supports examination preparation by making an established reference publication easier to study and navigate.
-
-Professionally highlighted information helps direct attention toward important concepts, while permanent chapter tabs make it more convenient to locate relevant sections during study sessions.
-
-Pass Your NASCLA Exam Prep encourages candidates to develop organized study schedules, review trade-focused business subjects, practice locating information, and strengthen understanding through consistent preparation.
-
-Our preparation approach emphasizes structured study guidance, practical review, reference-navigation skills, and confidence-building habits.
-
-Whether your goal involves electrical contracting, HVACR, plumbing, or another applicable New Jersey professional examination, this highlighted and tabbed NASCLA publication helps support your preparation and understanding of contractor business responsibilities.
 
 ## Frequently asked questions
 

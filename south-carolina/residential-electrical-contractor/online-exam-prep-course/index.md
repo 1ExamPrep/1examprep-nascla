@@ -35,88 +35,6 @@ The NASCLA pathway does not eliminate South Carolina's other licensing requireme
 
 This online exam prep program supports preparation using the National Electrical Code 2023, OSHA construction-safety requirements, the NASCLA Contractors Guide to Business, Law and Project Management, NFPA 70E, Ugly's Electrical References, NFPA 72, Understanding Electrical Theory for NEC Applications, ANSI Z535.4-2023, and the International Residential Code 2024. Together, these references support study across residential wiring, theory, safety, calculations, project management, fire alarm systems, residential construction, and professional contracting topics.
 
-## Exam Details
-
-The NASCLA Accredited Electrical Examination Program includes three electrical trade examinations: Electrical Contractor or Master Electrician, Journeyman Electrician, and **Residential Electrical Contractor**. NASCLA developed these examinations to provide participating licensing agencies with standardized trade examinations addressing electrical knowledge and practical trade responsibilities.
-
-The South Carolina Residential Builders Commission accepts the Residential Electrical Contractor examination. NASCLA examination scores must be within **three years** for South Carolina acceptance. South Carolina's own licensing information likewise states that an applicant who has passed the NASCLA Residential Electrical Contractors exam within the previous three years may obtain the Residential Electrician license without taking the state's technical examination, provided the applicant satisfies the remaining requirements.
-
-Residential electrical preparation should cover major subjects such as:
-
-- Electrical theory and practical calculations
-- Residential electrical plans and project design
-- Personal and jobsite safety
-- General electrical code requirements
-- Grounding and bonding
-- Wiring and protection
-- Residential wiring methods and practices
-- Services, feeders, and branch circuits
-- Equipment for general use
-- Special equipment and conditions
-- Electrical tools and test equipment
-- Fire alarm and signaling systems
-- Communication systems
-- Residential construction requirements
-- Contractor business, law, and project management
-
-South Carolina applicants using the NASCLA exam-waiver pathway must also complete the **Business Management and Law portion** of the state's licensing examination requirements. Passing NASCLA waives the technical portion; it does not waive Business Management and Law.
-
-For comparison, applicants who use South Carolina's standard examination pathway take a Residential Electrical technical examination containing 60 multiple-choice questions and must obtain a passing score of 73.3%. The Business Management and Law examination contains 50 multiple-choice questions. NASCLA candidates who qualify for the technical exam waiver remain responsible for the Business Management and Law requirement.
-
-## Open Book Test
-
-The NASCLA Residential Electrical Contractor examination is an **open book test**. NASCLA identifies the Residential Electrical Contractor examination as one of the three open-book electrical trade examinations offered through its Accredited Electrical Examination Program.
-
-Open-book testing makes reference-navigation skills an important part of preparation. Candidates should become comfortable identifying the subject of a question, selecting the correct reference, locating the applicable provision, definition, table, formula, or technical requirement, and applying that information correctly.
-
-The **National Electrical Code, NEC, 2023** should receive substantial attention during study. Residential electrical candidates should practice using Article 100 definitions, the NEC index, article organization, tables, exceptions, and cross-references. Learn where major residential subjects are located and how general NEC requirements connect with rules specifically affecting dwelling units.
-
-Practice should include residential services, feeders, branch circuits, load calculations, conductor sizing, overcurrent protection, grounding and bonding, wiring methods, raceways, cables, boxes, receptacles, lighting outlets, appliances, motors, and other residential electrical equipment.
-
-Electrical theory should be studied alongside code navigation. Understanding voltage, current, resistance, power, series and parallel circuits, alternating-current principles, loads, motors, and common calculations helps candidates determine what information is needed before searching through a reference.
-
-OSHA 29 CFR Part 1926 supports construction-jobsite safety preparation, while NFPA 70E focuses specifically on electrical safety in the workplace. NFPA 72 supports fire alarm and signaling-system study. The International Residential Code provides broader residential construction context that can help candidates understand the environments where residential electrical systems are installed.
-
-A productive open-book study method is to work practice-oriented questions with the references available. Identify the topic first, select the most appropriate book, locate the supporting information, and then solve or confirm the answer. Repeated reference use can help build both technical understanding and navigation efficiency.
-
-## Licensing Steps
-
-Passing the NASCLA Residential Electrical Contractor examination does not automatically issue a South Carolina Residential Electrician license. Applicants must complete the South Carolina Residential Builders Commission licensing process.
-
-1. **Review South Carolina Residential Electrician requirements.** Confirm that you meet the Commission's experience and application requirements.
-2. **Document qualifying work experience.** South Carolina requires verifiable experience under appropriate supervision in the electrical trade.
-3. **Apply through the Residential Builders Commission.** Submit the Residential Electrician license application and required supporting documentation.
-4. **Prepare for the NASCLA Residential Electrical Contractor examination.** Study residential NEC requirements, electrical theory, calculations, safety, wiring methods, equipment, fire alarm systems, residential construction, and business topics.
-5. **Take and pass the NASCLA examination.** The passing examination must be within three years when used for South Carolina's technical examination waiver.
-6. **Submit the NASCLA examination transcript.** Include the required examination documentation with the South Carolina application.
-7. **Complete the South Carolina Business Management and Law examination.** This portion remains required even when the NASCLA examination is accepted in place of the technical exam.
-8. **Complete the remaining licensing requirements.** Submit any additional documentation requested by the Residential Builders Commission.
-9. **Receive the license before performing regulated work.** The Commission must approve the application and issue the Residential Electrician license.
-
-## State Requirements
-
-The **South Carolina Residential Builders Commission** regulates Residential Electricians under the state's residential specialty contracting laws. South Carolina requires a Residential Electrician license for qualifying residential electrical work exceeding **$500**.
-
-Residential electrical applicants must have qualifying experience. South Carolina's current licensing instructions require applicants using the examination pathway to demonstrate at least **one year of verifiable experience under the supervision of an appropriately licensed individual** in the trade for which the applicant is seeking licensure.
-
-The Residential Builders Commission verifies experience through documentation from previous or current supervisors or employers. The Residential Electrician Experience Affidavit is used to document the applicant's work, and the person verifying the experience must have been appropriately licensed during the period of supervision and have direct knowledge of the applicant's work.
-
-The Commission prefers hands-on experience and identifies residential electrical activities such as service-panel installation and upgrades, general residential wiring, new-construction wiring, estimating, bidding, and plan review among the types of experience that can be documented on the current Residential Electrician Experience Affidavit.
-
-Applicants are also instructed to provide proof of employment history, including applicable W-2 or 1099 records, along with experience affidavits and other supporting documentation. The Commission may verify the experience claimed by contacting the employers or supervisors identified in the application.
-
-For the NASCLA pathway, South Carolina accepts a passing **NASCLA Residential Electrical Contractors exam completed within the previous three years**. This permits the applicant to waive the required technical portion of the South Carolina examination. The work-experience requirements and South Carolina Business Management and Law examination remain applicable.
-
-South Carolina also recognizes technical-exam waiver pathways for qualifying licensees from North Carolina and Mississippi, as well as certain South Carolina mechanical contractors holding the Electrical classification. These pathways are separate from NASCLA acceptance.
-
-The current South Carolina Residential Electrician application fee is **$135**, and the current license fee is **$220**. The current renewal fee is also $220. These government licensing fees are separate from this online exam prep product and from NASCLA examination charges.
-
-South Carolina law also establishes limitations on the scope of residential specialty contracting. A Residential Electrician must operate within the scope authorized by the electrical license and comply with applicable county and municipal business licensing and regulatory requirements.
-
-If a firm practices residential specialty contracting and the licensee does not own at least 51% of the business, a **Residential Business Certificate of Authorization** is required under the Commission's current licensing rules.
-
-Commercial electrical contracting is regulated separately. South Carolina directs individuals planning to perform commercial electrical work exceeding $10,000 to the South Carolina Contractors' Licensing Board for information about the applicable commercial contractor license.
-
 ## Reference Books
 
 The following references support preparation for the South Carolina NASCLA Residential Electrician - Online Exam Prep:
@@ -139,38 +57,6 @@ A study reference focused on strengthening electrical theory and connecting volt
 A safety standard addressing product safety signs and labels used to communicate hazards, warnings, and other important safety information.
 - **International Residential Code (IRC), 2024**
 A residential construction code reference supporting understanding of building conditions and requirements associated with residential construction and the environment in which residential electrical systems are installed.
-
-## Test Information and Study Materials
-
-A productive South Carolina NASCLA Residential Electrician study plan should combine electrical code review, theory, calculations, safety, residential construction knowledge, business concepts, and regular reference navigation.
-
-Begin with the **2023 National Electrical Code**. Study dwelling-unit branch circuits, required receptacle and lighting outlets, residential services and feeders, load calculations, conductor sizing, overcurrent protection, grounding and bonding, wiring methods, boxes, raceways, cables, equipment, appliances, motors, and special systems.
-
-Practice navigating the NEC rather than attempting to memorize every provision. Learn how to use the index, Article 100 definitions, articles, tables, exceptions, and cross-references. Efficient navigation starts with accurately identifying the electrical subject of the question.
-
-Electrical theory should be reviewed throughout preparation. Practice Ohm's law, voltage, current, resistance, power, series and parallel circuits, alternating-current fundamentals, loads, motors, and common calculations. Ugly's Electrical References and Understanding Electrical Theory for NEC Applications can support this part of study.
-
-Safety preparation should combine OSHA 29 CFR Part 1926 with NFPA 70E. NFPA 72 supports fire alarm and signaling-system study, while ANSI Z535.4-2023 adds product safety sign and labeling concepts.
-
-The International Residential Code supports understanding of residential construction conditions. The NASCLA Contractors Guide to Business, Law and Project Management supports study of contracts, estimating, project administration, financial management, employment responsibilities, and contractor business practices.
-
-South Carolina applicants should also dedicate study time to the separate Business Management and Law requirement. The NASCLA Residential Electrical Contractor examination can waive the technical examination when accepted, but South Carolina still requires the Business Management and Law examination.
-
-Use practice-oriented questions to connect the references. Identify the subject, choose the most appropriate source, locate the supporting provision or formula, and apply it to the problem. Consistent practice helps build both residential electrical knowledge and open-book reference skills.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports residential electrical candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. The South Carolina NASCLA Residential Electrician - Online Exam Prep helps candidates organize a broad range of electrical, residential construction, safety, theory, and business material into a practical preparation routine.
-
-Trade-focused review helps candidates connect related topics instead of treating each reference independently. A residential service calculation may involve electrical theory, load calculations, conductor sizing, overcurrent protection, grounding and bonding, and several National Electrical Code requirements.
-
-Practice-oriented preparation encourages candidates to apply technical knowledge. Candidates can identify the topic of a question, select the correct reference, locate the supporting information, and work through the problem using the applicable code requirement or calculation method.
-
-Reference-navigation practice is particularly important because the NASCLA Residential Electrical Contractor examination is open book. Familiarity with the NEC, OSHA materials, NFPA standards, residential code, electrical theory resources, and contractor guide helps create a more organized approach to studying and answering technical questions.
-
-The study structure can also help identify areas that deserve additional attention. Residential load calculations, grounding and bonding, wiring methods, conductor sizing, electrical theory, fire alarm systems, safety requirements, residential construction, or contractor business topics can be revisited as needed.
-
-Pass Your NASCLA Exam Prep is designed to help candidates strengthen residential electrical trade knowledge, improve familiarity with the examination references, and build a consistent study approach for the NASCLA Residential Electrical Contractor examination and the South Carolina Residential Electrician licensing pathway.
 
 ## Does South Carolina accept the NASCLA Residential Electrical Contractor examination?
 

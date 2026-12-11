@@ -41,69 +41,6 @@ Explore construction terminology, review important building systems, practice in
 
 **Explore ACE:** [Meet Your Personal AI Exam Coach](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach).
 
-## Exam Details
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is administered by **PSI** through the National Association of State Contractors Licensing Agencies.
-
-The examination measures knowledge of commercial construction methods, project administration, building materials, technical requirements, and contracting practices.
-
-- **Examination:** NASCLA Accredited Examination for Commercial General Building Contractors.
-- **North Carolina Classification:** Building Contractor.
-- **Accrediting Organization:** National Association of State Contractors Licensing Agencies (NASCLA).
-- **Testing Provider:** PSI Services.
-- **Scored Questions:** 115.
-- **Additional Questions:** 10 unscored pretest questions.
-- **Passing Score:** 81 correct answers from 115 scored questions.
-- **Time Allowed:** 330 minutes, or 5 hours and 30 minutes.
-- **Examination Format:** Open book.
-- **Testing Method:** Computer-based examination.
-- **Major Content Areas:** General requirements, procurement, contracting, site construction, concrete, masonry, metals, wood, building envelopes, finishes, mechanical systems, and electrical systems.
-
-Procurement and contracting requirements represent the largest examination category, followed by general construction requirements and site construction.
-
-These three subjects account for 71 of the 115 scored questions, making them important preparation priorities.
-
-## Open Book Test
-
-The **North Carolina NASCLA General Contractor examination is an open book test**. Candidates may consult the designated reference publications during testing, subject to PSI examination policies.
-
-The examination uses an extensive technical reference library covering construction methods, building codes, project management, materials, and safety.
-
-Reference books are not supplied at the testing center. Candidates must bring their own permitted publications.
-
-Approved references may be highlighted, underlined, and indexed before examination day. Permanent tabs are permitted.
-
-Handwritten notes, loose papers, inserted materials, and temporary tabs are prohibited.
-
-Code questions are based on the editions identified in the examination reference list. Candidates should develop familiarity with those specific code editions.
-
-PSI provides a physical diagram and blueprint packet at the testing center for applicable questions.
-
-A silent, nonprinting, nonprogrammable calculator is permitted.
-
-Because the examination covers many reference books, efficient navigation is an important preparation skill. Practice locating relevant information using indexes, tables of contents, technical definitions, and permanent tabs.
-
-ACE supports this preparation through organized explanations and practice-oriented study guidance. The AI tutor itself is not an approved examination-room reference.
-
-## Licensing Steps
-
-North Carolina accepts NASCLA examination results for the Building Contractor classification. Candidates complete the NASCLA examination process separately from the state's licensing application.
-
-1. **Review the examination:** Understand the NASCLA Commercial General Building examination scope and its acceptance by North Carolina.
-2. **Apply through NASCLA:** Submit the examination application for NASCLA approval.
-3. **Receive authorization:** Obtain examination eligibility after NASCLA processes the application.
-4. **Schedule with PSI:** Register for the approved examination.
-5. **Prepare study references:** Organize the permitted books and review the examination content outline.
-6. **Complete the examination:** Take the NASCLA Commercial General Building examination.
-7. **Request transcript delivery:** Use NASCLA's National Examination Database to transmit examination results to North Carolina.
-8. **Apply for North Carolina licensing:** Submit the required application to the North Carolina Licensing Board for General Contractors.
-9. **Meet state qualifications:** Complete the applicable financial, character, and administrative requirements.
-10. **Receive licensing approval:** Complete the Board's procedures before conducting regulated contracting work.
-
-NASCLA examination approval provides one year of eligibility, with a maximum of three examination attempts during that period.
-
-Passing the NASCLA examination does not independently grant a North Carolina contractor license.
-
 ## North Carolina State Requirements
 
 The **North Carolina Licensing Board for General Contractors** regulates general contractor licensing under Chapter 87 of the North Carolina General Statutes.
@@ -185,25 +122,6 @@ Candidates may bring their permitted copies of these references into the testing
 
 The physical diagram and blueprint packet is supplied by PSI at the examination center and is not a separately purchased reference book.
 
-## Test Information and Study Materials
-
-The NASCLA Commercial General Building examination contains 115 scored questions across twelve content categories.
-
-- **General Requirements:** 25 questions.
-- **Site Construction:** 15 questions.
-- **Concrete:** 6 questions.
-- **Masonry:** 4 questions.
-- **Metals:** 6 questions.
-- **Wood:** 5 questions.
-- **Thermal and Moisture Protection:** 5 questions.
-- **Doors, Windows, and Glazing:** 4 questions.
-- **Finishes:** 5 questions.
-- **Mechanical and Plumbing Systems:** 6 questions.
-- **Electrical Systems:** 3 questions.
-- **Procurement and Contracting Requirements:** 31 questions.
-
-The examination also includes ten unscored pretest questions. These questions do not contribute to the passing score but are completed within the allotted examination time.
-
 ## General Construction Requirements
 
 General requirements cover important principles involved in managing construction projects.
@@ -283,22 +201,6 @@ Study OSHA construction requirements, workplace hazards, fall protection, excava
 Review how building codes address occupancy, accessibility, structural systems, and construction requirements.
 
 Practice using indexes and reference tables to locate information efficiently.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports construction professionals preparing for licensing examinations through organized study guidance, trade-focused technical review, and practice-oriented preparation.
-
-With ACE, Pass Your NASCLA Exam Prep introduces personalized AI-supported learning that helps candidates review commercial construction, project management, structural systems, building codes, and contractor responsibilities.
-
-The **North Carolina NASCLA General Contractor Exam Prep Free Demo Personal AI Tutor** introduces a structured learning experience centered on the subjects covered by the NASCLA Commercial General Building examination.
-
-ACE encourages candidates to explore explanations, revisit challenging topics, and develop consistent study habits.
-
-Reference-navigation practice is especially valuable for this examination because the official library covers many technical publications.
-
-Whether you are a commercial builder, estimator, project manager, construction supervisor, or contractor pursuing North Carolina licensing, the ACE free demo introduces an interactive preparation experience.
-
-**Explore North Carolina NASCLA General Contractor exam preparation with ACE by 1 Exam Prep.** Visit the [ACE Personal AI Exam Coach page](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach) to explore the learning experience.
 
 ## Frequently asked questions
 

@@ -48,67 +48,6 @@ The package price is **$2,244**. A **$1,000 refundable rental-book deposit** is 
 - **Total Initial Payment:** $3,244.
 - **Order Processing:** Please allow an additional 15 business days for highlighted and tabbed book package orders.
 
-## Exam Details
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is a standardized trade examination used by participating contractor licensing agencies. It is designed to evaluate knowledge associated with commercial general building construction and project administration.
-
-The examination covers multiple construction divisions rather than concentrating on one specialty. Candidates should be prepared to work with material related to general requirements, site construction, concrete, masonry, metals, wood construction, thermal and moisture protection, openings, finishes, accessibility, mechanical systems, plumbing, electrical systems, construction safety, project management, procurement, and contracting.
-
-The breadth of the examination makes a balanced preparation plan important. A candidate with strong experience in one construction area may still need additional review in subjects such as accessibility, concrete standards, steel erection, stormwater controls, roofing calculations, project administration, mechanical systems, or electrical coordination.
-
-Passing the NASCLA examination allows candidates to send their examination transcript through the NASCLA National Examination Database to participating licensing agencies. Each licensing agency applies its own rules and determines whether the examination can be used for a specific classification or licensing pathway.
-
-California recognizes the NASCLA Commercial General Building Contractor examination for a limited General Building trade-exam waiver pathway. The waiver applies to qualifying applicants who have held a general building contractor license, or a comparable license, in good standing in another state for the previous five years and who apply for the California B General Building classification.
-
-The NASCLA result does not automatically issue a California contractor license. Applicants must still complete the Contractors State License Board application process and meet all applicable experience, examination, business, background, bonding, insurance, and licensing requirements. California applicants who do not qualify for the NASCLA waiver pathway must complete the examinations required by the Contractors State License Board.
-
-## Open Book Test
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is an open-book test. Candidates are responsible for bringing the permitted reference books to the testing location and following the current rules for tabs, highlighting, markings, bindings, notes, and other materials.
-
-Open-book testing does not mean candidates can search every answer without preparation. The reference library contains thousands of pages. Efficient testing requires candidates to recognize the construction subject, determine which reference is most likely to contain the answer, locate the applicable section, and interpret the information within the available time.
-
-The highlighted and tabbed rental references help candidates create a practical navigation system. Tabs can identify important chapters, code divisions, and construction topics. Highlighting can draw attention to selected definitions, requirements, procedures, tables, formulas, and technical concepts.
-
-Candidates should use the books throughout the six-month access period. When completing a practice question, locate the supporting information in the appropriate reference and review the surrounding section. This approach reinforces technical knowledge while helping candidates remember where important information is located.
-
-Testing rules can limit removable notes, loose papers, temporary tabs, handwritten inserts, or other additions. Candidates should review the current NASCLA candidate bulletin before the examination and inspect every reference to ensure that the books comply with test-center requirements.
-
-## Licensing Steps
-
-1. **Determine whether the NASCLA examination fits your licensing goal.** Review the contractor classifications and participating jurisdictions where you plan to apply.
-2. **Review California’s NASCLA waiver conditions.** California’s pathway is intended for qualifying out-of-state contractors applying for the B General Building classification after maintaining an equivalent license in good standing for the required period.
-3. **Confirm the classification you need.** The California B General Building classification has a defined scope. Specialty work may require additional classifications.
-4. **Apply for the NASCLA examination.** Complete the required NASCLA application process and receive authorization before scheduling the test.
-5. **Organize the reference library.** Become familiar with the title, subject, index, table of contents, and major chapters of each included book.
-6. **Complete the trade course.** Follow the course structure and review each major commercial building subject with the applicable references nearby.
-7. **Practice reference navigation.** Complete timed questions and practice selecting the correct book before searching for the answer.
-8. **Pass the NASCLA examination.** Complete the commercial general building test through the designated examination provider.
-9. **Send the NASCLA transcript.** Use the NASCLA National Examination Database to share the passing result with California or another participating jurisdiction.
-10. **Complete the California contractor application.** Submit the appropriate Contractors State License Board application and include the required NASCLA waiver request when using that pathway.
-11. **Provide license verification.** Qualifying waiver applicants must arrange for verification of the out-of-state general building license used to support the request.
-12. **Document qualifying experience.** Provide the experience information required for the California license application.
-13. **Complete remaining California requirements.** Satisfy any required law and business examination, background, fingerprinting, bond, insurance, fee, and business-entity obligations.
-14. **Receive the license before contracting.** Do not offer or perform work requiring a California contractor license until the license has been issued.
-
-## State Requirements
-
-California contractor licensing is administered by the Contractors State License Board. The CSLB issues licenses in multiple classifications, including the B General Building classification.
-
-California began recognizing the NASCLA Commercial General Building Contractor examination for reciprocity purposes in 2025. This recognition does not create a general examination waiver for every NASCLA candidate. It provides a specific pathway for contractors who satisfy California’s reciprocity conditions.
-
-To request the NASCLA trade-examination waiver, an applicant must apply for the California B General Building classification, have passed the NASCLA Commercial General Building Contractor examination, and have held a comparable general building contractor license in good standing in another state for the previous five years.
-
-The applicant must submit the California original contractor license application, include a signed request for the NASCLA trade-exam waiver, arrange for verification of the qualifying out-of-state license, and share the NASCLA transcript with California.
-
-The NASCLA waiver applies to the qualifying trade-examination requirement. It does not remove the applicant’s responsibility to meet California’s remaining licensing conditions. The CSLB may require additional documentation and retains authority over the final examination-waiver and licensing decision.
-
-Applicants who do not qualify for the waiver must follow the regular California examination process. The applicable California state examination requirements depend on the license classification and application pathway.
-
-California contractor applicants must also address qualifying experience, business structure, fingerprinting, background review, contractor bond, workers’ compensation obligations, application fees, and other issuance requirements. A passing examination result alone does not authorize a person or business to contract in California.
-
-Local governments may impose separate business-license, building-permit, zoning, inspection, tax, and registration requirements. A California contractor license does not replace approvals required by cities, counties, building departments, project owners, or other authorities.
-
 ## Reference Books
 
 - **Included Rental Book: Construction Jobsite Management, 5th Edition**
@@ -159,28 +98,6 @@ Explains construction stormwater planning, erosion control, pollution prevention
 Covers materials, installation, application, performance, and drainage practices for exterior insulation and finish systems.
 - **Included Rental Book: Mechanical and Electrical Systems for Construction Managers, 4th Edition, 2023**
 Introduces mechanical, electrical, plumbing, fire-protection, controls, and building-service systems for construction managers.
-
-## Test Information and Study Materials
-
-Organize the books by construction discipline before beginning intensive study. Separate project-management references from concrete, masonry, structural steel, carpentry, roofing, accessibility, safety, and building-system publications. A clear organization system makes it easier to select the right book during practice.
-
-Use the trade course with the rental references open. When a subject is introduced, locate the related chapter, code section, table, formula, or technical illustration. Review the surrounding material so the concept is understood in context.
-
-Complete timed practice sessions that require both construction knowledge and reference navigation. Before opening a book, decide which publication is most likely to contain the answer. Confirm the supporting information after each question and note the reference used.
-
-Study across the full range of commercial construction subjects rather than concentrating only on familiar trades. Balanced preparation can help candidates identify questions involving project administration, safety standards, structural systems, accessibility requirements, stormwater controls, and building services.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports commercial contractor candidates through organized study guidance, trade-focused review, highlighted and tabbed rental references, practice-oriented preparation, and a clear course structure.
-
-The trade course helps candidates review the major commercial building subjects represented by the examination library. The prepared books support reference navigation by making important chapters and topics easier to identify during lessons and practice sessions.
-
-Practice-oriented preparation helps candidates recognize weaker areas before test day. Students can adjust their study schedule, revisit difficult references, and spend additional time on unfamiliar construction subjects while reinforcing stronger areas.
-
-The six-month access period allows candidates to create a consistent study routine and gradually improve technical vocabulary, reference selection, navigation speed, and confidence with open-book testing.
-
-Pass Your NASCLA Exam Prep does not guarantee a passing score, examination waiver, application approval, classification approval, or California contractor license. The package provides organized references, guided trade review, and practical preparation support for candidates working toward their commercial contractor goals.
 
 ## What is included in this rental package?
 

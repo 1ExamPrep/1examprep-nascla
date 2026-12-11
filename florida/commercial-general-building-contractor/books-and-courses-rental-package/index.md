@@ -49,65 +49,6 @@ The package price is **$3,156**. A **$1,000 refundable rental-book deposit** is 
 - **Total Initial Payment:** $4,156.
 - **Order Processing:** Please allow an additional 15 business days for highlighted and tabbed book package orders.
 
-## Exam Details
-
-This package supports preparation for the Florida Business and Finance examination and the NASCLA Accredited Examination for Commercial General Building Contractors. Florida contractor licensing is regulated by the Construction Industry Licensing Board within the Department of Business and Professional Regulation.
-
-The NASCLA examination is a standardized trade examination accepted by participating licensing agencies. Florida accepts the NASCLA Commercial General Building Contractor examination through its certification-by-endorsement pathway for qualifying applicants seeking certification as a general, building, or residential contractor.
-
-An applicant using the NASCLA endorsement pathway must also pass the Florida Business and Finance examination and attest to having passed an examination covering the Florida Building Code. Passing NASCLA by itself does not create a Florida contractor license or replace the additional requirements imposed by the Construction Industry Licensing Board.
-
-The NASCLA examination addresses the trade portion of commercial general building knowledge. The included reference set covers project management, jobsite management, general construction requirements, site work, concrete, masonry, metals, wood construction, thermal and moisture protection, roofing, openings, finishes, accessibility, mechanical systems, electrical systems, safety, procurement, and contracting.
-
-The Florida Business and Finance examination focuses on the business side of operating a contracting company. Preparation may involve business organization, financial management, accounting, contracts, estimating, payroll, taxes, insurance, workers’ compensation, project administration, lien responsibilities, and other contractor business subjects.
-
-Florida candidates pursuing the regular certified general contractor examination route generally complete the Business and Finance, Contract Administration, and Project Management examination parts. Candidates using NASCLA for endorsement follow the requirements established for that application pathway rather than assuming that a NASCLA result automatically replaces every Florida examination component.
-
-## Open Book Test
-
-The Florida construction licensing examinations and the NASCLA Accredited Examination for Commercial General Building Contractors use approved reference materials. Candidates are responsible for bringing permitted books and following the current rules for references, tabs, highlighting, bindings, markings, and supplemental materials.
-
-Open-book testing does not remove the need to understand the material. The combined Florida and NASCLA library contains thousands of pages. Candidates cannot depend on reading full chapters during an examination. They need to identify the subject, choose the right book, locate the supporting section, and interpret the information efficiently.
-
-The highlighted and tabbed rental books are prepared to support reference navigation. Tabs can make major chapters, construction divisions, business subjects, and code sections easier to find. Highlighting can draw attention to selected definitions, procedures, formulas, tables, requirements, and technical concepts.
-
-Candidates should work with the books throughout the six-month course-access period. When completing practice questions, locate the supporting information in the applicable reference and review the surrounding section. This approach builds subject knowledge while helping candidates remember where information is located.
-
-Testing policies may restrict loose paper, removable notes, handwritten inserts, temporary tabs, or other materials. Candidates should review the current examination instructions before test day and inspect every reference to confirm that it complies with the applicable testing rules.
-
-## Licensing Steps
-
-1. **Choose the appropriate Florida contractor license type.** Determine whether certified general contractor licensure or another contractor category matches the work you intend to perform.
-2. **Choose the applicable licensing pathway.** Review the regular examination pathway and the certification-by-endorsement pathway to determine which process applies to your qualifications.
-3. **Review the NASCLA endorsement requirements.** Applicants relying on NASCLA must satisfy Florida’s conditions for using that examination through endorsement.
-4. **Prepare for the Florida Business and Finance examination.** Study contractor accounting, finance, contracts, taxes, insurance, project administration, employment responsibilities, and business operations.
-5. **Apply for the NASCLA examination.** Complete the NASCLA application and receive authorization before scheduling the commercial general building examination.
-6. **Study the approved trade references.** Use the highlighted and tabbed rental books with the trade course to review the major commercial building subjects.
-7. **Pass the required examinations.** Complete the NASCLA examination, Florida Business and Finance examination, and any additional examination requirement connected with the selected licensing pathway.
-8. **Meet the Florida Building Code condition.** Applicants using NASCLA through endorsement must satisfy Florida’s requirement concerning an examination that covers the Florida Building Code.
-9. **Document experience and education.** Prepare records showing the experience or approved combination of education and experience required for certified contractor licensure.
-10. **Complete the background requirements.** Submit fingerprints and other background information required for the contractor application.
-11. **Demonstrate financial responsibility.** Provide the credit, financial, and supporting information required for the application.
-12. **Obtain required insurance.** Arrange workers’ compensation coverage or an applicable exemption and obtain the required liability and property-damage insurance.
-13. **Submit the Florida license application.** File the correct application with the required examination, business, experience, background, financial, and insurance documentation.
-14. **Receive approval before contracting.** Do not offer or perform work requiring Florida certification until the license has been approved and issued.
-
-## State Requirements
-
-The Florida Construction Industry Licensing Board regulates certified and registered construction contractors. A certified contractor may work throughout Florida within the scope of the approved license, while a registered contractor operates within the local jurisdictions recognized by the registration.
-
-A certified general contractor license permits work within the scope established by Florida law and Board rules. Applicants should select the correct license category based on the construction services they intend to offer.
-
-Florida’s NASCLA pathway is an endorsement process rather than an automatic trade-exam substitution for every applicant. Applicants seeking endorsement with a NASCLA result must satisfy Florida’s conditions, including passing the Florida Business and Finance examination and meeting the Florida Building Code examination requirement.
-
-Applicants for certified contractor licensure are generally required to demonstrate four years of qualifying experience or an accepted combination of education and experience. The application must document the type, duration, and level of construction responsibility required for the selected license.
-
-Applicants must also satisfy background-screening, financial-responsibility, insurance, and application requirements. The Board reviews the complete application before issuing a license. Passing examinations alone does not guarantee approval.
-
-A licensed contractor may qualify a business organization when the applicable qualifying-agent requirements are satisfied. The contractor and business remain responsible for compliance with Florida licensing laws, permits, building codes, supervision requirements, and financial obligations.
-
-Local governments may impose business-tax, permit, zoning, inspection, and registration requirements. State certification does not replace permits or approvals required for an individual project.
-
 ## Reference Books
 
 - **Included Rental Book: Florida Business and Finance Book Set**
@@ -160,30 +101,6 @@ Explains construction stormwater planning, erosion control, pollution prevention
 Covers materials, installation, application, performance, and drainage practices for exterior insulation and finish systems.
 - **Included Rental Book: Mechanical and Electrical Systems for Construction Managers, 4th Edition, 2023**
 Introduces mechanical, electrical, plumbing, fire-protection, controls, and building-service systems for construction managers.
-
-## Test Information and Study Materials
-
-Separate your preparation into Florida Business and Finance study and NASCLA trade study. For the Florida examination, focus on accounting, financial management, contracts, estimating, payroll, taxes, insurance, workers’ compensation, project administration, business organization, and contractor responsibilities.
-
-For NASCLA preparation, organize the references by construction discipline. Before opening a book, identify which publication is most likely to contain the answer. This habit reduces unnecessary searching and creates a more consistent open-book testing strategy.
-
-Use the rental books while completing the courses. When a topic is introduced, locate the related chapter, code provision, table, formula, or illustration. Review the surrounding material so the subject is understood in context.
-
-Complete timed practice sessions with the books open. Confirm each answer in the appropriate reference and track the subjects that require additional review. Practice selecting the right book quickly rather than searching several unrelated references.
-
-Study across the full range of commercial construction subjects, including project management, jobsite operations, concrete, masonry, steel systems, wood framing, roofing, accessibility, excavation, safety, building codes, mechanical systems, electrical systems, stormwater controls, procurement, and contracting.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports Florida contractor candidates with organized study guidance, highlighted and tabbed rental references, business-focused review, trade preparation, and a practical structure for open-book study.
-
-The Florida Business and Finance course helps candidates review contractor accounting, financial responsibilities, contracts, insurance, taxes, payroll, and project administration. The NASCLA trade course provides structured preparation across the major commercial construction subjects represented by the reference library.
-
-The highlighted and tabbed books help turn a large collection of technical publications into a more manageable study system. Candidates can use the prepared references during lessons, independent review, and timed practice to become familiar with each book’s organization.
-
-Practice-oriented preparation can reveal weaker areas before test day. Candidates can adjust their study schedule, revisit difficult references, and spend additional time on unfamiliar business or construction topics.
-
-Pass Your NASCLA Exam Prep does not guarantee a passing score, endorsement approval, application approval, or contractor license. The package provides organized references, structured courses, reference-navigation practice, and focused study support to help candidates approach their Florida licensing goals with greater confidence.
 
 ## What is included in this rental package?
 

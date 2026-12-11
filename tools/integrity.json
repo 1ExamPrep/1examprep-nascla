@@ -1,0 +1,27 @@
+{
+ "_comment": "Settings for tools/site_integrity.py, which build.py runs after every build. See the docstring at the top of that file.",
+ "siteUrl": "https://passyournasclaexam.com",
+ "brand": "Pass Your NASCLA Exam Prep",
+ "owner": "1 Exam Prep",
+ "ownerUrl": "https://1examprep.com",
+ "phone": "(877) 519-2118",
+ "phoneTel": "+18775192118",
+ "email": "sales@1examprep.com",
+ "tradeLabel": "NASCLA commercial, electrical and business and law exams",
+ "scope": "Pass Your NASCLA Exam covers the NASCLA Commercial General Building, electrical and business and law exams in every state that accepts them, with the study packages that match each one.",
+ "quiz": "contractor",
+ "calculators": false,
+ "hub_up": 1,
+ "strip_product_sections": [
+  "^(exam details|open book test|licensing steps|state requirements|test information and study materials)(:? more detail.*| \\(continued\\))?$",
+  "^more on (test information|how ).*$",
+  "^how .* helps you reach your goal.*$",
+  "^how does the .* exam work\\?$",
+  "^which .* exam is it for\\?$",
+  "^how does it fit the .* exam\\?$"
+ ],
+ "strip_product_faq": [
+  "^which exam is the .* for\\?$"
+ ],
+ "page_rules": []
+}

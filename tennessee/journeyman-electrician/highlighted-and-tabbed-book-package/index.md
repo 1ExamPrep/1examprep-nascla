@@ -37,84 +37,6 @@ This package includes the **2023 National Electrical Code**, Code of Federal Reg
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
 
-## Exam Details
-
-The NASCLA Accredited Examination for Journeyman Electricians is designed around the knowledge and skills associated with journeyman-level electrical installation, maintenance, troubleshooting, and repair work. NASCLA's electrical examination program was developed using occupational analysis and input from electrical subject matter experts.
-
-The examination covers a broad range of electrical subjects rather than testing only National Electrical Code memorization. Candidates should be prepared to use code knowledge together with theory, calculations, troubleshooting skills, safety principles, plan interpretation, and practical trade understanding.
-
-Major areas associated with NASCLA Journeyman Electrician preparation include:
-
-- Interpreting Plans and Specifications
-- Basic Electrical Safety
-- Electrical Theory and Principles
-- Testing and Troubleshooting
-- General Code Requirements
-- Wiring and Protection
-- Wiring Methods and Materials
-- Equipment for General Use
-- Special Occupancies and Special Equipment
-- Special Conditions and Communication Systems
-
-National Electrical Code preparation should include branch circuits, feeders, services, conductor sizing, overcurrent protection, grounding and bonding, raceways, boxes, cables, motors, equipment, special occupancies, and communication systems. Candidates should also understand how general NEC requirements interact with more specific rules for particular equipment and installation conditions.
-
-Electrical theory remains an important part of journeyman-level preparation. Candidates should review voltage, current, resistance, power, series and parallel circuits, alternating-current principles, transformers, motors, loads, and common electrical calculations.
-
-Testing and troubleshooting preparation should include the logical use of electrical test instruments, interpretation of voltage and continuity measurements, circuit behavior, and systematic methods for identifying electrical faults. Safety preparation should include construction safety, general-industry workplace requirements, and electrical-specific safe-work practices.
-
-Passing a NASCLA examination does not by itself create a Tennessee electrical contractor license or Limited Licensed Electrician credential. Tennessee and applicable local authorities continue to determine the licensing requirements for electrical work performed within their jurisdictions.
-
-## Open Book Test
-
-The NASCLA Accredited Journeyman Electrician examination is an **open book test**. Candidates may use authorized references that comply with the examination rules in effect for their testing appointment.
-
-Open-book testing makes preparation with the actual reference library especially valuable. Candidates should develop the ability to identify the subject of a question, determine which book contains the relevant information, navigate to the proper section, and apply the rule, formula, table, or technical concept efficiently.
-
-The highlighted and tabbed preparation of this package supports that process. Highlighting identifies useful areas within the references, while permanent tabs provide convenient navigation points. Candidates should still work extensively with the books before examination day so that the tabs complement genuine familiarity with the material.
-
-The **2023 National Electrical Code** should become one of the most frequently used references during preparation. Practice using Article 100 definitions, the index, chapter organization, individual articles, tables, and cross-references. Learn to recognize whether a question requires a general rule or a more specific provision for a particular wiring method, occupancy, or piece of equipment.
-
-OSHA 29 CFR Part 1926 should be used for construction-industry safety study, while OSHA 29 CFR 1910 addresses general-industry workplace requirements. NFPA 70E provides additional guidance related specifically to electrical safety in the workplace.
-
-Ugly's Electrical References and Understanding Electrical Theory for NEC Applications support electrical calculations, formulas, conversions, and theory. NFPA 72 provides focused material for fire alarm and signaling-system topics.
-
-A productive open-book practice routine is to read a question, identify its subject before reaching for a reference, select the appropriate book, use the permanent tabs to reach the relevant section, and then confirm the answer. This helps develop a deliberate testing method instead of relying on random searches.
-
-## Licensing Steps
-
-Tennessee's electrical licensing structure includes state contractor licensing, the Limited Licensed Electrician program, and local licensing requirements. Candidates should determine which credential applies to the work they intend to perform before beginning the licensing process.
-
-1. **Identify the required Tennessee or local electrical credential.** Determine whether the work requires a Tennessee CE Electrical Contractor license, Limited Licensed Electrician credential, or another license issued by a local jurisdiction.
-2. **Review the applicable licensing requirements.** Tennessee contractor licensing and Limited Licensed Electrician licensing have separate requirements, and municipalities may maintain their own electrical licensing rules.
-3. **Prepare for the appropriate trade examination.** Study electrical code requirements, theory, calculations, safety, troubleshooting, wiring methods, equipment, and specialty systems.
-4. **Complete the applicable examination registration process.** Follow the instructions for the examination and licensing pathway being pursued.
-5. **Take the required examination.** Follow current testing rules regarding identification, authorized books, permanent tabs, calculators, and prohibited materials.
-6. **Complete the applicable licensing application.** Passing a trade examination does not replace the separate application and qualification requirements established by Tennessee or a local jurisdiction.
-7. **Obtain the applicable license or credential before performing regulated work.** Electrical contracting and limited electrical work must be performed within the scope authorized by the applicable credential.
-8. **Maintain the credential.** Follow the renewal and continuing compliance requirements associated with the specific Tennessee or local license held.
-
-## State Requirements
-
-The **Tennessee Board for Licensing Contractors** regulates contractors, Limited Licensed Electricians, Limited Licensed Plumbers, and other contractor-related programs. Tennessee's electrical licensing framework differs from states that issue one statewide Journeyman Electrician license covering all electrical work.
-
-A Tennessee contractor license is generally required before bidding, offering to perform, or contracting for a project of **$25,000 or more** when the person or business is acting as a prime contractor, qualifying subcontractor, construction manager, or consultant. Electrical subcontractors are also subject to contractor licensing requirements when the electrical portion of a qualifying project reaches the applicable state threshold.
-
-Tennessee's full electrical contractor classification is identified as **CE – Electrical Contracting**. The CE classification covers electrical work for buildings and structures and requires a trade examination. Tennessee contractor applicants are also required to complete the state's Business and Law examination.
-
-Tennessee also offers a separate **Limited Licensed Electrician, or LLE**, credential. The LLE applies to electricians performing qualifying work in municipalities that use the Tennessee Division of Fire Prevention for permits or inspections and is limited to projects costing less than $25,000.
-
-The LLE credential is not the same as a journeyman or master electrician examination. Tennessee's own licensing materials specifically distinguish the Limited Licensed Electrician examination from journeyman and master electrician credentials.
-
-Local requirements also matter. Tennessee advises electricians to check with the local government where the work will be performed to determine whether that jurisdiction accepts the state LLE credential or requires a separate local electrical license for permits and inspections.
-
-Electrical contractors should also distinguish the NASCLA Journeyman Electrician examination from Tennessee's state CE contractor trade examination. A trade-examination result does not by itself grant authority to contract for electrical work. The applicable Tennessee contractor license must be issued before performing work that requires state contractor licensure.
-
-Beginning **July 1, 2026**, Prov became the Tennessee Board for Licensing Contractors' new trade examination provider. New Tennessee Board trade-exam scheduling beginning on that date is handled through Prov. This change applies to Tennessee Board examinations and should not be confused with the separate administration of NASCLA Accredited Examinations.
-
-Tennessee's contractor examinations are open book. Contractor candidates are required to take the Business and Law examination, and trade examinations are required for specified classifications, including the full CE Electrical Contracting classification.
-
-Because Tennessee uses several regulatory pathways for electrical work, candidates should match their examination preparation to the specific credential required for the type, value, and location of the work they intend to perform.
-
 ## Reference Books
 
 The Tennessee NASCLA Journeyman Electrician - Highlighted and Tabbed Book Package includes the following references. Each book is prepared with highlighting and permanent tabs to support organized study and efficient reference navigation.
@@ -135,40 +57,6 @@ A fire alarm and signaling systems reference covering initiating devices, detect
 A technical reference focused on strengthening electrical theory and connecting fundamental electrical principles with calculations and practical National Electrical Code applications. This book is included highlighted and permanently tabbed.
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
-
-## Test Information and Study Materials
-
-A strong Tennessee NASCLA Journeyman Electrician preparation strategy combines code navigation with electrical theory, calculations, safety, troubleshooting, plans, equipment, and specialty electrical systems. Highlighted and tabbed references can make repeated study more organized by giving candidates recognizable locations for important information.
-
-Start with the **2023 National Electrical Code**. Review services, feeders, branch circuits, conductor ampacity, overcurrent protection, grounding and bonding, wiring methods, boxes, raceways, cables, motors, electrical equipment, and special installations. Use the permanent tabs as navigation aids while continuing to learn the NEC's overall structure.
-
-Electrical theory should be studied alongside code requirements. Review voltage, current, resistance, power, series and parallel circuits, alternating-current principles, transformers, motors, loads, and common electrical calculations. Understanding the relationship among these concepts helps candidates solve problems that cannot be answered through a direct code lookup.
-
-Ugly's Electrical References can support formula and calculation practice. Become comfortable recognizing what information a problem provides, identifying the quantity that must be found, and selecting the appropriate formula or conversion.
-
-Safety review should include OSHA 29 CFR Part 1926, OSHA 29 CFR 1910, and NFPA 70E. Learn the role of each reference and practice distinguishing construction safety requirements from general workplace rules and electrical-specific safe-work practices.
-
-Testing and troubleshooting should also receive regular attention. Review voltage, current, resistance, continuity, circuit operation, test instruments, and systematic fault diagnosis. Journeyman electricians must understand how electrical systems behave, not simply how they are installed.
-
-NFPA 72 supports preparation involving fire alarm and signaling systems. Candidates should become familiar with the organization of the standard and the location of information relating to initiating devices, notification functions, detection, and signaling requirements.
-
-Plans and specifications should be part of the preparation schedule as well. Practice interpreting symbols, equipment locations, circuits, and installation requirements from electrical drawings and project documentation.
-
-Use the highlighted and tabbed books while answering practice questions. Identify the topic, select the most appropriate reference, navigate to the relevant area using the tabs, locate the supporting information, and then solve or confirm the answer. This repeated process helps build both electrical knowledge and open-book reference familiarity.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical candidates prepare through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. The Tennessee NASCLA Journeyman Electrician - Highlighted and Tabbed Book Package provides an organized reference foundation for studying the broad range of subjects involved in journeyman-level electrical testing.
-
-The 2023 National Electrical Code can become the center of code-navigation practice. Highlighted material makes important provisions easier to recognize, while permanent tabs provide convenient landmarks throughout the book. Regular practice helps candidates build familiarity with articles, definitions, tables, and cross-references.
-
-Electrical theory resources strengthen understanding of circuits, calculations, equipment, and troubleshooting. OSHA materials and NFPA 70E support workplace and construction-safety review, while NFPA 72 adds dedicated material for fire alarm and signaling-system preparation.
-
-Practice-oriented preparation can help identify weaker areas before examination day. If grounding and bonding, conductor sizing, raceways, motors, calculations, safety, troubleshooting, or fire alarm topics remain challenging, candidates can return directly to the corresponding highlighted and tabbed reference for focused study.
-
-Highlighted and tabbed references work best when combined with repeated practice. Candidates can solve questions, navigate to supporting provisions, compare related code sections, and build associations between technical subjects and locations within the books.
-
-Pass Your NASCLA Exam Prep supports students through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation when applicable, and confidence-building study structure. The goal is to help candidates strengthen electrical knowledge, become more comfortable with their reference library, and develop a repeatable approach to Tennessee NASCLA Journeyman Electrician exam preparation.
 
 ## Is the NASCLA Journeyman Electrician examination open book?
 

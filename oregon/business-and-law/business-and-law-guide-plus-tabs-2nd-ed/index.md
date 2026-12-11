@@ -81,137 +81,6 @@ The NASCLA Oregon 2nd Edition brings these subjects together in a structured ref
 
 The bundle is useful for candidates who prefer a clearly organized physical reference and want to practice navigating the manual before examination day.
 
-## Exam Details
-
-The **Oregon Construction Contractors Board** oversees contractor licensing for construction businesses covered by Oregon law. The Board's examination evaluates knowledge of construction business practices and state contractor requirements.
-
-The examination is administered by PSI Services. The NASCLA Oregon Construction Contractors 2nd Edition is the authorized reference manual for this open-book examination.
-
-**Oregon CCB Examination Information:**
-
-- **Examination:** Oregon Construction Contractors Examination
-- **Licensing Authority:** Oregon Construction Contractors Board
-- **Testing Provider:** PSI Services
-- **Examination Format:** Open book
-- **Scored Questions:** 80 multiple-choice questions
-- **Time Allowed for Scored Questions:** 3 hours
-- **Passing Score:** 70%, or 56 correct answers
-- **Approved Reference:** NASCLA Contractors Guide to Business, Law and Project Management, Oregon Construction Contractors, 2nd Edition
-- **Standard Pre-License Education Requirement:** 16 hours through an approved provider
-
-The examination covers contractor law, regulations, and construction business practices. The subjects reflect the responsibilities involved in managing construction projects and operating a licensed business.
-
-**Important Examination Topics:**
-
-- Oregon construction contractor laws and regulations
-- Business structures and organization
-- Hiring and managing employees
-- Subcontractor relationships
-- Construction contracts and documentation
-- Oregon construction lien law
-- Bidding and estimating
-- Scheduling and project management
-- Building code responsibilities
-- Jobsite safety and environmental considerations
-- Building exterior shell concepts
-- Financial management and tax fundamentals
-
-Becoming familiar with these subjects and the chapters where they appear supports both examination preparation and everyday construction business management.
-
-## Open Book Test
-
-The **Oregon Construction Contractors Board examination is an open-book test**. Candidates are permitted to consult the approved Oregon NASCLA 2nd Edition manual during the examination.
-
-The open-book format does not eliminate the need for thorough preparation. Candidates must recognize important terms, understand contractor responsibilities, and locate relevant information efficiently.
-
-The matching chapter tabs included in this bundle provide a convenient way to practice navigating the manual during preparation.
-
-**Oregon Open-Book Reference Rules:**
-
-- Candidates must bring their own approved reference manual.
-- The NASCLA Oregon Construction Contractors 2nd Edition is the designated examination reference.
-- The manual may be highlighted or underlined before the examination.
-- The manual may be tabbed or indexed before the examination.
-- Handwritten notes may be made inside the approved manual before examination day.
-- Writing, highlighting, underlining, or adding indexing during the examination is prohibited.
-- Additional loose papers are not allowed with the approved reference.
-- Reference materials must comply with examination-center inspection requirements.
-
-**IMPORTANT: TESTING FACILITY PROCTOR AND TAB ACCEPTANCEPlease note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.**
-
-Apply the included tabs at least one day before testing and check that each tab is securely attached to the appropriate chapter page.
-
-Oregon permits advance tabbing of the authorized manual, but the testing facility proctor makes the final determination concerning the condition and acceptance of examination materials.
-
-The included tab sheet is an organizing accessory. It does not replace the need to understand the manual and practice finding answers within the allowed testing time.
-
-## Licensing Steps
-
-Obtaining an Oregon Construction Contractors Board license involves completing applicable education, examination, business registration, bonding, insurance, and application requirements.
-
-**Step 1: Identify a Responsible Managing Individual**
-
-Select the owner or employee who will serve as the business's Responsible Managing Individual (RMI). This individual is responsible for managing or supervising construction activities.
-
-**Step 2: Complete Required Pre-License Education**
-
-The standard licensing pathway requires the RMI to complete 16 hours of approved pre-license education.
-
-**Step 3: Study the Oregon NASCLA Manual**
-
-Review the Oregon 2nd Edition and use the matching chapter tabs to organize your study of business planning, contractor laws, contracts, estimating, and project management.
-
-**Step 4: Pass the Contractor Examination**
-
-Follow the examination scheduling instructions and complete the Oregon CCB examination through PSI.
-
-**Step 5: Select the Appropriate Contractor Endorsement**
-
-Determine which residential, commercial, or other applicable endorsement corresponds to the construction activities the business intends to perform.
-
-**Step 6: Complete Business Registration**
-
-Register the business with the Oregon Secretary of State when required for its organizational structure or business name.
-
-**Step 7: Obtain Bonding and Insurance**
-
-Secure the required CCB surety bond, general liability insurance, and applicable workers' compensation coverage.
-
-**Step 8: Submit the License Application**
-
-Provide the required application materials, examination results, bond, insurance documentation, and other supporting records to the CCB.
-
-**Step 9: Receive License Approval**
-
-Complete the licensing process before performing construction work that requires a CCB contractor license.
-
-Oregon applicants must submit their license application within two years after passing the examination.
-
-## State Requirements
-
-The **Oregon Construction Contractors Board** regulates many types of construction and repair work performed for compensation throughout the state.
-
-Contractors working in fields such as residential construction, commercial construction, roofing, siding, painting, flooring, carpentry, and concrete work commonly fall within CCB licensing requirements.
-
-**Important Oregon Contractor Licensing Responsibilities:**
-
-- **Responsible Managing Individual:** Designate an eligible owner or employee responsible for managing or supervising construction activities.
-- **Pre-License Education:** Complete the applicable approved education requirement.
-- **Contractor Examination:** Pass the required Oregon CCB examination.
-- **Appropriate Endorsement:** Select the authorization corresponding to the business's intended work.
-- **Business Registration:** Meet applicable Oregon business registration requirements.
-- **Surety Bond:** Maintain the bond required for the selected endorsement.
-- **General Liability Insurance:** Maintain the applicable insurance coverage.
-- **Workers' Compensation:** Provide coverage when required.
-- **Licensing Application:** Submit the required forms and supporting documentation.
-- **Professional Compliance:** Follow Oregon contractor laws and CCB regulations.
-
-Requirements vary according to the business structure, endorsement, employment arrangements, and type of construction work performed.
-
-Certain specialized construction activities may also require credentials issued by other Oregon authorities.
-
-The NASCLA Oregon 2nd Edition helps candidates develop familiarity with the business and legal concepts underlying these responsibilities.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Oregon Construction Contractors, 2nd EditionIncluded Book:** The Oregon-specific NASCLA reference manual supplied with this bundle. It covers contractor laws, business planning, licensing, insurance, contracts, estimating, scheduling, project management, safety, financial administration, taxation, and lien laws. ISBN-13: 978-1-948558-02-0.
@@ -219,34 +88,6 @@ The NASCLA Oregon 2nd Edition helps candidates develop familiarity with the busi
 **Included Accessory:** Matching pre-printed NASCLA Oregon 2nd Edition permanent quick-reference chapter tabs.
 
 This bundle contains the NASCLA reference manual and matching tabs. Oregon's required pre-license education course is not included.
-
-## Test Information and Study Materials
-
-The NASCLA Oregon Construction Contractors 2nd Edition is organized into three major parts, giving candidates a practical framework for reviewing contractor business responsibilities.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces the fundamentals of establishing and organizing a construction business.
-
-Topics include creating a business plan, choosing a business structure, understanding licensing and insurance requirements, and developing management and marketing skills.
-
-This section helps candidates understand important decisions involved in starting professional construction operations.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on managing daily construction business activities and projects.
-
-Topics include estimating, contract management, project scheduling, construction administration, workplace safety, environmental responsibilities, and relationships with employees, subcontractors, and customers.
-
-These subjects support an understanding of how construction projects are planned, coordinated, and supervised.
-
-**Part 3: Business Administration**
-
-The final section covers financial management, taxation fundamentals, and lien laws.
-
-These subjects introduce essential administrative responsibilities associated with managing financial records and understanding legal obligations.
-
-The manual's organization supports chapter-based study and provides convenient opportunities to practice reference navigation with the included tabs.
 
 ## How to Use the Included NASCLA Chapter Tabs
 
@@ -304,18 +145,6 @@ Practice finding supporting information without spending excessive time searchin
 Divide preparation into manageable sessions and return to difficult subjects regularly.
 
 A structured study approach helps build familiarity with the manual and supports greater confidence in recognizing and locating important information.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that preparing for an Oregon contractor license involves more than technical construction knowledge. Candidates also need a clear understanding of business planning, state regulations, contracts, estimating, financial administration, and project management.
-
-The Oregon NASCLA Contractor's Guide to Business, Law and Project Management, Oregon Construction Contractors, 2nd Edition + Tabs Bundle supports these goals by combining an authorized examination reference with convenient navigation accessories.
-
-The included chapter tabs help you organize the manual and practice locating important information throughout your preparation.
-
-Pass Your NASCLA Exam Prep emphasizes structured study guidance, trade-focused review, practice-oriented preparation, effective reference navigation, and confidence-building study habits.
-
-Our goal is to help candidates develop productive study routines, strengthen their understanding of essential concepts, and approach the Oregon CCB examination with greater confidence.
 
 ## Frequently asked questions
 

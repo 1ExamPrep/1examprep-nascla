@@ -55,80 +55,6 @@ All books are highlighted and tabbed for exam preparation. Please allow up to 15
 - **Refundable Book Deposit:** $1,000.
 - **Total Initial Payment:** $4,694.
 
-## Exam Details
-
-The Mississippi State Board of Contractors requires applicants to complete the **Mississippi Law and Business Management examination**. A trade examination may also be required depending on the classification requested. For applicable commercial general building licensing, Mississippi accepts the NASCLA Accredited Examination for Commercial General Building Contractors.
-
-The NASCLA Commercial General Building Contractor examination contains **115 questions** and provides **330 minutes, or 5 hours and 30 minutes**, for completion. Candidates must achieve the required NASCLA passing score for the trade examination.
-
-The NASCLA exam covers major areas of commercial construction, including:
-
-- Planning and estimating
-- Project and financial management
-- Procurement and contracting
-- Construction safety
-- Site construction
-- Concrete construction
-- Masonry
-- Metals
-- Wood foundations and framing
-- Thermal and moisture protection
-- Doors, windows, and glazing
-- Finishes
-- Mechanical and plumbing systems
-- Electrical systems
-
-The Mississippi Law and Business Management examination is separate from the NASCLA trade examination. The Mississippi examination contains **50 questions**, requires a **70% passing score**, and provides **2 hours** for completion.
-
-Mississippi Law and Business Management topics include licensing, estimating and bidding, lien law, financial management, tax laws, labor laws, project management, contracts, business organization, risk management, environmental requirements, and safety.
-
-Candidates preparing for both exams should maintain separate study plans. The NASCLA examination focuses heavily on commercial construction and technical reference material, while the Mississippi Law and Business Management examination concentrates on business operations, state requirements, contracts, financial responsibilities, and contractor law.
-
-## Open Book Test
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is an **open book test**. Mississippi's Law and Business Management examination is also an **open book test** using the approved Mississippi contractor reference.
-
-The Mississippi Law and Business Management examination uses the **NASCLA Contractors Guide to Business, Law and Project Management, Mississippi, 6th Edition**. This publication covers contractor business planning, licensing, insurance, estimating, contracts, project management, financial management, taxation, lien law, safety, and related Mississippi-specific information.
-
-Open-book testing rewards candidates who understand both the material and the organization of their references. Candidates should not expect to search through an entire book for every question. Instead, practice should focus on identifying the topic, selecting the correct reference, and quickly locating the applicable chapter, table, regulation, or technical requirement.
-
-All books included with The 1 Package are highlighted and tabbed for exam preparation. Candidates should repeatedly use the prepared books during their study period so that reference navigation becomes familiar before examination day.
-
-Permanent reference tabs can help candidates locate important sections more efficiently when they comply with testing-center rules. Candidates should use the books during practice questions and timed review rather than waiting until exam day to become familiar with the reference organization.
-
-## Licensing Steps
-
-The Mississippi State Board of Contractors administers commercial contractor licensing in Mississippi. Candidates must complete the applicable licensing process before receiving a commercial contractor license.
-
-1. **Choose the appropriate Mississippi classification.** Applicants should identify the major or specialty classification that corresponds with the work the business intends to perform.
-2. **Establish the business entity.** Applicants operating through an LLC, corporation, or LLP must maintain the applicable good-standing status with the Mississippi Secretary of State.
-3. **Complete the Mississippi commercial contractor application.** The application must include the requested classification, company information, qualifying-party information, and supporting documentation.
-4. **Identify the qualifying party.** The qualifying party is the individual associated with the license who satisfies the applicable examination requirements.
-5. **Submit the application before scheduling examinations.** Mississippi requires applicants to submit the contractor license application first. MSBOC reviews the application and determines testing eligibility before PSI scheduling.
-6. **Pass Mississippi Law and Business Management.** This examination is mandatory for Mississippi commercial contractor applicants.
-7. **Complete the applicable trade examination.** Candidates pursuing an applicable general building classification may use the NASCLA Commercial General Building Contractor examination to satisfy the accepted trade requirement.
-8. **Provide required financial documentation.** Mississippi commercial contractor applicants must submit a reviewed or audited financial statement prepared by a certified public accountant.
-9. **Provide required insurance and tax documentation.** Applicants must satisfy MSBOC's general liability, workers' compensation when applicable, tax identification, and supporting-document requirements.
-10. **Complete Board review.** MSBOC issues the contractor license after the application, examinations, financial documentation, insurance, and other requirements have been completed.
-
-The Application Service included with The 1 Package provides support with organizing the Mississippi contractor licensing process while candidates continue preparing for the required examinations.
-
-## State Requirements
-
-Mississippi commercial contractor applicants must satisfy financial, insurance, testing, business-registration, and application requirements administered by the Mississippi State Board of Contractors.
-
-Applicants requesting a **major classification** must demonstrate a minimum net worth of **$50,000**. Applicants requesting other classifications must demonstrate the applicable financial qualification established by MSBOC. The financial statement must be reviewed or audited by a certified public accountant and completed within the required period. A compilation is not accepted for this requirement.
-
-Commercial applicants must provide proof of current general liability insurance showing at least **$300,000 per occurrence and $600,000 aggregate**. The insured name on the policy documentation must correspond with the name under which the contractor license is requested.
-
-Workers' compensation insurance documentation is required when applicable. Mississippi's commercial contractor application currently identifies this requirement for applicants with five or more employees.
-
-Corporations, LLCs, and LLPs must provide proof that the business is in good standing with the Mississippi Secretary of State. Applicants must also provide applicable Mississippi tax identification information or a Federal Tax ID number as required by the application.
-
-MSBOC requires the Mississippi Law and Business Management examination for all commercial contractor applicants. A trade examination is required when applicable to the requested classification unless an accepted waiver or reciprocity provision applies.
-
-The Business Formation, EIN Filing, and Contractor Compliance Guidance included in The 1 Package support candidates with the business side of the licensing process while the course and reference library address examination preparation.
-
 ## Reference Books
 
 - **Included Book:** NASCLA Contractors Guide to Business, Law and Project Management, Mississippi, 6th Edition
@@ -189,26 +115,6 @@ The NASCLA Commercial General Building Contractor examination is open book and u
 All books provided through The 1 Package are highlighted and tabbed for exam preparation. Candidates should repeatedly practice with the books before testing so that chapters, indexes, tables, technical standards, and key subject areas become familiar.
 
 The Mississippi-specific 6th Edition should be used for Mississippi Business and Law study, while the commercial construction references support the NASCLA trade examination. Keeping the two examination libraries organized can help candidates maintain a clearer preparation strategy.
-
-## Test Information and Study Materials
-
-A strong Mississippi NASCLA study plan should combine technical construction review with state-specific Business and Law preparation. Candidates should divide their preparation according to the examination they are studying for and connect each topic with the most useful reference.
-
-For the NASCLA exam, building-code preparation should include regular navigation through the 2021 International Building Code. OSHA preparation should include familiarity with 29 CFR Part 1926. Concrete study should incorporate both practical concrete construction and technical ACI requirements, while separate references support masonry, steel construction, roofing, excavation, accessibility, post-tensioning, and mechanical or electrical systems.
-
-The Mississippi Law and Business Management examination should receive focused review of licensing, estimating, financial management, taxation, labor, contracts, lien law, project management, business organization, risk management, environmental topics, and safety.
-
-The included **1 year of course access** provides time for organized study guidance, trade-focused review, practice-oriented preparation, and reference-navigation exercises. Candidates can build a consistent study routine rather than attempting to review the entire library immediately before examination day.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps Mississippi contractor candidates combine exam preparation, licensing support, reference navigation, and business setup within one organized package. The 1 Package is designed to support both the technical side of becoming a contractor and the practical business steps involved in establishing the company.
-
-The highlighted and tabbed references support faster navigation practice, while the course provides organized study guidance, trade-focused review, practice-oriented preparation, and confidence-building study structure. With **1 year of course access**, candidates have time to work through NASCLA construction subjects and Mississippi Business and Law topics at a manageable pace.
-
-Application Service supports the Mississippi licensing workflow, while Business Formation assistance helps establish an LLC or corporation for the contracting company. EIN Filing with the IRS helps the business obtain the federal tax identification number used for business banking, tax administration, hiring employees, and professional operations.
-
-Contractor Compliance Guidance adds support for understanding requirements associated with operating as a Mississippi contractor. Together, these services provide a more complete pathway than exam preparation alone.
 
 ## Does Mississippi accept the NASCLA Commercial General Building Contractor examination?
 

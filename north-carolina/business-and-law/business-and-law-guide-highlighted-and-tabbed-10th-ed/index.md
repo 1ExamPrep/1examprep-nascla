@@ -75,124 +75,6 @@ The highlighted information supports focused reading, while the chapter tabs pro
 
 These features are particularly valuable when preparing for examinations that allow approved reference materials.
 
-## Exam Details
-
-The **North Carolina Licensing Board for General Contractors** regulates general contractor licensing within the state. PSI Services administers the applicable licensing examinations.
-
-The North Carolina Business and Law examination evaluates knowledge of licensing responsibilities, liens and bonds, utility notification requirements, sedimentation control, and subcontractor payment obligations.
-
-**North Carolina Business and Law Examination Information:**
-
-- **Examination Name:** North Carolina Business and Law
-- **Licensing Authority:** North Carolina Licensing Board for General Contractors
-- **Testing Provider:** PSI Services
-- **Number of Questions:** 40
-- **Time Allowed:** 90 minutes
-- **Passing Score:** 70%
-- **Examination Format:** Open book
-- **Approved NASCLA Reference:** Contractors Guide to Business, Law and Project Management, North Carolina General Contractors Edition, 10th Edition
-
-**Business and Law Examination Content:**
-
-- Licensing: 21 questions
-- Liens and Bonds: 8 questions
-- One Call: 5 questions
-- Erosion and Sedimentation Control: 3 questions
-- Subcontractor Payment Requirements: 3 questions
-
-The examination emphasizes North Carolina contractor licensing laws and regulations. Understanding these subjects is important for candidates preparing to satisfy the state's business and law requirements.
-
-Technical general contractor examinations cover additional construction subjects, and their content outlines and time limits vary by classification.
-
-The NASCLA North Carolina 10th Edition supports business and law preparation, but technical examination candidates may also need specialized construction references.
-
-## Open Book Test
-
-The **North Carolina Business and Law examination is an open-book test**. Candidates may consult designated reference publications during the examination according to PSI requirements.
-
-The NASCLA Contractors Guide to Business, Law and Project Management, North Carolina General Contractors Edition, 10th Edition, is an approved examination reference.
-
-Open-book testing still requires preparation. Candidates must understand the subjects, recognize important terminology, and locate relevant passages efficiently.
-
-The professionally highlighted and tabbed NASCLA guide helps candidates practice these skills before examination day.
-
-**Important Examination Reference Guidelines:**
-
-- Only designated reference publications may be used during the examination.
-- Approved references may be highlighted and underlined according to PSI requirements.
-- Permanent indexing tabs must comply with the examination's reference rules.
-- Temporary tabs and removable sticky notes are not permitted.
-- Unauthorized handwritten notes and loose papers are prohibited.
-- Reference materials must comply with the testing provider's marking and indexing requirements.
-- Testing personnel determine whether the materials and tabs are acceptable.
-
-**IMPORTANT: TESTING FACILITY TAB ACCEPTANCE**
-
-Please note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-North Carolina Business and Law preparation also involves state-specific regulatory materials covering excavation safety, sedimentation control, and contractor licensing responsibilities.
-
-Using the highlighted and tabbed NASCLA guide during regular study sessions helps candidates build familiarity with the publication and practice locating important information.
-
-## Licensing Steps
-
-North Carolina general contractor licensing is administered through the North Carolina Licensing Board for General Contractors.
-
-Applicants must satisfy the requirements associated with their requested classification and license limitation.
-
-**Step 1: Identify Your Contractor Classification**
-
-Determine the classification appropriate for the construction services your business intends to perform. North Carolina recognizes building, residential, highway, public utilities, and specialty classifications.
-
-**Step 2: Review Licensing Qualifications**
-
-Review the Board's application requirements, financial qualifications, examination obligations, and responsibilities associated with your requested license limitation.
-
-**Step 3: Prepare Your Licensing Application**
-
-Complete the appropriate application and gather the supporting documentation required by the Board.
-
-**Step 4: Complete Examination Authorization**
-
-Follow the Board's procedures for establishing examination eligibility and scheduling through the designated testing provider.
-
-**Step 5: Study the Approved Reference Materials**
-
-Use the NASCLA North Carolina 10th Edition to review business and law subjects. Practice navigating with the installed tabs and review the highlighted passages.
-
-**Step 6: Complete the Required Examination**
-
-Attend the applicable PSI examination with the required identification and permitted reference materials.
-
-**Step 7: Complete Licensing Approval**
-
-After satisfying examination requirements, complete any remaining documentation and approval procedures established by the North Carolina Licensing Board for General Contractors.
-
-Passing an examination is one component of contractor licensing. Applicants must also satisfy the Board's applicable requirements before receiving a license.
-
-## State Requirements
-
-The **North Carolina Licensing Board for General Contractors** regulates covered general contracting activities and establishes requirements for professional licensure.
-
-North Carolina general contractor licenses are issued under classifications and limitations that determine the scope and size of work a contractor may perform.
-
-**Important North Carolina General Contractor Requirements:**
-
-- **Contractor Classification:** Select the classification corresponding to the construction services performed.
-- **License Limitation:** Qualify for the limitation appropriate for the business's intended projects.
-- **License Application:** Submit the required application and supporting records.
-- **Financial Qualifications:** Meet the financial requirements associated with the requested limitation.
-- **Examination Requirements:** Complete the required examination or another qualification route recognized by the Board.
-- **Business Administration:** Maintain appropriate organizational records and professional documentation.
-- **Contract Responsibilities:** Understand contractual duties and construction business obligations.
-- **Regulatory Compliance:** Follow North Carolina contracting laws, Board rules, and related construction regulations.
-
-Business and law examination subjects include licensing, liens and bonds, subcontractor payment responsibilities, utility notification, and erosion and sedimentation control.
-
-The NASCLA North Carolina 10th Edition introduces important construction business principles, while state-specific laws and regulatory publications address additional legal requirements.
-
-Understanding these responsibilities helps contractors develop a stronger foundation for managing construction projects professionally.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, North Carolina General Contractors Edition, 10th EditionIncluded Book:** The professionally highlighted and tabbed NASCLA reference supplied with this product. It covers business planning, licensing, insurance, estimating, construction contracts, scheduling, project management, workplace safety, environmental responsibilities, financial administration, taxation fundamentals, and lien laws. ISBN: 978-1-948558-38-9.
@@ -206,34 +88,6 @@ North Carolina statutory provisions addressing sedimentation pollution control a
 **Product Inclusion:** This product includes the professionally highlighted and tabbed NASCLA Contractors Guide to Business, Law and Project Management, North Carolina General Contractors Edition, 10th Edition.
 
 The additional North Carolina references listed above are separate examination materials and are not included with this product.
-
-## Test Information and Study Materials
-
-The NASCLA North Carolina General Contractors 10th Edition is organized into three major parts covering business planning, construction operations, and administration.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces essential subjects involved in establishing and organizing a construction business.
-
-Topics include developing a business plan, selecting a business structure, understanding licensing and insurance responsibilities, and developing management and marketing skills.
-
-These subjects help readers understand important organizational decisions associated with professional contracting.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on construction business management and project administration.
-
-Topics include estimating, contract management, scheduling, project management, workplace safety, environmental responsibilities, and professional relationships with employees, subcontractors, and customers.
-
-These concepts help contractors understand how construction operations are planned, coordinated, and managed.
-
-**Part 3: Business Administration**
-
-The third section addresses financial management, taxation fundamentals, and lien laws.
-
-These subjects help readers understand important financial and administrative responsibilities involved in operating a contracting business.
-
-The guide's three-part structure provides a practical framework for reviewing construction business concepts through consistent study sessions.
 
 ## How to Study with the Highlighted & Tabbed North Carolina NASCLA Guide
 
@@ -283,22 +137,6 @@ It is especially useful for individuals who prefer a reference with important pa
 - Construction business owners reviewing administrative responsibilities
 
 The publication also serves as a professional reference for contractors seeking to strengthen their understanding of business management, contracts, estimating, and construction administration.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that contractor licensing preparation involves more than technical construction experience. Candidates must also understand business regulations, estimating, contracts, financial management, project administration, and professional responsibilities.
-
-The North Carolina General Contractors NASCLA Highlighted & Tabbed Contractor's Guide to Business, Law and Project Management, 10th Edition, supports preparation by making an established examination reference easier to review and navigate.
-
-Professionally highlighted passages help direct attention toward important concepts, while permanent chapter tabs support efficient navigation during study sessions.
-
-Pass Your NASCLA Exam Prep encourages candidates to develop organized study schedules, review trade-focused business subjects, practice locating information, and reinforce essential concepts through consistent preparation.
-
-Our approach emphasizes structured study guidance, practical review, reference-navigation skills, and confidence-building study habits.
-
-For experienced construction professionals, business and law examination subjects may differ from the technical work performed on job sites. Dedicated preparation helps connect practical experience with the administrative responsibilities of managing a contracting business.
-
-Our goal is to help candidates develop productive study habits, strengthen reference familiarity, and approach their licensing examinations with greater confidence.
 
 ## Frequently asked questions
 

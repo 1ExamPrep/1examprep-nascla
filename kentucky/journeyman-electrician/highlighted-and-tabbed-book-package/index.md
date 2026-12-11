@@ -37,78 +37,6 @@ The package includes the **2023 National Electrical Code**, Code of Federal Regu
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
 
-## Exam Details
-
-The NASCLA Accredited Examination for Journeyman Electricians is a standardized electrical trade examination developed around the knowledge and skills used by journeyman electricians. The examination program was developed using a national occupational analysis and input from electrical subject matter experts representing the work performed across multiple jurisdictions.
-
-Kentucky officially provides applicants with the option to use the NASCLA Journeyman Electrician examination for electrician licensure. Kentucky's Department of Housing, Buildings and Construction announced the NASCLA examination option in 2025, allowing candidates to choose the accepted NASCLA pathway instead of relying exclusively on Kentucky's state-specific electrical examination route.
-
-Current Kentucky electrical examinations are based on the **2023 National Electrical Code**. Kentucky began mandatory enforcement of the 2023 NEC on January 1, 2025, and after a transition period, electrical examinations moved fully to the 2023 NEC beginning January 1, 2026.
-
-Major areas represented in NASCLA Journeyman Electrician preparation include:
-
-- Interpreting Plans and Specifications
-- Basic Electrical Safety
-- Electrical Theory and Principles
-- Testing and Troubleshooting
-- General Code Requirements
-- Wiring and Protection
-- Wiring Methods and Materials
-- Equipment for General Use
-- Special Occupancies and Special Equipment
-- Special Conditions and Communication Systems
-
-These areas require candidates to combine National Electrical Code knowledge with electrical theory and practical trade understanding. Preparation should include services, feeders, branch circuits, conductor sizing, overcurrent protection, grounding and bonding, wiring methods, raceways, boxes, motors, equipment, specialty installations, safety procedures, and troubleshooting principles.
-
-Candidates using NASCLA for Kentucky licensure must provide Kentucky with a copy of their passing score sheet and submit an electronic transcript through the NASCLA National Examination Database. Passing the examination does not by itself issue a Kentucky electrician license.
-
-## Open Book Test
-
-The NASCLA Accredited Journeyman Electrician examination is an **open book test**. Authorized reference materials may be used under the testing rules established for the NASCLA examination program.
-
-Open-book testing makes reference navigation a major part of exam preparation. Candidates should practice recognizing the subject of a question, deciding which reference is most likely to contain the answer, locating the applicable code section or technical information, and applying that information efficiently.
-
-The highlighted and tabbed preparation of this package is designed to support that process. Important areas of the references are highlighted, and permanent tabs create clear navigation points throughout the books. Candidates should still spend substantial study time working directly with the references so they understand both the material and the organization of each book.
-
-The **2023 National Electrical Code** should become one of the most familiar books in the package. Practice using the NEC index, Article 100 definitions, chapters, articles, tables, and cross-references. Learn how general rules relate to more specific requirements for particular wiring methods, equipment, occupancies, and installations.
-
-Safety references should also be used regularly. OSHA 29 CFR Part 1926 addresses construction-industry safety requirements, OSHA 29 CFR 1910 covers general-industry workplace standards, and NFPA 70E focuses specifically on electrical safety in the workplace.
-
-Ugly's Electrical References and Understanding Electrical Theory for NEC Applications support theory, formulas, and calculation practice. NFPA 72 adds coverage of fire alarm and signaling-system subjects. Regular practice moving between these references can help candidates develop a more organized approach to open-book questions.
-
-## Licensing Steps
-
-Passing the NASCLA Journeyman Electrician examination is one component of becoming licensed as an electrician in Kentucky. The Kentucky Department of Housing, Buildings and Construction evaluates each applicant's qualifications before issuing the license.
-
-1. **Review Kentucky electrician qualification requirements.** Determine how your electrical work experience, apprenticeship training, education, teaching experience, or qualifying military experience applies to the licensing requirements.
-2. **Document your electrical experience.** Kentucky requires verifiable experience and supporting documentation that establishes the applicant's qualifications.
-3. **Choose the NASCLA examination pathway.** Kentucky accepts the NASCLA Journeyman Electrician examination as an approved examination option.
-4. **Prepare with the required references.** Study the 2023 NEC, electrical theory, workplace safety, troubleshooting, calculations, wiring methods, equipment, and specialty systems.
-5. **Take and pass the NASCLA examination.** Follow the examination program's current rules for application, scheduling, identification, reference materials, and testing procedures.
-6. **Submit your NASCLA results.** Provide Kentucky with a copy of the passing score sheet and submit the electronic transcript through the NASCLA National Examination Database.
-7. **Complete the Kentucky electrician application.** Submit the required application, experience verification, supporting records, and other required documentation.
-8. **Maintain the license after issuance.** Follow Kentucky's renewal and continuing-education requirements applicable to licensed electricians.
-
-## State Requirements
-
-Electrician licensing in Kentucky is administered by the **Department of Housing, Buildings and Construction**. Kentucky regulates electricians, master electricians, and electrical contractors as separate licensing categories.
-
-An applicant for a Kentucky electrician license generally must provide proof of **8,000 hours of verifiable experience in the electrical trade**. Kentucky recognizes specific education, apprenticeship, teaching, and military pathways that may substitute for portions of the required practical experience.
-
-An applicant may use qualifying apprenticeship training toward the experience requirement. Kentucky recognizes approved electrical training programs and requires documentation showing participation and completion of the applicable instructional hours.
-
-Qualifying electrical education can also reduce the practical-experience requirement. Kentucky's current application guidance recognizes qualifying electrical technology education from the Kentucky Community and Technical College System or another accredited college or university.
-
-Kentucky also recognizes qualifying teaching experience in electrical technology or a related field as a substitute for a portion of the required work experience. Applicable supervised military occupational specialty experience may also be used according to Kentucky law.
-
-Experience submitted for an electrician license must be verifiable. Kentucky may require employer documentation or other approved records demonstrating the applicant's electrical work. The Department may request additional proof when submitted experience appears incomplete or insufficient.
-
-Kentucky currently allows candidates to pass the electrician examination through an approved provider, including the accepted NASCLA option. Candidates using NASCLA must provide the required examination documentation to the Department when completing the licensing process.
-
-The 2023 National Electrical Code is currently Kentucky's adopted NEC edition. Kentucky began mandatory enforcement of the 2023 NEC on January 1, 2025, and all Kentucky electrical examinations transitioned to the 2023 NEC beginning January 1, 2026.
-
-Kentucky electrician licenses are separate from electrical contractor and master electrician licenses. Candidates planning to operate an electrical contracting business should review the additional licensing requirements associated with the appropriate contractor and master electrician credentials.
-
 ## Reference Books
 
 The Kentucky NASCLA Journeyman Electrician - Highlighted and Tabbed Book Package includes the following references. The books are prepared with highlighting and permanent tabs for organized study and efficient navigation.
@@ -129,38 +57,6 @@ A reference for fire alarm and signaling systems covering detection, initiating 
 A technical reference focused on strengthening electrical theory and connecting fundamental electrical principles with National Electrical Code applications and calculations. This book is included highlighted and permanently tabbed.
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
-
-## Test Information and Study Materials
-
-A productive Kentucky NASCLA Journeyman Electrician preparation plan should combine technical understanding with efficient reference use. Highlighted and tabbed books support this approach by making important areas easier to identify while candidates repeatedly work through exam-style material.
-
-Start with the **2023 National Electrical Code**. Practice locating requirements for branch circuits, feeders, services, grounding and bonding, conductor sizing, overcurrent protection, raceways, boxes, cables, motors, equipment, and special installations. Use the permanent tabs as navigation points while continuing to learn the overall structure of the NEC.
-
-Electrical theory should be studied alongside the code. Review voltage, current, resistance, power, series and parallel circuits, alternating-current principles, transformers, motors, loads, and electrical calculations. Understanding the principle behind a formula makes it easier to solve unfamiliar problems.
-
-Safety review should incorporate OSHA 29 CFR Part 1926, OSHA 29 CFR 1910, and NFPA 70E. Learn which safety reference is appropriate for construction work, general-industry situations, and electrical safe-work practices.
-
-Ugly's Electrical References can be used for formula and calculation practice. Candidates should become comfortable selecting the appropriate formula, identifying the available information, and solving for the required electrical quantity.
-
-NFPA 72 supports preparation involving fire alarm and signaling systems. Candidates should practice locating requirements related to initiating devices, notification functions, detection, signaling, and related system concepts.
-
-Testing and troubleshooting should also be included in a study schedule. Review voltage, current, resistance, continuity, circuit operation, and electrical test equipment. Develop a logical process for diagnosing faults rather than relying exclusively on code lookup.
-
-Use the highlighted and tabbed references while answering practice questions. Identify the topic first, choose the correct reference, use the tabs to reach the relevant area, locate the applicable information, and then solve or confirm the answer. Repeating this sequence helps build both electrical knowledge and open-book navigation skills.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps candidates organize electrical examination preparation around trade-focused review, reference navigation, practice-oriented study, and consistent preparation. The Kentucky NASCLA Journeyman Electrician - Highlighted and Tabbed Book Package provides an organized reference foundation for working through the technical subjects associated with the exam.
-
-The 2023 National Electrical Code can become the center of code-navigation practice. Highlighting helps draw attention to important material, while permanent tabs provide convenient navigation points. Regular use of the NEC helps candidates become familiar with articles, tables, definitions, and cross-references.
-
-Electrical theory materials reinforce the principles behind calculations, circuits, and troubleshooting. OSHA references and NFPA 70E support workplace and construction-safety preparation, while NFPA 72 expands study into fire alarm and signaling-system requirements.
-
-Practice-oriented preparation helps candidates identify areas that need additional review. If grounding and bonding, conductor sizing, raceways, motors, calculations, safety, troubleshooting, or fire alarm systems remain challenging, the corresponding references can be used for focused study.
-
-Highlighted and permanently tabbed books also support repeatable study habits. Instead of searching through an unfamiliar reference every time, candidates can build associations between specific topics and sections of the books. Over time, that familiarity can make open-book problem solving more organized.
-
-Pass Your NASCLA Exam Prep supports students through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. The goal is to help candidates strengthen their journeyman-level electrical knowledge and become more comfortable using the references associated with the Kentucky NASCLA Journeyman Electrician examination.
 
 ## Does Kentucky accept the NASCLA Journeyman Electrician examination?
 

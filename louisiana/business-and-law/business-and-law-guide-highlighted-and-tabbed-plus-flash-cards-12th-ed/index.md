@@ -54,111 +54,11 @@ This bundle includes the professionally highlighted and tabbed physical NASCLA L
 
 **ISBN-13:** 978-1-934234-79-2
 
-## Exam Details
-
-The Louisiana State Licensing Board for Contractors (LSLBC) oversees contractor licensing and associated examination requirements in Louisiana. Contractors pursuing applicable commercial, residential, or specialty classifications must satisfy the Board's requirements for their particular license categories.
-
-Louisiana's Business and Law requirement is completed through an online course and assessment using the LSLBC Contractor Portal. This process is separate from trade examinations administered through PSI.
-
-The Board identifies the following Business and Law assessment information:
-
-- **Licensing Authority:** Louisiana State Licensing Board for Contractors
-- **Assessment:** Louisiana Business and Law
-- **Testing Method:** Online through the LSLBC Contractor Portal
-- **Number of Questions:** 50
-- **Estimated Completion Time:** Approximately 30–45 minutes
-- **Passing Score:** 70 or above
-- **Business and Law Requirement:** Online course and assessment for applicable approved qualifying parties
-
-The Louisiana NASCLA Contractors Guide provides supplemental education in construction business and law. Its content supports broader understanding of contractor responsibilities, including business organization, project administration, estimating, employment matters, financial management, and regulatory concepts.
-
-The physical reference book and flash cards in this bundle are independent study resources. They are not a substitute for completing the Board's required online Business and Law course or assessment.
-
-## Open Book Test
-
-Louisiana's Business and Law assessment is completed online through the LSLBC Contractor Portal in an open-book format. This allows approved qualifying parties to complete the Board's Business and Law requirement without attending a conventional in-person testing-center examination for that portion of the licensing process.
-
-The **Louisiana NASCLA Highlighted & Tabbed Contractor's Guide, 12th Edition** provides a useful reference for studying contractor business concepts and improving familiarity with important construction management information.
-
-Professional highlighting makes significant passages easier to recognize during study sessions. Pre-installed reference tabs help readers move between chapters while reviewing topics such as business structures, bidding, construction contracts, scheduling, financial management, and lien laws.
-
-The bundle's flash cards complement the reference material by encouraging frequent review without requiring you to reread an entire chapter during every study session.
-
-Louisiana trade examinations are separate from the online Business and Law requirement and have their own reference-material rules. Permission to use a highlighted or tabbed book during a particular PSI trade examination depends on that examination's specific testing requirements. The inclusion of permanent tabs does not automatically authorize this publication for every trade examination.
-
-## Licensing Steps
-
-Louisiana contractor licensing involves several stages, depending on the license classification and business activities involved. Understanding the general process can help construction professionals organize their responsibilities before pursuing licensure.
-
-1. **Determine Your Contractor Classification:** Identify the commercial, residential, specialty, or other applicable contractor category associated with your intended construction work.
-2. **Review LSLBC Requirements:** Examine the licensing criteria and documentation requirements associated with the classification you intend to pursue.
-3. **Submit the Appropriate Application:** Complete the applicable licensing application through the Board's established procedures and provide required supporting information.
-4. **Identify a Qualifying Party:** Where required, designate an eligible qualifying party responsible for satisfying applicable examination or credential requirements.
-5. **Complete Business and Law:** Following approval, the qualifying party completes the applicable online Business and Law course and assessment through the Contractor Portal.
-6. **Complete Required Trade Examinations:** Qualifying parties pursuing classifications with trade testing requirements complete the applicable examinations through the designated testing process.
-7. **Complete Remaining Licensing Requirements:** Satisfy outstanding Board requirements before the contractor license is issued.
-
-The Louisiana NASCLA reference guide supports business education throughout this process. Its coverage of planning, licensing, insurance, contracts, project management, and financial practices can also remain useful after the initial licensing process is complete.
-
-## State Requirements
-
-Louisiana contractor licensing is administered by the Louisiana State Licensing Board for Contractors. Requirements vary according to the classification, nature of the work, and type of contractor license involved.
-
-For applicable commercial, residential, and mold remediation licensing applications, the Board requires an approved qualifying party to satisfy the relevant Business and Law requirement and any additional examinations or credentials associated with the requested classification.
-
-Separate contractor classifications may involve additional qualifications, financial documentation, insurance requirements, and other application conditions. Contractors must also understand the responsibilities associated with maintaining a properly registered and licensed business.
-
-The Louisiana NASCLA Contractors Guide offers educational coverage of numerous subjects relevant to these professional responsibilities. Business planning, organizational structures, licensing, insurance, contracts, employee relationships, administrative systems, and project management are important concepts for construction business owners and managers.
-
-Studying these subjects can benefit individuals who are entering the industry as well as experienced contractors who want to reinforce their knowledge of business operations.
-
-Because contractor licensing is only one aspect of operating a construction business, understanding these topics can also support day-to-day decision-making, project organization, and administrative management.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Louisiana General Contractors, 12th EditionIncluded Book:** One professionally highlighted and permanently tabbed physical reference book. This Louisiana-specific NASCLA publication covers business planning, business organization, licensing concepts, insurance, estimating, bidding, contracts, project scheduling, construction management, safety, environmental responsibilities, employee and subcontractor relationships, financial administration, tax fundamentals, and construction lien laws. ISBN-13: 978-1-934234-79-2.
 
 The guide is organized into three major parts, each addressing a different stage of construction business operations.
-
-## Test Information and Study Materials
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces foundational decisions involved in starting and organizing a construction company. Topics include business planning, company structures, licensing, insurance, basic business management, and marketing.
-
-Business planning helps contractors establish objectives, identify organizational needs, and consider the resources required for professional operations. Understanding available business structures provides additional context for management responsibilities and administrative decision-making.
-
-Licensing and insurance concepts are especially important because construction companies operate within regulatory and contractual environments. The book helps readers develop familiarity with the terminology and responsibilities commonly encountered in these areas.
-
-The highlighted passages assist in identifying important concepts, while the flash cards give you another way to revisit terminology and reinforce your understanding of the material.
-
-**Part 2: Construction Business Operations**
-
-The second section addresses practical activities associated with managing construction projects and maintaining professional business relationships.
-
-**Estimating and Bidding:** Review the principles involved in developing project estimates, recognizing costs, evaluating project requirements, and preparing bids. Understanding estimating concepts is important for managing the financial aspects of construction work.
-
-**Contract Management:** Learn about construction agreements, contractual responsibilities, and the importance of maintaining clear project documentation. Contract management connects project expectations with the responsibilities of the parties involved.
-
-**Scheduling and Project Management:** Explore the organization and coordination of construction activities. Effective scheduling and project planning help contractors understand the relationships between labor, materials, project milestones, and overall job progress.
-
-**Safety and Environmental Responsibilities:** Review important safety-management concepts and environmental considerations relevant to construction operations. These topics contribute to a broader understanding of responsible workplace practices.
-
-**Business Relationships:** Study the importance of professional communication and effective relationships with employees, subcontractors, customers, and other project participants.
-
-These operational topics connect business planning with practical construction management. The highlighted book provides organized reading material, and the flash cards support repeated review of important concepts.
-
-**Part 3: Business Administration**
-
-The third section focuses on the administrative and financial responsibilities involved in operating a construction company.
-
-**Financial Management:** Develop familiarity with business financial responsibilities, financial organization, and the principles involved in monitoring company operations.
-
-**Tax Fundamentals:** Review general tax-related concepts that construction business owners and managers encounter while organizing business administration.
-
-**Construction Lien Laws:** Study the role of lien-related concepts in construction business transactions and payment matters.
-
-Administrative responsibilities may not always be visible at a construction site, but they are essential to the organization and management of a contracting business. Understanding these subjects can help contractors recognize the importance of accurate records, clear procedures, and appropriate business practices.
 
 ## Benefits of a Professionally Highlighted and Tabbed NASCLA Book
 
@@ -185,18 +85,6 @@ For example, after studying business organization, you can focus your review on 
 Returning to previously studied subjects is another useful technique. Revisiting information after moving on to new chapters encourages continued engagement with earlier material and supports a more balanced preparation routine.
 
 Combining reference reading with flash card practice creates opportunities to study in different ways. The highlighted book supports detailed explanations and context, while the flash cards encourage quicker review and recall.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we help aspiring and experienced contractors build stronger study habits through organized, trade-focused preparation materials. Our Louisiana NASCLA Highlighted & Tabbed Contractor's Guide and Flash Cards Bundle combines reference-based learning with active review techniques.
-
-Professional highlighting helps direct attention to significant business and management information. Pre-installed permanent tabs support chapter navigation, making it easier to return to specific subjects during repeated study sessions.
-
-The accompanying flash cards provide a complementary way to reinforce terminology and important contractor business concepts. By alternating between reading and recall-based study, you can develop a routine that encourages deeper familiarity with the material.
-
-Whether your goal is to strengthen your understanding of Louisiana contractor business practices, organize your licensing-related studies, or develop better construction management knowledge, this bundle provides practical educational resources to support your progress.
-
-Pass Your NASCLA Exam Prep emphasizes organized study guidance, relevant reference material, and consistent preparation. Our resources are designed to support learning and confidence without promising specific examination or licensing outcomes.
 
 ## Frequently asked questions
 

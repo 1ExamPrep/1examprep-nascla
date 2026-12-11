@@ -77,107 +77,6 @@ Receive the designated examination reference and matching tabs in one bundle, ma
 
 **Applicable State:** Maryland
 
-## Exam Details
-
-The Maryland Home Improvement Contractor examination measures knowledge of laws and regulations associated with operating a home improvement business. The examination is administered by PSI Services for the Maryland Home Improvement Commission.
-
-- **Examination:** Maryland Home Improvement Contractor (MHIC)
-- **Licensing Agency:** Maryland Home Improvement Commission
-- **Testing Provider:** PSI Services
-- **Examination Format:** Computer-based
-- **Number of Questions:** 55
-- **Passing Requirement:** At least 70% correct responses
-- **Examination Type:** Open book
-- **Designated Reference:** NASCLA Contractor's Guide to Business, Law and Project Management, Maryland Home Improvement Commission, 7th Edition
-
-The contractor examination covers five major subject areas:
-
-- **Home Improvement Law:** 41 questions
-- **Door-to-Door Sales Act:** 4 questions
-- **Labor Laws:** 3 questions
-- **Safety Regulations:** 4 questions
-- **Estimating:** 3 questions
-
-Home Improvement Law accounts for the largest portion of the examination. Candidates should dedicate substantial study time to understanding licensing responsibilities, consumer protections, home improvement contracts, and other Maryland regulatory subjects.
-
-Knowledge of estimating, employment responsibilities, workplace safety, and consumer sales protections is also important for the examination and professional contractor operations.
-
-## Open Book Test
-
-The Maryland Home Improvement Contractor examination is an **open-book test**. Candidates may use designated reference materials that comply with the testing provider's examination rules.
-
-The NASCLA Contractor's Guide to Business, Law and Project Management, Maryland Home Improvement Commission, 7th Edition, is the designated contractor reference.
-
-An open-book examination still requires thorough preparation. Candidates must recognize the topic being tested, understand where information appears in the publication, and locate relevant material while managing examination time.
-
-The included tabs are designed to support faster movement between chapters and make the reference easier to navigate.
-
-**Important Examination Reference Rules:**
-
-- Approved reference books may be highlighted and underlined.
-- Permanent indexing tabs are permitted when they meet the testing provider's requirements.
-- Removable sticky notes and detachable page markers are not permitted.
-- Handwritten notes and unauthorized additional material are prohibited.
-- Loose papers and additional attached pages are not permitted.
-- Books must comply with applicable examination reference and binding requirements.
-- The examination proctor makes the final determination regarding acceptance of reference materials and tabs.
-
-**Important: Tab Acceptance at the Testing Center**
-
-The testing facility proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-Install the permanent-adhesive tabs at least one day before testing and ensure that each tab is securely attached to the publication.
-
-## Licensing Steps
-
-Becoming a licensed Maryland Home Improvement Contractor involves satisfying the examination and application requirements established by the Maryland Home Improvement Commission.
-
-**Step 1: Review Contractor Licensing Qualifications**
-
-Review the Commission's experience, education, business, insurance, and financial requirements. Applicants generally need at least two years of qualifying trade experience or comparable educational training accepted by the Commission.
-
-**Step 2: Prepare for the MHIC Examination**
-
-Study the NASCLA Maryland Home Improvement Commission, 7th Edition. Use the matching tabs to learn the book's organization and practice locating information relating to licensing, law, estimating, contracts, safety, and business administration.
-
-**Step 3: Register for the Examination**
-
-Follow the PSI examination registration process and complete the required application information. Schedule your examination according to the testing provider's instructions.
-
-**Step 4: Complete the Examination**
-
-Attend your scheduled testing appointment with the required identification and permitted reference materials. Follow all PSI testing center procedures and instructions.
-
-**Step 5: Apply for the Contractor License**
-
-After successfully passing the examination, complete the Maryland Home Improvement Commission license application and provide the required supporting documentation.
-
-**Step 6: Complete the Commission's Review Process**
-
-Submit applicable financial records, proof of insurance, business documentation, and other required materials. The Commission evaluates applications before issuing licenses.
-
-Passing examination results remain valid for two years. Applicants must apply for licensure within that period.
-
-## State Requirements
-
-The Maryland Home Improvement Commission regulates contractors performing covered residential home improvement work in Maryland.
-
-Home improvement work generally involves alteration, remodeling, repair, or replacement of residential buildings or designated portions of residential property.
-
-Applicants for a Maryland Home Improvement Contractor license must meet established professional and administrative requirements.
-
-- **Trade Experience:** Generally at least two years of qualifying construction or home improvement experience, or accepted comparable educational training.
-- **Licensing Examination:** Successful completion of the required contractor examination.
-- **Financial Responsibility:** Documentation demonstrating financial solvency under the Commission's standards.
-- **Liability Insurance:** Proof of the required general liability insurance coverage.
-- **Business Registration:** Appropriate business formation or trade name documentation when applicable.
-- **Application Documentation:** Submission of financial information, supporting records, and required application materials.
-- **Licensing Approval:** Completion of the Commission's review and approval process.
-
-Maryland Home Improvement Contractor licenses are issued for two-year licensing periods. Contractors must also comply with applicable renewal and professional conduct requirements.
-
-The NASCLA guide helps readers develop a stronger understanding of the business and regulatory responsibilities that accompany professional home improvement contracting.
-
 ## Reference Books
 
 - **NASCLA Contractor's Guide to Business, Law and Project Management, Maryland Home Improvement Commission, 7th EditionIncluded Book:** The featured Maryland-specific NASCLA publication addresses home improvement licensing, contractor laws, business planning, estimating, employee management, contracts, insurance, scheduling, financial administration, and project management. This edition is the designated contractor examination reference.
@@ -185,34 +84,6 @@ The NASCLA guide helps readers develop a stronger understanding of the business 
 Maryland consumer protection legislation covering certain door-to-door sales transactions. This material is relevant to the Door-to-Door Sales Act portion of the contractor examination and is provided at the examination site.
 
 **Included Accessories:** Matching permanent-adhesive quick-reference tabs for the NASCLA 7th Edition publication.
-
-## Test Information and Study Materials
-
-The Maryland NASCLA Contractor's Guide, 7th Edition, is organized into four major sections covering licensing preparation, application procedures, business organization, and construction operations.
-
-**Part 1: Licensing and Examination Preparation**
-
-The first section addresses Maryland contractor licensing requirements, estimating, employee management, lien law, workplace safety, and environmental responsibilities.
-
-These topics introduce the legal and operational responsibilities associated with working as a professional home improvement contractor.
-
-**Part 2: Home Improvement Licensing Applications**
-
-The second section covers the home improvement licensing application process, including application instructions, fees, and sample forms.
-
-This section helps readers understand the administrative requirements involved in pursuing a Maryland contractor license.
-
-**Part 3: Business Organization and Management**
-
-The third section examines business structures, basic management skills, insurance, and marketing.
-
-Understanding these subjects supports better business planning and helps contractors develop knowledge relevant to organizing and managing their operations.
-
-**Part 4: Construction Business Operations**
-
-The fourth section covers business planning, scheduling, project management, subcontractor relationships, financial administration, and taxation fundamentals.
-
-These subjects are useful for understanding the responsibilities involved in managing construction projects and operating a home improvement business.
 
 ## How to Use the Included Reference Tabs
 
@@ -234,20 +105,6 @@ After installing the tabs, practice moving between chapters and locating relevan
 - **Review Weak Areas:** Revisit difficult subjects and build familiarity through repeated practice.
 
 The value of an organized reference system comes from practicing with it consistently. Becoming comfortable with the guide before your examination can help you approach open-book questions more confidently.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that preparing for a contractor licensing examination requires organization, study discipline, and familiarity with the material.
-
-The Maryland NASCLA 7th Edition + Tabs Bundle supports these preparation goals by combining the designated reference publication with convenient chapter navigation accessories.
-
-For many construction professionals, learning state-specific business laws can be very different from performing hands-on home improvement work. The examination requires knowledge of contracts, licensing responsibilities, estimating, consumer protections, and business administration.
-
-Pass Your NASCLA Exam Prep encourages a study approach built around organized review, trade-focused learning, practice-oriented preparation, reference navigation, and consistent reinforcement of important concepts.
-
-Using the included tabs during preparation helps candidates develop familiarity with the reference's layout and create a more structured study routine.
-
-Our goal is to help aspiring Maryland contractors strengthen their knowledge, prepare with greater confidence, and approach the examination with a clear understanding of the subjects they need to study.
 
 ## Frequently asked questions
 

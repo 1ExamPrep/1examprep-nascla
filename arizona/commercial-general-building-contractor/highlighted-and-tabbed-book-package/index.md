@@ -87,48 +87,6 @@ Highlighted and tabbed stormwater reference for construction-site erosion contro
 - **ANSI/EIMA 99-A-2017: Standard for Exterior Insulation and Finish Systems (EIFS) and EIFS with Drainage, 2017**
 Highlighted and tabbed EIFS reference for exterior insulation and finish systems, drainage EIFS, materials, installation, and performance requirements.
 
-## Exam Details
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is a trade examination designed for commercial general building contractor licensing in participating jurisdictions. The exam contains 115 scored questions, and candidates are allowed 330 minutes to complete the test. The passing score is 70%, which requires 81 correct answers.
-
-The exam is broad because commercial general building contractors are responsible for coordinating many areas of construction. Candidates should be ready for questions involving project management, procurement, contracts, scheduling, estimating, safety, jobsite controls, accessibility, site construction, structural systems, building envelope work, interior systems, and trade coordination.
-
-The exam may include questions based on code requirements, construction standards, trade references, general industry practices, and practical contractor judgment. Because the reference set is large, preparation should include learning which book supports which topic. A concrete question may point to ACI 318, the concrete construction guide, the reinforcing bar book, post-tensioning material, or a general construction reference. A structural steel question may point to steel joists, steel deck, precast concrete, or the International Building Code.
-
-Project management questions may involve jobsite administration, schedules, procurement, submittals, RFIs, change orders, closeout, communication, and contract responsibilities. Site construction questions may include excavation, pipe installation, grading, drainage, stormwater controls, erosion control, and jobsite safety. Trade coordination questions may involve concrete, masonry, metals, wood systems, roofing, gypsum, EIFS, mechanical and electrical systems, and commercial construction sequencing.
-
-Code and standard questions may require candidates to navigate the 2021 International Building Code, ICC A117.1 accessibility standard, ACI concrete provisions, EIFS standard, and other listed references. Safety questions may require OSHA 29 CFR Part 1926 navigation, including fall protection, scaffolds, ladders, excavation, personal protective equipment, tools, equipment, material handling, and hazard recognition.
-
-## Open Book Test
-
-The NASCLA Commercial General Building Contractor exam is an open-book test using approved references. Candidates bring their own allowed reference books to the testing center, and the books must comply with testing rules. References may be highlighted, underlined, annotated, and indexed before the examination session begins.
-
-During the exam, candidates may not write, highlight, underline, or index inside the books. Any markings, notes, highlighting, underlining, or indexing must be completed before exam day. This makes a highlighted and tabbed book set valuable because the references are already organized for study and timed lookup practice.
-
-Reference materials may be tabbed or indexed with permanent tabs only. Permanent tabs are tabs that would tear the page if removed. Temporary removable tabs, including Post-it style tabs or other removable markers, are not allowed and must be removed before the exam begins.
-
-Candidates may use a silent, nonprinting, non-programmable calculator in the examination center. Loose papers and additional attached papers are not allowed with approved references. Downloaded references may be brought into the testing center only when properly bound, such as spiral bound or placed in a binder after being hole-punched.
-
-Open book does not replace preparation. Candidates still need construction knowledge, code familiarity, safety awareness, management understanding, and the ability to choose the correct reference quickly. With a large NASCLA book set, the biggest challenge is often not whether the information exists. The challenge is finding the right information fast enough to answer accurately within the time limit.
-
-## Licensing Steps
-
-Arizona contractor licensing is handled by the Arizona Registrar of Contractors. Candidates using the NASCLA Commercial General Building Contractor exam should begin by confirming the Arizona classification they intend to apply for and whether the NASCLA exam satisfies the trade examination requirement for that classification.
-
-The person who satisfies the examination requirement is commonly the qualifying party for the license. The qualifying party is connected to the contractor license application and is responsible for demonstrating knowledge in the classification. Passing the NASCLA exam is an examination step, not a license by itself.
-
-A practical preparation path begins with reviewing the licensing goal, gathering the correct reference set, studying the NASCLA content areas, and practicing open-book lookup under timed conditions. Candidates should divide study time across business and project management, safety, building code, accessibility, sitework, concrete, masonry, metals, carpentry, roofing, gypsum, EIFS, stormwater, green building, mechanical/electrical systems, and commercial construction practices.
-
-After passing the NASCLA exam, candidates may need to transmit or report their passing result through the applicable NASCLA process and then complete the Arizona Registrar of Contractors application requirements. The state application may include business information, qualifying party information, bonding, financial responsibility items, and other licensing materials required by Arizona.
-
-## State Requirements
-
-Arizona accepts different examination paths depending on the contractor classification. The NASCLA Commercial General Building Contractor exam may be used for applicable general building classifications when accepted by the Arizona Registrar of Contractors. Candidates should match the exam path to the classification they plan to pursue.
-
-The NASCLA exam is designed to reduce repeated trade testing for contractors applying in participating jurisdictions, but it does not replace state-specific licensing requirements. Arizona applicants must still meet Arizona’s application rules, classification requirements, qualifying party requirements, bonding requirements, and any other state licensing conditions.
-
-Commercial general building work is broad. A contractor may coordinate sitework, foundations, concrete, masonry, steel, wood framing, roofing, exterior systems, interior systems, accessibility requirements, safety compliance, stormwater controls, and subcontractor activities. This book set supports that broad knowledge base by covering both field construction and project administration.
-
 ## Reference Books
 
 - **Mechanical and Electrical Systems for Construction Managers, 4th**
@@ -232,28 +190,6 @@ Reference for concrete construction quality.
 Reference for stormwater pollution prevention planning.
 - **ANSI/EIMA 99-A-2017: Standard for Exterior Insulation and Finish Systems (EIFS) and EIFS with Drainage, 2017**
 Reference for EIFS and EIFS with drainage.
-
-## Test Information and Study Materials
-
-The NASCLA commercial general building exam requires a disciplined study plan because the reference set is large. Candidates should begin by grouping the books by topic: management, codes and standards, sitework, concrete, masonry, metals, wood, envelope, interiors, MEP, safety, and environmental controls.
-
-Management preparation should include contracts, bidding, scheduling, project documentation, jobsite supervision, submittals, RFIs, change orders, closeout, quality control, and risk management. Construction management questions often test practical judgment as much as book lookup.
-
-Code preparation should include the 2021 International Building Code and ICC A117.1. Candidates should practice using chapter structure, tables, definitions, indexes, and tabs. Code navigation is faster when candidates understand whether a question belongs in occupancy, construction type, egress, accessibility, fire-resistance, structural provisions, or materials.
-
-Trade preparation should include concrete, reinforcing steel, post-tensioning, masonry, steel joists, steel deck, precast concrete, wood trusses, carpentry, roofing, gypsum systems, EIFS, and mechanical/electrical coordination. The strongest preparation connects field knowledge with the reference most likely to answer each question.
-
-Safety and site preparation should include OSHA, excavation, stormwater pollution prevention, jobsite logistics, erosion control, fall protection, scaffolds, ladders, material handling, and hazard recognition. Candidates should practice finding safety topics quickly because OSHA questions can span many subparts.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps contractor candidates prepare with organized study tools built around real exam needs. For the Arizona NASCLA Commercial General Building Contractor exam, this highlighted and tabbed complete book set gives you the supplied references in a format designed for practical study and open-book navigation.
-
-The highlighting helps draw attention to important sections inside the books. The permanent tabs help candidates move through the references more quickly. Together, they create a study structure that supports review, repetition, and faster lookup during timed practice.
-
-Pass Your NASCLA Exam Prep’s approach supports trade-focused review, code navigation, safety awareness, project management preparation, reference familiarity, and confidence-building study habits. The goal is to help candidates build a clear routine: review the exam scope, study the references, learn the tab system, practice timed lookup, and enter the exam with a stronger command of the materials.
-
-This package does not replace preparation, but it can make preparation more efficient. Instead of beginning with plain books and creating a system from scratch, candidates receive references that are already highlighted and tabbed. That structure gives each study session a clear starting point and helps reduce the confusion that can come with large open-book exams.
 
 ## Who is this book set for?
 

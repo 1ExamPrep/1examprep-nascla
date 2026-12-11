@@ -73,132 +73,6 @@ The publication brings together subjects that contractors encounter throughout t
 
 The manual's three-part structure allows candidates to study individual subjects while building a broader understanding of commercial construction business management.
 
-## Exam Details
-
-The **South Carolina Contractors Licensing Board**, administered through the South Carolina Department of Labor, Licensing and Regulation, oversees licensing for applicable commercial general and mechanical contractors.
-
-PSI Services administers the South Carolina Business Management and Law for Commercial Contractors examination. The NASCLA South Carolina Commercial Contractors 9th Edition is the designated examination reference.
-
-**South Carolina Commercial Business Management and Law Examination Information:**
-
-- **Examination:** Business Management and Law for Commercial Contractors
-- **Licensing Authority:** South Carolina Contractors Licensing Board
-- **Testing Provider:** PSI Services
-- **Examination Format:** Open book
-- **Number of Questions:** 50 questions
-- **Time Allowed:** 125 minutes
-- **Passing Requirement:** 35 correct answers, equivalent to 70%
-- **Designated Reference:** NASCLA Contractors Guide to Business, Law and Project Management, South Carolina Commercial Contractors, 9th Edition
-
-The examination covers construction business management and legal responsibilities rather than focusing exclusively on technical building methods.
-
-**Important Examination Subjects Include:**
-
-- Business organization and management
-- Contractor licensing responsibilities
-- Estimating and bidding
-- Construction contracts
-- Project management and scheduling
-- Financial management
-- Insurance and risk management
-- Labor and employment responsibilities
-- Safety and environmental obligations
-- Taxation and lien law principles
-
-Applicants for commercial contractor classifications may also need to demonstrate technical trade knowledge through a separate technical examination or an applicable approved qualification pathway.
-
-The NASCLA Commercial Contractors 9th Edition supports the Business Management and Law portion of examination preparation. It does not replace the technical references associated with a specific contractor classification.
-
-## Open Book Test
-
-The **South Carolina Business Management and Law for Commercial Contractors examination is an open-book test**. Candidates may use the designated NASCLA South Carolina Commercial Contractors 9th Edition during testing.
-
-Open-book testing still requires preparation. Candidates should understand the major subjects, become familiar with the manual's organization, and practice locating information efficiently.
-
-Knowing which chapter addresses a particular topic can reduce time spent searching through unrelated material.
-
-**Important Open-Book Preparation Guidelines:**
-
-- Bring the designated reference manual to the examination center.
-- Study the table of contents and chapter organization before testing.
-- Review important terminology involving contracts, estimating, licensing, and financial management.
-- Highlight or underline reference material only as permitted by examination rules.
-- Use permanent reference tabs only when they meet the testing provider's requirements.
-- Do not bring unauthorized loose papers or additional study materials into the examination room.
-- Follow the examination center's reference inspection and admission procedures.
-
-Permanent tabs can help organize an examination reference when permitted. Reference markings and accessories must comply with the testing facility's requirements.
-
-**Important Tab Notice:** Please note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-Regular reference-navigation practice helps candidates build familiarity with the manual and supports more effective use of the open-book format.
-
-## Licensing Steps
-
-The South Carolina Contractors Licensing Board administers commercial contractor licensing through a process involving trade qualifications, examinations, business documentation, and financial responsibility requirements.
-
-**Step 1: Identify Your Contractor Classification**
-
-Determine which general contractor or mechanical contractor classification corresponds to the commercial construction work you intend to perform.
-
-**Step 2: Review Experience Requirements**
-
-Applicants generally document at least two years of qualifying work experience performed within the preceding five years for the requested classification or subclassification. Applicable waiver and reciprocity pathways have different documentation provisions.
-
-**Step 3: Identify Your Qualifying Party**
-
-Determine who will serve as the Primary Qualifying Party or Qualifying Party responsible for the requested contractor classification.
-
-**Step 4: Prepare for the Business Management and Law Examination**
-
-Study the South Carolina Commercial NASCLA 9th Edition and become familiar with construction business planning, contracts, financial management, and professional responsibilities.
-
-**Step 5: Complete Applicable Technical Qualification Requirements**
-
-Meet the technical examination requirement for the requested classification or qualify through an accepted alternative pathway.
-
-**Step 6: Complete the Business Management and Law Examination**
-
-Register through PSI Services and pass the South Carolina Business Management and Law for Commercial Contractors examination.
-
-**Step 7: Prepare Business and Financial Documentation**
-
-Complete applicable South Carolina business registration requirements and prepare the financial statement or surety bond documentation supporting the requested contractor group limitation.
-
-**Step 8: Submit the Licensing Application**
-
-Provide the required commercial contractor application, qualifying party information, examination results, and supporting materials to the Board.
-
-**Step 9: Obtain Contractor License Approval**
-
-Complete the applicable Board requirements before performing construction work requiring a South Carolina commercial contractor license.
-
-Licensing approval involves satisfying both examination requirements and the professional qualifications applicable to the requested classification.
-
-## State Requirements
-
-South Carolina regulates commercial general and mechanical contracting through the **South Carolina Contractors Licensing Board**.
-
-The Board establishes qualification requirements and administers the licensing process for commercial construction work within its jurisdiction.
-
-**Important South Carolina Commercial Contractor Licensing Responsibilities:**
-
-- **Appropriate Classification:** Obtain the contractor license corresponding to the work performed.
-- **Qualifying Party:** Identify the required Primary Qualifying Party or Qualifying Party.
-- **Work Experience:** Document qualifying experience when required for the requested classification.
-- **Business Management and Law Examination:** Pass the South Carolina commercial examination.
-- **Technical Qualifications:** Meet the technical examination or approved qualification requirements.
-- **Business Authorization:** Complete applicable registration or authorization requirements for conducting business in South Carolina.
-- **Financial Responsibility:** Submit a financial statement or surety bond supporting the requested group limitation.
-- **Application Documentation:** Provide the Board's required application forms and examination records.
-- **Professional Compliance:** Follow applicable South Carolina construction laws and Board regulations.
-
-South Carolina uses contractor classifications and group limitations to define the scope and financial limits associated with commercial contracting work.
-
-The specific requirements depend on the classification, requested group limitation, business organization, and qualification pathway.
-
-The NASCLA Commercial Contractors 9th Edition helps candidates understand broader construction business principles while preparing for the state's Business Management and Law examination.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, South Carolina Commercial Contractors, 9th Edition**
@@ -207,34 +81,6 @@ The designated NASCLA reference for the South Carolina Business Management and L
 **Included Product:** The NASCLA Contractors Guide to Business, Law and Project Management, South Carolina Commercial Contractors, 9th Edition.
 
 The physical publication provides an organized resource for studying construction business operations and professional responsibilities.
-
-## Test Information and Study Materials
-
-The NASCLA South Carolina Commercial Contractors 9th Edition is divided into three major parts that provide a structured foundation for contractor Business Management and Law preparation.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces the responsibilities associated with establishing and organizing a commercial construction business.
-
-Topics include preparing a business plan, choosing a business structure, understanding licensing and insurance requirements, and developing management and marketing skills.
-
-This material helps candidates understand the planning decisions involved in establishing professional contracting operations.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on managing construction projects and daily business activities.
-
-Topics include estimating, contract management, scheduling, project administration, safety, environmental responsibilities, and relationships with employees, subcontractors, and customers.
-
-These subjects help contractors understand the responsibilities associated with planning, coordinating, and managing commercial construction work.
-
-**Part 3: Business Administration**
-
-The third section covers financial management, taxation fundamentals, and construction lien laws.
-
-These topics introduce essential administrative responsibilities, including maintaining business finances, managing records, and understanding legal obligations.
-
-The three-part structure provides a convenient way to divide examination preparation into manageable study sessions.
 
 ## Recommended Study Strategies for the South Carolina Commercial Contractor Exam
 
@@ -288,20 +134,6 @@ It is also useful for contractors who want to strengthen their understanding of 
 - Commercial construction business owners studying management practices
 
 The manual provides a foundation for understanding the business side of commercial contracting, regardless of the applicant's technical construction background.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that becoming a licensed commercial contractor involves more than technical construction experience. Candidates also need knowledge of business regulations, estimating, contracts, financial administration, and project management.
-
-The South Carolina Commercial NASCLA Contractor's Guide to Business, Law and Project Management, Commercial Contractors, 9th Edition provides an organized resource for reviewing these important topics.
-
-Pass Your NASCLA Exam Prep supports students through structured study guidance, trade-focused review, practice-oriented preparation, reference-navigation strategies, and confidence-building study habits.
-
-Because the South Carolina commercial Business Management and Law examination is open book, learning to identify important subjects and locate supporting information efficiently is a valuable part of preparation.
-
-Consistent review can help candidates connect their construction experience with the legal and administrative responsibilities of managing a commercial contracting business.
-
-Our goal is to help candidates build productive study routines, strengthen their understanding of essential concepts, and approach the South Carolina commercial contractor examination with greater confidence.
 
 ## Frequently asked questions
 

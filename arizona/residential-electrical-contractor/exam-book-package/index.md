@@ -38,73 +38,6 @@ Because this is an open-book exam, preparation should include more than reading.
 
 This Arizona NASCLA Accredited Trade Examination for Residential Electrical Contractors (R-11) Exam Book Package is especially useful for residential electrical contractors, qualifying parties, electrical supervisors, electricians preparing for a contractor licensing path, and business owners who want the current reference materials for the NASCLA residential electrical examination.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Residential Electrical Contractors contains 100 scored questions. Candidates must earn a minimum passing score of 70, and the time allowed for the exam is 270 minutes. In addition to the scored questions, the exam includes 10 non-scored experimental questions that do not count toward the candidate’s final score.
-
-The exam content outline includes the following subject areas:
-
-- Theory
-- Personal and Jobsite Safety, including OSHA and NFPA 70E
-- Project Design, Estimating, and Management
-- Grounding and Bonding
-- Special Systems and Special Equipment Installations
-- Tools and Test Equipment
-- Circuit Protection and Installation
-- Wiring Methods and Practices
-- Equipment for General Use
-- Energy Efficiency and Management
-
-The exam may include questions based on the listed reference materials, general trade knowledge, and industry practices. Code questions are based only on the specific code editions listed for the exam. For non-code references, candidates may use earlier or later editions as they become available, but edition differences can affect answers, so candidates should study from the correct listed materials whenever possible.
-
-The definition used for the NASCLA residential electrical contractor exam focuses on competency in performing electrical installations, service, repair, and maintenance typically encountered in a permanent dwelling unit. Candidates should be ready for questions involving dwelling-unit electrical systems, service and feeder concepts, branch circuits, wiring methods, grounding, bonding, overcurrent protection, boxes, devices, equipment, safety, calculations, and residential code requirements.
-
-## Open Book Test
-
-The NASCLA Accredited Trade Examination for Residential Electrical Contractors is an open-book test. Candidates are responsible for bringing their own approved references to the examination center. The references are not provided at the testing center.
-
-The approved references for this exam include:
-
-- National Electrical Code or National Electrical Code Handbook, 2020 or 2023
-- Code of Federal Regulations - 29 CFR Part 1926 - OSHA Construction Industry Regulations
-- NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition
-- NFPA 70E - Standard for Electrical Safety in the Workplace, 2024
-- Ugly’s Electrical References, 2023 Edition
-- NFPA 72 - National Fire Alarm and Signaling Code, 2022 Edition
-- Understanding Electrical Theory for NEC Applications
-- ANSI Z535.4-2023, Product Safety Signs and Labels
-- International Residential Code, 2024
-
-The examination may also include a physical diagram or blueprint packet handed out onsite at the testing center. Candidates may use a silent, nonprinting, non-programmable calculator during the exam.
-
-Reference materials may be highlighted, underlined, and indexed before the examination session. They must otherwise be unmarked, and candidates may not write, highlight, underline, or index references during the exam. Additional papers, whether loose or attached, are not permitted with approved references.
-
-References may be tabbed or indexed with permanent tabs only. Permanent tabs are the type of tabs that would tear the page if removed. Temporary tabs, including removable sticky notes or Post-It style tabs, are not allowed and must be removed before the exam begins.
-
-For this exam, preparation should include repeated practice with the NEC, OSHA, NFPA 70E, NFPA 72, the IRC, Ugly’s Electrical References, and the theory material. Since all listed books may be used during the test, candidates should organize the full package in a way that supports fast lookup and clear exam-day navigation.
-
-## Licensing Steps
-
-Arizona contractor licensing is handled by the Arizona Registrar of Contractors. Applicants pursuing the R-11 Electrical Residential classification should follow the current Arizona licensing process for the classification they plan to obtain.
-
-Arizona applicants applying for the R-11 Electrical Residential classification have a choice of trade exams. They may elect to take either the NASCLA Accredited Trade Examination for Residential Electrical Contractors or the Arizona ROC Electrical Residential exam. Candidates should compare the available exam paths and choose the one that best supports their licensing and business goals.
-
-The qualifying party must complete the applicable examination requirements for the license classification. Arizona contractor applicants may also need to complete the Arizona Statutes and Rules Exam, which covers state-specific contractor laws and rules.
-
-After the required exams are completed, the applicant submits the contractor license application and supporting documents to the Arizona Registrar of Contractors. The application process may include business entity information, qualifying party information, experience documentation, bonding, financial responsibility, background-related forms, and other state-required documents.
-
-Passing the NASCLA residential electrical exam does not automatically issue an Arizona contractor license. The exam result supports the trade-exam portion of the process, but the license is issued only after the applicant meets Arizona’s licensing requirements and receives approval from the Arizona Registrar of Contractors.
-
-## State Requirements
-
-Arizona uses contractor license classifications to define the type of work a contractor may legally contract for and perform. The R-11 Electrical Residential classification is connected to the installation and repair of residential electrical systems.
-
-The R-11 classification is intended for residential electrical contracting work. Candidates should make sure their planned work fits the residential scope before applying. Contractors who plan to perform commercial electrical work, or both residential and commercial electrical work, may need a different classification path.
-
-Electrical contracting is highly regulated because of the safety risks connected to wiring, services, circuits, equipment, grounding, bonding, overcurrent protection, and energized electrical systems. Arizona applicants should expect the licensing process to focus on trade competency, state regulatory requirements, business qualifications, and proper license classification.
-
-Contractors should operate only within the scope of the license issued to them. Some projects may also involve permits, inspections, utility coordination, local code requirements, or work that falls under another trade classification. Exam preparation is one part of the larger licensing and compliance process for residential electrical contractors in Arizona.
-
 ## Reference Books
 
 This Arizona NASCLA Accredited Trade Examination for Residential Electrical Contractors (R-11) Exam Book Package includes the following references:
@@ -127,34 +60,6 @@ This theory reference helps candidates study electrical principles and apply the
 This safety label standard supports preparation for product safety signs and labels, signal words, visual warnings, safety messaging, and hazard communication connected to products and equipment.
 - **International Residential Code (IRC), 2024**
 This residential code reference supports preparation for one- and two-family dwelling requirements, residential electrical provisions, building coordination, safety requirements, and residential construction code topics.
-
-## Test Information and Study Materials
-
-Preparation for the NASCLA residential electrical exam should begin with the content outline. The outline gives candidates a practical study map for theory, safety, project design, estimating, grounding and bonding, special systems, tools, circuit protection, wiring methods, equipment, and energy efficiency.
-
-The NEC should receive significant study time. Candidates should practice locating articles, definitions, tables, wiring method rules, conductor requirements, grounding and bonding sections, branch circuit rules, feeder and service provisions, box fill requirements, overcurrent protection requirements, and dwelling-unit electrical rules. Because code questions are based on the listed code edition, candidates should study from the NEC edition they plan to use during the exam.
-
-Safety preparation should include both OSHA and NFPA 70E. OSHA 29 CFR Part 1926 supports construction jobsite safety, while NFPA 70E focuses on electrical safety in the workplace. Residential electrical contractors should be comfortable with hazard recognition, personal protective equipment, safe work practices, shock protection, arc flash awareness, ladders, tools, and jobsite procedures.
-
-Grounding and bonding is one of the largest exam areas. Candidates should study grounding electrode systems, bonding jumpers, equipment grounding conductors, grounded conductors, service equipment, panelboards, and how grounding and bonding support safety and system performance. Repeated NEC lookup practice is especially helpful for this subject.
-
-Circuit protection and installation topics may include overcurrent devices, branch circuits, feeders, services, load calculations, conductor sizing, panelboards, disconnecting means, receptacles, lighting outlets, and common dwelling-unit electrical requirements. Wiring methods and practices may include raceways, cables, boxes, fittings, supports, terminations, bends, fill, protection from damage, and installation workmanship.
-
-Special systems and special equipment may involve fire alarm and signaling code topics, residential safety systems, appliances, HVAC equipment connections, pools or similar special installations when applicable, low-voltage systems, and other residential electrical equipment. NFPA 72 should be studied for fire alarm and signaling questions, while the IRC should be reviewed for residential code coordination.
-
-Strong preparation includes organizing every approved reference before test day. Highlight important sections, add permanent tabs, and use indexes to build lookup speed. Practice answering questions with the books open and a timer running. With 100 scored questions, 10 non-scored experimental questions, and 270 minutes of testing time, candidates need both accuracy and steady pacing.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps residential electrical contractor candidates prepare with organized study guidance, trade-focused review, practice-oriented preparation, reference navigation strategies, and confidence-building structure. For the Arizona NASCLA Accredited Trade Examination for Residential Electrical Contractors (R-11), candidates need a plan that covers both technical electrical knowledge and efficient use of approved references.
-
-This exam requires steady preparation across multiple books. Candidates must work through the NEC, OSHA standards, NFPA 70E, NFPA 72, the IRC, business and project management material, product safety label information, electrical theory content, and quick-reference calculation material. Pass Your NASCLA Exam Prep helps students focus on the major exam categories and study with purpose.
-
-Open-book electrical exams reward candidates who know their books. Reference navigation is a skill that improves with repetition. Candidates should practice finding NEC sections, OSHA rules, NFPA 70E safety requirements, NFPA 72 alarm provisions, IRC residential requirements, formulas, and theory concepts before the exam session. Organized highlighting and permanent tabs can help reduce wasted time during the test.
-
-Pass Your NASCLA Exam Prep supports students by promoting structured study habits, topic-by-topic review, book organization, timed lookup practice, and realistic confidence building. The goal is to help candidates understand the materials, improve familiarity with the references, and approach the Arizona contractor licensing process with a stronger preparation foundation.
-
-Pass Your NASCLA Exam Prep does not guarantee passing, licensing approval, state approval, or exam outcomes. The value of preparation comes from consistent study, correct reference materials, and disciplined practice before test day.
 
 ## Frequently asked questions
 

@@ -55,71 +55,6 @@ All books are highlighted and tabbed for exam preparation. Please allow up to 15
 - **Refundable Book Deposit:** $1,000.
 - **Total Initial Payment:** $4,799.
 
-## Exam Details
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is accepted by the North Carolina Licensing Board for General Contractors for the Building classification. The examination is administered through the NASCLA examination program and is designed to test commercial general building knowledge across multiple construction disciplines.
-
-The NASCLA examination contains **115 scored questions**. Candidates must answer at least **81 questions correctly** to pass. Candidates receive **330 minutes, or 5 hours and 30 minutes**, to complete the examination.
-
-The current NASCLA examination content outline includes:
-
-- **General Requirements:** 25 questions
-- **Site Construction:** 15 questions
-- **Concrete:** 6 questions
-- **Masonry:** 4 questions
-- **Metals:** 6 questions
-- **Wood:** 5 questions
-- **Thermal and Moisture Protection:** 5 questions
-- **Doors, Windows, and Glazing:** 4 questions
-- **Finishes:** 5 questions
-- **Mechanical and Plumbing Systems:** 6 questions
-- **Electrical Systems:** 3 questions
-- **Procurement and Contracting Requirements:** 31 questions
-
-The examination requires candidates to combine practical commercial construction knowledge with technical reference skills. Subjects can involve codes, project management, jobsite operations, safety, concrete, masonry, structural systems, accessibility, building envelopes, sitework, and construction contracts.
-
-North Carolina applicants using NASCLA must also satisfy the Board's state-specific examination requirement covering North Carolina law, rules, and building code before licensure. These state-focused requirements should be studied separately from the national NASCLA trade examination.
-
-## Open Book Test
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is an **open book test**. Candidates may use the permitted reference materials identified for the examination under the testing provider's current rules.
-
-Because the NASCLA examination uses a substantial reference library, preparation should include repeated practice locating information. Candidates should learn which books correspond with specific subjects and become familiar with indexes, code chapters, tables, definitions, technical standards, and trade terminology.
-
-All books included with The 1 Package are highlighted and tabbed for exam preparation. The prepared books can help candidates organize their study sessions around efficient reference navigation rather than beginning with an unfamiliar collection of technical publications.
-
-A useful open-book strategy is to identify the subject first, select the most likely reference, and then use the index, table of contents, chapter structure, or prepared tabs to narrow the search. Practicing this process can help candidates work more efficiently within the examination's time limit.
-
-## Licensing Steps
-
-The North Carolina Licensing Board for General Contractors administers general contractor licensing. Applicants using the NASCLA examination must still complete the Board's application and qualification requirements before receiving a North Carolina license.
-
-1. **Determine the appropriate classification.** North Carolina accepts the NASCLA Commercial General Building Contractor examination for the Building classification.
-2. **Select the desired license limitation.** Applicants choose Limited, Intermediate, or Unlimited based on the size of projects the business intends to undertake and the financial qualification it can meet.
-3. **Identify a qualifier.** The applicant must identify an individual who holds an examination credential accepted by the Board and who will serve as the qualifier for the license.
-4. **Complete the NASCLA examination.** Candidates choosing the NASCLA pathway take the NASCLA Commercial General Building Contractor examination before using the result for North Carolina qualification.
-5. **Submit the North Carolina license application.** New license applications are submitted through the Board's licensing system with the required business, qualifier, financial, and supporting information.
-6. **Complete the North Carolina state-specific examination requirement.** Applicants using NASCLA must pass the Board's North Carolina law, rule, and building code examination before licensure.
-7. **Meet financial responsibility requirements.** The applicant must satisfy the financial standards associated with the selected Limited, Intermediate, or Unlimited limitation.
-8. **Complete applicable background requirements.** New applicants and qualifying individuals are subject to the background-check provisions established by the Board.
-9. **Complete Board review.** The North Carolina Licensing Board for General Contractors reviews the application and supporting qualifications before issuing the license.
-
-Application Service is included with The 1 Package to help organize the licensing workflow while candidates prepare for the examination and establish the contracting business.
-
-## State Requirements
-
-North Carolina requires a general contractor license when the value of a covered construction project is **$40,000 or more**. The licensing requirement applies to covered building, highway, public utilities, grading, and other qualifying construction work.
-
-The North Carolina **Building Contractor** classification includes commercial, industrial, institutional, public, private, and residential building construction. Its scope also includes qualifying sitework, grading, paving, storm drainage, retaining and screen walls, accessory structures, recreational facilities, and several specialty construction areas identified by Board rules.
-
-North Carolina licenses are also divided by monetary limitation. A **Limited License** permits projects valued up to **$750,000** each. An **Intermediate License** permits projects valued up to **$1,500,000** each. An **Unlimited License** does not restrict the value of an individual project.
-
-Financial requirements differ by limitation. Limited applicants must have current assets exceeding current liabilities by at least **$17,000** or total net worth of at least **$80,000**. Intermediate applicants must demonstrate at least **$75,000** in working capital. Unlimited applicants must demonstrate at least **$150,000** in working capital. North Carolina rules also provide qualifying surety-bond alternatives for these financial requirements.
-
-Applicants must be at least **18 years old**, demonstrate financial responsibility, submit the appropriate application, and satisfy the Board's character and background requirements.
-
-NASCLA qualification does not itself authorize contracting in North Carolina. The examination credential is used as part of the licensing process, and the contractor must receive the appropriate North Carolina license before undertaking work that requires licensure.
-
 ## Reference Books
 
 - **Included Book:** Contractor’s Guide to Business, Law and Project Management - North Carolina General Contractors Edition, 10th Edition
@@ -178,26 +113,6 @@ Covers concrete materials, preparation, placement, finishing, workmanship, and q
 Addresses exterior insulation and finish systems and EIFS assemblies incorporating drainage.
 - **Included Book:** Developing Your Stormwater Pollution Prevention Plan – A Guide for Construction Sites, United States Environmental Protection Agency
 Provides construction-site guidance for developing and implementing stormwater pollution prevention plans.
-
-## Test Information and Study Materials
-
-North Carolina NASCLA preparation should combine commercial construction study with state-specific licensing review. Candidates can organize the NASCLA references by subject and develop a consistent method for locating answers during timed practice.
-
-The International Building Code supports general commercial code preparation, while 29 CFR Part 1926 addresses federal construction safety. Concrete preparation can combine ACI 318 with practical concrete references. Other books support masonry, roofing, steel construction, wood trusses, accessibility, excavation, gypsum systems, mechanical and electrical construction, and project management.
-
-North Carolina-specific preparation should include contractor business and law material, excavation safety, sedimentation-control regulations, and the statutory requirements included in the state reference materials.
-
-The included **1 year of course access** provides time for organized study guidance, trade-focused review, practice-oriented preparation, and reference-navigation exercises. Candidates can build a steady study schedule and revisit difficult subjects throughout the preparation period.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps North Carolina contractor candidates combine exam preparation, reference navigation, licensing assistance, and business setup within one structured package. The goal is to help candidates address both the technical examination requirements and the practical business responsibilities associated with becoming a licensed contractor.
-
-The highlighted and tabbed books support efficient reference-navigation practice. The course provides organized study guidance, commercial construction review, practice-oriented preparation, and a confidence-building study structure that candidates can follow throughout their 1-year course-access period.
-
-Application Service helps organize the North Carolina licensing workflow. Business Formation assistance supports establishing an LLC or corporation, while EIN Filing with the IRS helps the business obtain the federal tax identification number used for business banking, tax administration, hiring employees, and professional operation.
-
-Contractor Compliance Guidance adds assistance understanding North Carolina contractor requirements as the business moves toward licensing and operation. Together, these services make The 1 Package a comprehensive solution for candidates pursuing the North Carolina Building Contractor classification through the NASCLA pathway.
 
 ## Does North Carolina accept the NASCLA Commercial General Building Contractor exam?
 

@@ -54,60 +54,6 @@ The commercial NASCLA examination reaches across numerous construction disciplin
 - **Total Initial Payment:** $3,964.
 - **Order Processing:** Please allow an additional 15 business days for highlighted and tabbed book package orders.
 
-## Exam Details
-
-Oregon candidates using the NASCLA pathway should prepare for two distinct areas: the **NASCLA Accredited Examination for Commercial General Building Contractors** and Oregon's separate contractor examination covering state laws, rules, and business practices.
-
-- **NASCLA Exam:** Accredited Examination for Commercial General Building Contractors
-- **NASCLA Questions:** 115
-- **NASCLA Time Allowed:** 330 minutes
-- **NASCLA Minimum Passing Score:** 81 correct answers, equivalent to 70%
-- **Oregon Exam:** Laws, rules, and business practices examination
-- **Oregon Exam Questions:** 80 multiple-choice questions
-- **Oregon Exam Time Allowed:** 3 hours
-- **Oregon Passing Score:** 70%, or 56 correct answers
-
-Applicants who have already passed the NASCLA Commercial General Building Contractor examination can provide their NASCLA transcript to the Oregon Construction Contractors Board. This allows them to become eligible for the Oregon examination without completing the standard 16-hour pre-license training.
-
-The Oregon examination is based on the Oregon version of the NASCLA Contractors Guide to Business, Law and Project Management. The **NASCLA Oregon Construction Contractors, 2nd Edition** included with this rental package therefore plays an important role in Oregon-specific preparation.
-
-## Open Book Test
-
-The Oregon contractor examination is an **Open Book Test**. Candidates may use the approved Oregon NASCLA contractor manual during the examination.
-
-The Oregon manual may be highlighted, underlined, tabbed, and indexed before the examination. Handwritten notes may also be made in the manual before testing. Candidates may not write, highlight, underline, or index material during the examination itself, and loose papers are not permitted in the testing facility.
-
-Open-book testing rewards preparation rather than random searching. Knowing that a book is available does not help if you cannot locate the information efficiently. Candidates should practice navigating the manual before test day so they understand the chapter structure, terminology, index, and placement of important Oregon laws and business-practice topics.
-
-The same navigation principle applies to NASCLA commercial preparation. When a question concerns OSHA requirements, you should immediately know which reference to consult. Accessibility questions should point you toward ICC A117.1. Structural concrete questions may require ACI materials, while building-code questions may require navigation of the International Building Code.
-
-The highlighted and tabbed books included with this Ultimate package provide an organized starting point. Repeated practice with the reference library can help you develop a faster find-and-confirm method instead of searching through multiple unfamiliar books for every question.
-
-## Licensing Steps
-
-1. **Pass the NASCLA commercial examination when using the NASCLA pathway.** Complete the NASCLA Accredited Examination for Commercial General Building Contractors.
-2. **Provide your NASCLA transcript to the Oregon Construction Contractors Board.** NASCLA-qualified candidates submit their passing transcript to establish eligibility for the Oregon examination.
-3. **Prepare for the Oregon laws, rules, and business-practices exam.** NASCLA-qualified candidates are exempt from the standard 16-hour pre-license training but must still pass Oregon's contractor examination.
-4. **Select the Responsible Managing Individual.** Most Oregon endorsements require an RMI who manages or supervises the business's construction activities and satisfies the applicable examination requirement.
-5. **Determine the appropriate endorsement.** Choose the Oregon endorsement that matches the type of contracting work the business intends to perform.
-6. **Establish the business structure.** Register the applicable corporation, LLC, or assumed business name when required.
-7. **Obtain the required surety bond.** Oregon contractors must provide the bond amount applicable to their endorsement.
-8. **Obtain general liability insurance.** Applicants must provide proof of the required liability coverage.
-9. **Address workers' compensation requirements when applicable.** Contractors with employees must meet applicable workers' compensation obligations.
-10. **Submit the Oregon CCB license application.** Complete the application and submit the required supporting materials after satisfying the applicable examination requirements.
-
-## State Requirements
-
-Construction contractor licensing in Oregon is administered by the **Oregon Construction Contractors Board**. Contractors must complete the applicable CCB licensing requirements before operating under an Oregon contractor license.
-
-Most endorsements require a Responsible Managing Individual. The RMI must be an owner or employee of the business and have management or supervisory authority over the business's construction activities.
-
-Oregon provides a specific pathway for applicants who have already passed the NASCLA Accredited Examination for Commercial General Building Contractors. These candidates are exempt from the standard 16-hour Oregon pre-license training requirement but must still complete the Oregon examination covering laws, rules, and business practices.
-
-After passing the applicable Oregon examination, candidates continue through the licensing process. This includes selecting an endorsement, establishing the business entity when applicable, obtaining the required surety bond and general liability insurance, meeting workers' compensation requirements when applicable, and submitting the CCB application.
-
-Oregon requires candidates to apply for the CCB license within 24 months of passing the Oregon examination.
-
 ## Reference Books
 
 - **Included Book: NASCLA Oregon Construction Contractors, 2nd Edition**
@@ -160,36 +106,6 @@ Reviews concrete planning, placement, finishing, quality practices, and proper c
 Provides standards addressing exterior insulation and finish systems and systems incorporating drainage.
 - **Included Book: Developing Your Stormwater Pollution Prevention Plan – A Guide for Construction Sites, United States Environmental Protection Agency**
 Provides guidance for developing and implementing stormwater pollution prevention plans for construction sites.
-
-## Test Information and Study Materials
-
-This Ultimate package includes **1 year of course access**, giving candidates an extended preparation period for working through commercial construction material and Oregon-specific exam requirements.
-
-**Separate your NASCLA and Oregon preparation.** The NASCLA examination focuses on broad commercial construction knowledge, while Oregon's examination focuses on state laws, rules, and business practices. Treat each examination as a distinct study objective.
-
-**Use the course with the reference books.** Review a construction topic through the online course and then locate that information in the corresponding reference. This strengthens both subject knowledge and open-book navigation.
-
-**Become familiar with the Oregon manual.** Oregon's examination is based on the Oregon NASCLA contractor guide. Learn its index, chapters, terminology, and major business and law topics before testing.
-
-**Practice find-and-confirm navigation.** Determine what a question is testing before opening a book. Choose the most relevant reference, locate the specific information, confirm the answer, and continue.
-
-**Train under timed conditions.** Timed practice helps develop better pacing and teaches you when a lookup is taking too long. Both NASCLA and Oregon examinations require disciplined use of the available testing time.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps Oregon contractor candidates approach licensing preparation through an organized combination of trade review, reference navigation, practice-oriented study, and application support.
-
-**Organized study guidance** helps divide the large NASCLA commercial construction scope into manageable areas while keeping Oregon-specific laws and business practices organized separately.
-
-**Trade-focused review** reinforces construction knowledge across project management, safety, concrete, masonry, carpentry, roofing, structural systems, accessibility, building codes, and additional commercial construction areas.
-
-**Practice-oriented preparation** helps candidates apply what they study instead of relying only on passive reading. Working through exam-focused questions can strengthen recognition of the construction principles being tested.
-
-**Reference navigation** supports efficient open-book preparation. Regular use of the highlighted and tabbed books helps candidates become familiar with indexes, chapter structures, standards, technical tables, and code provisions.
-
-**Confidence-building study structure** develops through repetition and a consistent preparation routine. With **1 year of course access**, candidates have additional time to review material and build familiarity with both the commercial construction references and Oregon-specific contractor manual.
-
-**Application Service** is included with the Ultimate package, bringing licensing application support together with your books and exam preparation resources.
 
 ## What Is Included in the Oregon NASCLA Ultimate Exam Prep Rental Package?
 

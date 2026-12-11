@@ -41,65 +41,6 @@ Practice electrical calculations, review code provisions, explore installation m
 
 **Explore ACE:** [Discover Your Personal AI Exam Coach](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach).
 
-## Exam Details
-
-The official examination is the **NASCLA Accredited Trade Examination for Electrical Contractors (Master Electrician/Unlimited Electrician)**.
-
-This examination evaluates advanced electrical trade knowledge and construction management principles relevant to electrical contracting businesses.
-
-NASCLA develops its accredited electrical examinations for acceptance by participating licensing agencies. Tennessee's Board for Licensing Contractors participates in the NASCLA Electrical Examination Program for the Electrical Contractor/Master Electrician examination.
-
-- **Examination:** NASCLA Accredited Trade Examination for Electrical Contractors.
-- **Examination Category:** Master Electrician/Unlimited Electrician.
-- **Examination Sponsor:** National Association of State Contractors Licensing Agencies (NASCLA).
-- **Tennessee Licensing Authority:** Tennessee Board for Licensing Contractors.
-- **Scored Questions:** 100 multiple-choice questions.
-- **Additional Questions:** 10 unscored experimental questions.
-- **Passing Requirement:** 75 correct answers out of 100 scored questions.
-- **Time Allowed:** 270 minutes, or 4 hours and 30 minutes.
-- **Examination Format:** Open book.
-- **Testing Method:** Computer-based examination.
-- **Primary Electrical Code:** National Electrical Code, 2020 or 2023 Edition.
-
-The examination covers electrical project design, management, safety, electrical theory, code requirements, wiring protection, electrical materials, general equipment, specialized installations, and communication systems.
-
-The NASCLA Master Electrical Contractor examination is separate from the NASCLA Journeyman Electrician examination and Tennessee's Limited Licensed Electrician examination.
-
-## Open Book Test
-
-The **NASCLA Master Electrical Contractor examination is an open book test**. Candidates may use authorized reference publications identified in the examination program's candidate information bulletin.
-
-Open book testing requires electrical knowledge and efficient reference navigation. Candidates must understand technical terminology, recognize the installation described, and locate applicable code provisions within the examination time limit.
-
-For example, a question involving motor protection may require different NEC articles from a question addressing conductor ampacity, service equipment, grounding, or specialized electrical installations.
-
-Authorized books may be highlighted, underlined, and indexed with permanent tabs. Handwritten notes, removable tabs, Post-it notes, and inserted papers are not permitted.
-
-Candidates must supply their own authorized reference publications. The testing center provides a physical diagram and blueprint packet for applicable examination questions.
-
-Practice using indexes, definitions, code tables, technical illustrations, and electrical calculation references before testing.
-
-Become familiar with locating information in the National Electrical Code, NFPA 70E, OSHA regulations, and supporting electrical publications.
-
-ACE encourages candidates to strengthen reference-navigation skills through guided explanations and practice-oriented learning. The AI tutor is designed for examination preparation rather than use during a proctored test.
-
-## Licensing Steps
-
-Using the NASCLA Master Electrical Contractor examination toward Tennessee licensing involves completing the applicable examination and satisfying the Tennessee Board for Licensing Contractors' licensing requirements.
-
-1. **Identify your licensing goal:** Review Tennessee's CE Electrical Contractor classification and the scope of electrical contracting work you intend to perform.
-2. **Select the examination pathway:** Determine whether the NASCLA Master Electrical Contractor examination meets the applicable trade examination requirement.
-3. **Prepare for technical testing:** Study electrical theory, calculations, NEC requirements, motors, wiring, grounding, and safety.
-4. **Study authorized references:** Become familiar with the designated electrical code, safety standards, and technical publications.
-5. **Complete examination registration:** Follow the applicable NASCLA examination authorization and scheduling procedures.
-6. **Pass the trade examination:** Achieve the required passing result.
-7. **Arrange transcript reporting:** Use NASCLA's National Examination Database when submitting results to an accepting licensing agency.
-8. **Complete Tennessee Business and Law:** Satisfy the separate examination requirement applicable to new Tennessee contractor license applicants.
-9. **Prepare business documents:** Assemble the financial and supporting materials required for contractor licensing.
-10. **Obtain licensing approval:** Complete the Board's application process and receive the appropriate classification and monetary limit.
-
-Passing the NASCLA examination does not automatically issue a contractor license. Each participating licensing authority establishes its own application and qualification requirements.
-
 ## Tennessee State Requirements
 
 The Tennessee Board for Licensing Contractors regulates electrical contractors under Tennessee Code Annotated, Title 62, Chapter 6, and applicable administrative rules.
@@ -144,26 +85,6 @@ Provides electrical formulas, conductor information, technical tables, measureme
 Explains fundamental electrical theory and its application to National Electrical Code requirements.
 
 Become familiar with the organization of these books, especially the NEC, electrical safety publications, and calculation references.
-
-## Test Information and Study Materials
-
-The NASCLA Master Electrical Contractor examination contains 100 scored questions distributed across nine technical categories.
-
-- **Project Design and Management:** 8 questions.
-- **Safety:** 9 questions.
-- **Electrical Theory and Principles:** 11 questions.
-- **General Code Requirements:** 17 questions.
-- **Wiring and Protection:** 17 questions.
-- **Wiring Methods and Materials:** 16 questions.
-- **Equipment for General Use:** 13 questions.
-- **Special Occupancies, Equipment, and Conditions:** 8 questions.
-- **Communication Systems:** 1 question.
-
-**General Code Requirements and Wiring and Protection are the largest examination categories, with 17 questions each.** Wiring Methods and Materials follows with 16 questions.
-
-Together, these three categories account for 50 of the 100 scored questions, making them important priorities for focused preparation.
-
-The examination also evaluates electrical theory, equipment, workplace safety, and project management. A balanced study routine should include all nine categories.
 
 ## Electrical Theory and Advanced Calculations
 
@@ -292,22 +213,6 @@ This examination addresses contractor licensing, business organization, contract
 The NASCLA electrical examination includes project management topics, but Tennessee's separate Business and Law requirement remains part of the contractor licensing process.
 
 Preparing for technical electrical knowledge and business responsibilities supports a more complete approach to Tennessee electrical contractor licensing.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports electrical professionals through organized study guidance, trade-focused review, and practice-oriented contractor examination preparation.
-
-With ACE, students can explore personalized AI-supported learning designed to reinforce electrical knowledge, explain challenging topics, and encourage consistent study habits.
-
-The Tennessee NASCLA Master Electrical Contractor Exam Prep Free Demo Personal AI Tutor introduces preparation centered on electrical calculations, National Electrical Code requirements, wiring protection, grounding, bonding, electrical equipment, safety, and project management.
-
-ACE encourages candidates to identify challenging subjects, review technical explanations, and develop stronger problem-solving skills.
-
-Reference navigation is particularly important for an open book examination. Familiarity with the NEC, NFPA 70E, OSHA publications, electrical calculation references, and project management materials supports an organized study routine.
-
-Whether you are an experienced electrician, electrical supervisor, estimator, project manager, or aspiring Tennessee electrical contractor, the free ACE demo introduces an interactive way to begin preparation.
-
-**Explore NASCLA Master Electrical Contractor exam preparation with ACE by 1 Exam Prep.** Visit the [ACE Personal AI Exam Coach page](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach) to discover the learning experience.
 
 ## Frequently asked questions
 

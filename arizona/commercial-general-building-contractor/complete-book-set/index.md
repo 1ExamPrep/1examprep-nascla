@@ -38,65 +38,6 @@ The NASCLA exam is an open-book examination, but success requires more than brin
 
 This Arizona NASCLA Examination for Commercial General Building Contractors Complete Book Set is especially useful for qualifying parties, commercial general contractors, construction managers, business owners, project managers, superintendents, estimators, and builders preparing to meet the trade-exam portion of the Arizona licensing process.
 
-## Exam Details
-
-The NASCLA Accredited Examination for Commercial General Building Contractors contains 115 questions. Candidates are allowed 5-1/2 hours to complete the exam, and the minimum passing score is 81 correct answers.
-
-The exam content outline includes the following subject areas:
-
-- General Requirements
-- Site Construction
-- Concrete
-- Masonry
-- Metals
-- Wood
-- Thermal and Moisture Protection
-- Doors, Windows, and Glazing
-- Finishes
-- Mechanical and Plumbing Systems
-- Electrical Systems
-- Procurement and Contracting Requirements
-
-The exam may include questions based on listed references, trade knowledge, and general construction industry practices. Code questions are based on the code edition listed for the examination. For non-code references, candidates may study from later editions as they become available, but edition differences can affect how a topic is presented, so candidates should prepare from the references required for their exam whenever possible.
-
-The exam measures broad commercial construction knowledge rather than a single specialty trade. Candidates should understand how a commercial project is planned, estimated, contracted, scheduled, managed, built, inspected, and closed out. The questions may require practical construction knowledge, code lookup, reference navigation, plan interpretation, project coordination, and management judgment.
-
-Because the exam is timed, candidates should practice pacing. With 115 questions and 5-1/2 hours, candidates have less than three minutes per question on average. Some questions may be answered from knowledge, while others require looking up information in the correct reference. A strong preparation plan includes learning when to answer immediately, when to look up a question, and when to mark a question and return later.
-
-## Open Book Test
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is an open-book test. Candidates are responsible for bringing their own approved references to the examination center. The references are not provided at the testing center.
-
-Reference materials may be highlighted, underlined, and indexed before the examination session. They must otherwise be unmarked and may not contain additional papers, whether loose or attached. Candidates may not write, highlight, underline, or index references during the examination.
-
-References may be tabbed or indexed with permanent tabs only. Permanent tabs are the type of tabs that would tear the page if removed. Temporary tabs, including removable sticky notes or Post-It style tabs, are not allowed and must be removed before the exam begins.
-
-Candidates may use a silent, non-printing, non-programmable calculator in the examination center. A physical diagram or blueprint packet may also be issued at the testing center for use during the exam.
-
-Because this is an open-book exam with a large reference set, organization is a major part of preparation. Candidates should become familiar with the book titles, table of contents, indexes, topic sections, charts, tables, definitions, and code provisions before exam day. The goal is to reduce search time and increase confidence when moving from a question to the correct book.
-
-## Licensing Steps
-
-Arizona contractor licensing is handled by the Arizona Registrar of Contractors. Applicants pursuing a commercial general building license should review the current Arizona classification requirements and choose the exam path that matches the license classification they plan to obtain.
-
-Arizona applicants applying for the B-1 or B-2 General Commercial classifications may elect to take the NASCLA Accredited Examination for Commercial General Building Contractors as an option in place of the Arizona-specific trade examination. The NASCLA exam and the Arizona ROC General Commercial exam differ in content and structure, so candidates should select the exam that best supports their licensing and business goals.
-
-After passing the NASCLA commercial general building exam, candidates may use NASCLA’s National Examination Database to transmit exam results to participating agencies that accept the exam. Arizona has accepted this NASCLA exam option for the B-1 and B-2 General Commercial classifications, with transcript timing requirements applying to the application process.
-
-Passing the NASCLA exam does not automatically issue an Arizona contractor license. Applicants must still satisfy Arizona Registrar of Contractors licensing requirements, which may include the Arizona Statutes and Rules Exam, qualifying party information, business entity documentation, financial responsibility, bonding, background-related forms, and other state-required application documents.
-
-Once the required examination and application requirements are complete, the applicant submits the contractor license application to the Arizona Registrar of Contractors for review. The license is issued only after the state approves the application for the applicable classification.
-
-## State Requirements
-
-Arizona uses contractor license classifications to define the work a contractor may legally contract for and perform. The B-1 General Commercial Contractor classification is connected to general commercial building work, while the B-2 General Small Commercial Contractor classification is connected to smaller commercial projects within the state’s classification limits.
-
-The NASCLA commercial general building exam may be used as an alternative trade exam option for Arizona B-1 and B-2 General Commercial applicants. Candidates should apply for the classification that matches the work they intend to perform and should operate only within the scope of the license issued by the Arizona Registrar of Contractors.
-
-Commercial general building contractors coordinate multiple trades and construction disciplines. A general building license can involve project management responsibilities, subcontractor coordination, code compliance, safety responsibilities, scheduling, procurement, contract administration, and quality control. The exam reflects this broad role by covering both construction trade knowledge and project management topics.
-
-Some projects may require additional permits, inspections, specialty contractors, design professionals, utility coordination, or local jurisdiction approvals. Exam preparation is one part of the larger licensing and compliance process. Contractors should follow Arizona licensing rules and project requirements before bidding, contracting, or performing work.
-
 ## Reference Books
 
 This Arizona NASCLA Examination for Commercial General Building Contractors Complete Book Set includes the following references:
@@ -149,36 +90,6 @@ This concrete reference supports study of concrete materials, placement, finishi
 This stormwater reference supports preparation for erosion control, construction site runoff, pollution prevention planning, best management practices, inspection concepts, and environmental compliance.
 - **ANSI/EIMA 99-A-2017: Standard for Exterior Insulation and Finish Systems (EIFS) and EIFS with Drainage, 2017**
 This EIFS standard supports study of exterior insulation and finish systems, drainage EIFS, materials, installation requirements, design considerations, and performance expectations for exterior wall assemblies.
-
-## Test Information and Study Materials
-
-Preparation for the NASCLA commercial general building exam should begin with the content outline. The outline covers general requirements, site construction, concrete, masonry, metals, wood, thermal and moisture protection, doors and glazing, finishes, mechanical and plumbing systems, electrical systems, and procurement and contracting requirements. Each of these areas connects to one or more books in this complete set.
-
-General requirements and procurement topics should be studied through the project management, jobsite management, and NASCLA business references. Candidates should review contracts, bidding, estimating, scheduling, submittals, change orders, documentation, quality control, safety planning, closeout, risk, insurance, bonding, and project administration.
-
-Site construction preparation should include excavation, pipe work, stormwater pollution prevention, soils, grading, erosion control, drainage, trenching, underground work, and site safety. The Pipe and Excavation Contracting reference and the EPA stormwater guide are important for this part of the exam.
-
-Concrete study should include ACI requirements, reinforcing bars, post-tensioning fundamentals, precast concrete erection, concrete quality, placement, finishing, curing, tolerances, forms, reinforcement, inspection, and field procedures. Because commercial construction often involves several concrete systems, candidates should be comfortable using multiple concrete references.
-
-Masonry, metals, wood, roofing, gypsum, EIFS, doors, windows, glazing, finishes, mechanical systems, plumbing systems, and electrical systems should each receive focused study time. General contractors are tested on coordination and construction knowledge across multiple trades, so candidates should understand how different building systems connect on a commercial project.
-
-Building code preparation should include the International Building Code and ICC A117.1 accessibility standard. Candidates should become familiar with code organization, definitions, occupancy concepts, construction types, fire-resistance requirements, means of egress, accessibility coordination, materials, and general building safety provisions.
-
-Safety preparation should include OSHA construction standards and trade-specific jobsite hazards. Candidates should review fall protection, scaffolding, ladders, excavations, cranes and rigging concepts, personal protective equipment, hazard communication, silica-related concerns, tools, electrical safety awareness, material handling, and safe construction operations.
-
-Because the exam uses a large reference set, candidates should practice book selection. A major part of test performance is identifying which reference is most likely to contain the answer. Timed practice should include moving from question topic to book, then from book to index, table, chapter, or standard section.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps commercial general contractor candidates prepare with organized study guidance, trade-focused review, reference navigation support, practice-oriented preparation, and confidence-building structure. For the Arizona NASCLA Examination for Commercial General Building Contractors, candidates need a plan that covers a large reference set and a wide range of construction management and trade topics.
-
-This exam requires broad preparation. Candidates must study jobsite management, project management, business and law concepts, OSHA safety, building code requirements, accessibility, site construction, concrete, masonry, metals, wood, roofing, finishes, gypsum systems, EIFS, mechanical systems, electrical systems, plumbing systems, and environmental controls. Pass Your NASCLA Exam Prep helps students organize those subjects into a practical study path.
-
-Open-book exams reward candidates who know how to use their books. Reference navigation improves with repetition. Candidates should practice finding code provisions, OSHA rules, concrete requirements, steel deck information, masonry guidance, roofing estimating topics, accessibility rules, and project management concepts before exam day. Organized highlighting, permanent tabs, and repeated lookup practice can help reduce wasted time during the test.
-
-Pass Your NASCLA Exam Prep supports students by encouraging topic-by-topic review, book organization, timed practice, reference familiarity, and realistic exam preparation habits. The goal is to help candidates understand the material, improve their ability to work through the books, and approach the Arizona contractor licensing process with a stronger preparation foundation.
-
-Pass Your NASCLA Exam Prep does not guarantee passing, licensing approval, state approval, or exam outcomes. The value of preparation comes from consistent study, correct reference materials, and disciplined practice before test day.
 
 ## Frequently asked questions
 

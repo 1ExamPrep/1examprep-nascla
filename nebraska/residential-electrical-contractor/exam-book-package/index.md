@@ -49,84 +49,6 @@ This book package includes the National Electrical Code 2023, OSHA 29 CFR Part 1
 
 The package provides references for electrical code navigation, electrical theory, calculations, safety, residential construction, fire alarm systems, product safety communication, contractor business practices, and project management. Using the references together helps candidates build a broader understanding of residential electrical work and develop a consistent open-book study routine.
 
-## Exam Details
-
-The NASCLA Accredited Electrical Examination Program offers standardized examinations for Electrical Contractors or Master Electricians, Journeyman Electricians, and **Residential Electrical Contractors**. Nebraska is an administering state for all three electrical examination categories, including the Residential Electrical Contractor examination.
-
-Nebraska's participation has an important state-specific condition. Candidates who want the NASCLA examination accepted through Nebraska must take the examination **through the Nebraska State Electrical Division**. NASCLA also states that the examination date must be after August 1, 2025 for Nebraska acceptance.
-
-Once an applicant is approved for an examination through the Nebraska State Electrical Division, eligibility information is sent to **PSI**. PSI then provides scheduling information and access to the applicable candidate bulletin. Nebraska requires state approval before an applicant can schedule the applicable examination through PSI.
-
-Residential electrical preparation should address subjects such as:
-
-- Electrical theory and calculations
-- National Electrical Code requirements
-- Residential services and feeders
-- Branch circuits and dwelling-unit requirements
-- Grounding and bonding
-- Wiring and protection
-- Residential wiring methods
-- Electrical equipment and appliances
-- Electrical tools and test equipment
-- Construction and workplace safety
-- Emergency and fire alarm circuits
-- Residential construction requirements
-- Project design and management
-- Business, law, and contractor operations
-
-Nebraska's electrical examination information states that license examinations cover subjects including the **2023 National Electrical Code, Basic Electricity and Theory, the Nebraska State Electrical Act, and Emergency Circuits including Fire Alarm Circuits**. Candidates preparing for Nebraska licensure should therefore combine national electrical preparation with familiarity with Nebraska-specific electrical requirements.
-
-## Open Book Test
-
-The NASCLA Residential Electrical Contractor examination is an **open book test**. NASCLA identifies the Residential Electrical Contractor examination as one of the open-book examinations offered through its Accredited Electrical Examination Program.
-
-Open-book testing makes reference navigation an important part of exam preparation. Candidates should develop a repeatable method for identifying the subject of a question, selecting the appropriate reference, finding the relevant provision, table, definition, formula, or technical requirement, and applying the information correctly.
-
-The **National Electrical Code, NEC, 2023** deserves significant attention. Nebraska adopted the 2023 NEC effective August 1, 2024, and electrical examinations administered through the state moved to the 2023 NEC beginning on that date. Candidates should be comfortable using Article 100 definitions, the NEC index, chapters, individual articles, tables, exceptions, notes, and cross-references.
-
-Residential NEC preparation should include services, feeders, branch circuits, dwelling-unit load calculations, conductor sizing, overcurrent protection, grounding and bonding, receptacles, lighting outlets, wiring methods, boxes, raceways, cables, appliances, motors, equipment, and special systems.
-
-Electrical theory should be practiced alongside code navigation. Review voltage, current, resistance, power, Ohm's law, series and parallel circuits, alternating-current principles, motors, transformers, electrical loads, and practical calculations. Understanding the underlying electrical principle often helps a candidate determine where to look for the applicable requirement.
-
-OSHA 29 CFR Part 1926 supports construction-jobsite safety study, while NFPA 70E focuses on electrical safety in the workplace. NFPA 72 supports preparation involving fire alarm and signaling systems. The International Residential Code provides broader residential construction context.
-
-A productive open-book routine is to answer practice-oriented questions with the reference library available. Even when you believe you know the answer, locate the supporting information. Repeated navigation builds familiarity with the books while reinforcing technical knowledge.
-
-## Licensing Steps
-
-Passing the NASCLA Residential Electrical Contractor examination does not automatically issue a Nebraska Residential Journeyman Electrician license. Applicants must complete the Nebraska State Electrical Division licensing process and satisfy the state's experience and application requirements.
-
-1. **Review the Type RW license requirements.** Nebraska licenses Residential Journeyman Electricians under the Type RW classification.
-2. **Document qualifying electrical experience.** Applicants generally need three years of verifiable electrical experience acceptable to the Nebraska State Electrical Board.
-3. **Use qualifying education when applicable.** Nebraska permits an approved post-high-school electrical technology program to provide experience credit under the Board's rules.
-4. **Submit the Nebraska electrical license and examination application.** Nebraska must approve the applicant before examination eligibility is sent to PSI.
-5. **Prepare for the residential electrical examination.** Study the 2023 NEC, theory, safety, residential wiring, calculations, emergency and fire alarm circuits, and applicable state requirements.
-6. **Take the NASCLA examination through Nebraska.** For Nebraska acceptance, the NASCLA Residential Electrical Contractor examination must be taken through the Nebraska State Electrical Division and must have an examination date after August 1, 2025.
-7. **Complete Nebraska's state requirements.** Follow the Nebraska State Electrical Division instructions associated with the State Electrical Act and Board Rules.
-8. **Receive the license.** The Nebraska State Electrical Division issues the Residential Journeyman Electrician license after all applicable licensing requirements are satisfied.
-
-## State Requirements
-
-The **Nebraska State Electrical Division** regulates statewide electrical licensing. Nebraska's Residential Journeyman Electrician classification is identified as **Type RW**.
-
-An applicant for a Type RW Residential Journeyman Electrician license generally must have at least **three years of verifiable experience** acceptable to the Board in the electrical trade. Registration as an apprentice electrician during those years may constitute evidence of experience when approved by the Board.
-
-Nebraska also provides an education-based pathway. The current state application identifies eligibility with **two years of verifiable experience plus successful completion of a qualifying post-high-school electrical wiring course resulting in a Degree in Electrical Technology**. Board rules permit one year of experience credit for successful completion of an approved two-year post-high-school electrical course.
-
-The Type RW license is valid only for **residential installations**. Nebraska defines a residential installation as an installation intended for a single-family or two-family residential dwelling or a multifamily residential dwelling not larger than three stories in height.
-
-The Nebraska State Electrical Division notes that clubhouses at multifamily complexes must be wired by Type JA journeymen rather than under the residential Type RW classification.
-
-The current Nebraska application fee for a Residential Journeyman Electrician Type RW is **$90**. License issuance fees vary depending on the year in which the license is issued. For licenses issued in 2026, Nebraska currently lists a Type RW license fee of **$37.50**.
-
-Nebraska adopted the **2023 National Electrical Code** effective August 1, 2024. Electrical permits received by the State Electrical Division on or after that date are based on the 2023 NEC with Nebraska amendments, and electrical examinations moved to the 2023 NEC at the same time.
-
-The state also requires electrical license applicants to complete the applicable citizenship attestation requirement associated with verification of lawful presence before license issuance.
-
-Nebraska states that candidates who successfully pass a state electrical examination receive **six hours of continuing education credit** toward the continuing education needed for license renewal.
-
-The NASCLA examination pathway is not a substitute for Nebraska's licensing review. Experience, application approval, state requirements, and the scope of the Type RW license remain controlled by the Nebraska State Electrical Division.
-
 ## Reference Books
 
 - **National Electrical Code, NEC, 2023**
@@ -147,34 +69,6 @@ A study resource focused on electrical theory and the relationship between volta
 A safety standard addressing product safety signs and labels used to communicate hazards, warnings, cautions, and other important safety information.
 - **International Residential Code (IRC), 2024**
 A residential construction code reference supporting understanding of dwelling construction and the building conditions in which residential electrical systems are installed.
-
-## Test Information and Study Materials
-
-A strong Nebraska NASCLA Residential Electrician study plan should combine NEC navigation, electrical theory, calculations, safety, fire alarm knowledge, residential construction, contractor business topics, and Nebraska-specific electrical requirements.
-
-Begin with the **2023 National Electrical Code**. Nebraska specifically identifies the 2023 NEC as part of its electrical examination content. Focus on dwelling-unit services, feeders, branch circuits, load calculations, conductors, overcurrent protection, grounding and bonding, wiring methods, raceways, cables, boxes, appliances, motors, and equipment.
-
-Next, review electrical theory. Nebraska identifies Basic Electricity and Theory as an examination area. Practice voltage, current, resistance, power, Ohm's law, circuit relationships, electrical loads, transformers, motors, and practical calculations. Ugly's Electrical References and Understanding Electrical Theory for NEC Applications can reinforce these subjects.
-
-Safety study should combine OSHA 29 CFR Part 1926 with NFPA 70E. NFPA 72 supports preparation involving emergency and fire alarm circuits, another subject Nebraska identifies in its electrical examination information.
-
-The International Residential Code provides broader context for the construction of residential buildings. ANSI Z535.4-2023 adds product safety sign and labeling concepts, while the NASCLA Contractors Guide provides material related to contracts, estimating, project management, business operations, and contractor responsibilities.
-
-Practice with the references regularly. Identify the topic of a question, select the most appropriate book, locate the supporting requirement or formula, and apply it to the problem. This approach supports both technical understanding and the reference-navigation skills needed for an open-book examination.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports residential electrical candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. The Nebraska NASCLA Residential Electrician Exam Book Package provides the reference foundation needed to build a structured preparation routine.
-
-Trade-focused preparation helps candidates connect related subjects. A residential service question may involve electrical theory, dwelling-unit load calculations, conductor sizing, grounding and bonding, overcurrent protection, and multiple National Electrical Code provisions.
-
-Practice-oriented review encourages candidates to actively use the books instead of relying only on reading or memorization. Working through questions while locating the supporting provision, formula, or technical requirement helps reinforce both the underlying concept and the organization of the reference material.
-
-Reference navigation is especially useful for an open-book examination. Regularly using the NEC, OSHA regulations, NFPA standards, theory materials, residential code, and contractor guide helps candidates become more comfortable selecting the correct reference for each topic.
-
-The study structure also helps candidates identify subjects that deserve additional attention, including services, feeders, grounding and bonding, calculations, electrical theory, wiring methods, safety, fire alarm systems, residential construction, or contractor business topics.
-
-Pass Your NASCLA Exam Prep is designed to help candidates strengthen residential electrical knowledge, improve familiarity with the examination references, and develop an organized preparation process for the Nebraska NASCLA Residential Electrical Contractor examination.
 
 ## Does Nebraska participate in the NASCLA Residential Electrical Contractor examination program?
 

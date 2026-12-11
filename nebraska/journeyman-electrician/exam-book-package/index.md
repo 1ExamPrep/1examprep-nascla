@@ -37,74 +37,6 @@ Because the NASCLA Journeyman Electrician examination is open book, preparation 
 
 Nebraska currently uses the **2023 National Electrical Code** for electrical examinations. The Nebraska State Electrical Division adopted the 2023 NEC beginning August 1, 2024. Candidates preparing for current Nebraska electrical licensing should build familiarity with the 2023 code and with the broader electrical knowledge required for journeyman-level work.
 
-## Exam Details
-
-The NASCLA Accredited Journeyman Electrician examination is designed around the knowledge and skills required to perform electrical installation, maintenance, troubleshooting, and repair work in accordance with applicable electrical codes and standards. NASCLA developed its electrical examinations through a national occupational analysis involving electrical industry subject matter experts.
-
-The examination covers a broad range of journeyman-level topics, including:
-
-- Interpreting electrical plans and specifications
-- Basic electrical safety
-- Electrical theory and principles
-- Testing and troubleshooting
-- General electrical code requirements
-- Wiring and protection
-- Wiring methods and materials
-- Equipment for general use
-- Special occupancies and special equipment
-- Special conditions and communication systems
-
-Nebraska requires candidates using the NASCLA pathway to take the examination through the Nebraska State Electrical Division. NASCLA identifies Nebraska as an administering agency for the Journeyman Electrician examination, and the qualifying NASCLA examination date must be after August 1, 2025.
-
-The Nebraska State Electrical Division currently uses PSI for Electrical Contractor, Journeyman Electrician, and Residential Wireman examinations. After a candidate is approved for testing, eligibility information is sent to PSI and the candidate receives instructions for scheduling the examination.
-
-Nebraska also identifies several subjects that candidates should understand for electrical licensing examinations. These include the **2023 National Electrical Code**, basic electricity and theory, the Nebraska State Electrical Act, and emergency circuits, including fire alarm circuits. A thorough understanding of the NEC remains a major component of electrical examination preparation.
-
-Passing the examination is one component of the licensing process. The Nebraska State Electrical Division separately evaluates the applicant's qualifying experience, application materials, and licensing eligibility before a Journeyman Electrician license is issued.
-
-## Open Book Test
-
-The NASCLA Accredited Journeyman Electrician examination is an **open book test**. Authorized reference materials may be used under the applicable NASCLA, Nebraska State Electrical Division, and testing-provider rules.
-
-Open-book testing makes reference navigation an important part of preparation. Candidates should be able to recognize the subject of a question, decide which book contains the relevant information, locate the proper rule or technical concept, and apply that information efficiently.
-
-The **2023 National Electrical Code** should become one of your most familiar study tools. Practice using the index, Article 100 definitions, chapter organization, tables, cross-references, and equipment-specific articles. Become comfortable locating rules involving branch circuits, feeders, services, grounding and bonding, overcurrent protection, wiring methods, motors, equipment, and special occupancies.
-
-The other references should also be incorporated into regular study. OSHA 29 CFR Part 1926 covers construction-industry safety requirements. OSHA 29 CFR 1910 addresses general-industry workplace safety. NFPA 70E focuses on electrical safety in the workplace. NFPA 72 supports fire alarm and signaling-system preparation. Ugly's Electrical References provides formulas, calculations, tables, and field information, while Understanding Electrical Theory for NEC Applications helps reinforce the electrical principles behind code-based problems.
-
-A productive open-book study method is to identify the topic before opening a reference. Decide which book should contain the information, navigate to the appropriate section, and then confirm your answer. Repeating that process helps build efficient exam-reference habits instead of relying on random searches during testing.
-
-## Licensing Steps
-
-Passing the NASCLA Journeyman Electrician examination does not automatically issue a Nebraska Journeyman Electrician license. Candidates must complete the licensing process administered by the Nebraska State Electrical Division.
-
-1. **Review Nebraska Journeyman Electrician qualifications.** Determine whether your electrical work experience or education meets the State Electrical Board's requirements.
-2. **Document your qualifying experience.** Nebraska requires verifiable electrical trade experience acceptable to the Board.
-3. **Submit the applicable examination application.** Apply through the Nebraska State Electrical Division and provide the required supporting information.
-4. **Receive approval to test.** Nebraska evaluates qualifications before submitting approved candidate eligibility to PSI.
-5. **Prepare with the reference materials.** Study the 2023 NEC, electrical theory, OSHA standards, NFPA safety material, fire alarm requirements, and electrical calculation resources.
-6. **Take the NASCLA Journeyman Electrician examination through Nebraska.** For Nebraska acceptance, the NASCLA examination must be taken through the Nebraska State Electrical Division.
-7. **Complete the Nebraska licensing process.** After satisfying the examination requirement, complete any remaining licensing steps required by the State Electrical Division.
-8. **Maintain the license.** After licensure, comply with Nebraska renewal and continuing-education requirements.
-
-## State Requirements
-
-Nebraska Journeyman Electrician licensing is administered by the **Nebraska State Electrical Division**. The state regulates electrical contractors, journeyman electricians, residential journeyman electricians, fire alarm installers, special installers, and apprentice electricians.
-
-An applicant for a Nebraska Journeyman Electrician license generally must have at least **four years, or 8,000 hours, of verifiable electrical trade experience** acceptable to the State Electrical Board.
-
-Nebraska also recognizes an education-based pathway. A candidate may receive one year of work-experience credit for successful completion of an approved two-year post-high-school electrical course resulting in an Associate's degree in Electrical Technology. Under that pathway, an applicant may qualify with three years of acceptable verifiable experience together with the qualifying degree.
-
-Applicants using the education credit must provide documentation of the Associate's degree when submitting the licensing application. Nebraska may also grant work-experience credit for qualified electrical experience obtained through military service.
-
-Work-experience verification is an important part of the application process. Applicants must provide complete mailing information for current and previous employers, and verification letters from employers must be submitted on company letterhead. Incomplete experience documentation can result in application problems.
-
-Nebraska also distinguishes between unrestricted and restricted Journeyman Electrician licenses based on qualifying experience obtained within the state. If an applicant has fewer than **4,000 hours of verifiable electrical experience in Nebraska**, the resulting Nebraska Journeyman Electrician license is restricted and is not eligible for reciprocity with another state.
-
-The Nebraska State Electrical Board maintains reciprocal Journeyman Electrician licensing agreements with several other states. Reciprocity is separate from the NASCLA examination pathway and depends on the applicant's existing license history and Nebraska's current reciprocal licensing requirements.
-
-Nebraska electrical examinations use the 2023 National Electrical Code. The State Electrical Division adopted the 2023 NEC beginning August 1, 2024, and current electrical exam preparation should reflect that code edition.
-
 ## Reference Books
 
 The Nebraska NASCLA Journeyman Electrician Exam Book Package includes the following electrical references:
@@ -123,38 +55,6 @@ A compact electrical field reference containing frequently used formulas, tables
 A fire alarm and signaling systems reference covering detection, initiating devices, notification, signaling functions, and related system requirements.
 - **Understanding Electrical Theory for NEC Applications**
 A study reference focused on strengthening electrical theory knowledge and connecting fundamental electrical principles with practical National Electrical Code applications and calculations.
-
-## Test Information and Study Materials
-
-A productive Nebraska NASCLA Journeyman Electrician study strategy should combine National Electrical Code navigation with electrical theory, safety, calculations, troubleshooting, and practical installation knowledge. This reference package provides materials that support those major preparation areas.
-
-Start with the **2023 National Electrical Code**. Practice locating rules for branch circuits, feeders, services, conductor sizing, grounding and bonding, overcurrent protection, raceways, cables, boxes, fittings, electrical equipment, and special installations. The goal should be to understand how the NEC is organized rather than attempting to memorize every section.
-
-Nebraska specifically identifies basic electricity and theory as part of its electrical examination framework. Use Understanding Electrical Theory for NEC Applications to reinforce voltage, current, resistance, power, series and parallel circuits, loads, conductors, transformers, motors, and other fundamental electrical concepts.
-
-Ugly's Electrical References can support formula and calculation review. Practice recognizing which electrical relationship applies to a problem and how the available information should be used instead of memorizing individual calculation examples.
-
-Safety preparation should include OSHA 29 CFR Part 1926, OSHA 29 CFR 1910, and NFPA 70E. These references cover different aspects of construction safety, general workplace requirements, and electrical safety practices. Journeyman electricians need to understand both installation requirements and the safe practices associated with performing electrical work.
-
-Nebraska also identifies emergency circuits and fire alarm circuits as examination subjects. NFPA 72 provides an important reference for fire alarm and signaling systems and should be incorporated into preparation involving detection, notification, initiating devices, and related systems.
-
-Testing and troubleshooting should also be part of your study routine. Review voltage, resistance, current, continuity, circuit behavior, and the use of electrical test equipment. A logical troubleshooting method can help with practical questions that cannot be answered simply by locating one NEC section.
-
-Use the books while working practice problems. Identify the subject, choose the reference most likely to apply, locate the relevant section, and use the material to support the answer. This approach helps strengthen technical understanding while also developing the navigation skills needed for an open-book examination.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps candidates organize electrical exam preparation around trade-focused review, reference navigation, practical study, and a consistent preparation structure. A complete book package gives Nebraska candidates a reference library that can support study across the major areas involved in journeyman electrical testing.
-
-The 2023 National Electrical Code can become the center of your code-navigation preparation. Electrical theory materials help explain the principles behind calculations and installations. OSHA and NFPA safety references support workplace and jobsite safety review, while NFPA 72 expands preparation into fire alarm and signaling-system topics.
-
-Pass Your NASCLA Exam Prep emphasizes using references actively rather than treating them as books that only need to be read. On an open-book examination, knowing where information is located and understanding how to navigate between references can be an important part of an effective testing strategy.
-
-Practice-oriented preparation can help identify areas that deserve additional review. If grounding and bonding, conductor calculations, motors, fire alarms, OSHA requirements, troubleshooting, or wiring methods remain challenging, the reference package gives you dedicated resources to revisit those subjects.
-
-A structured preparation routine brings the materials together. Work through electrical topics, use the books to support your answers, return to unfamiliar code sections, and practice locating information under realistic study conditions.
-
-Pass Your NASCLA Exam Prep supports students through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. The goal is to help candidates strengthen electrical knowledge, become more familiar with the reference library, and approach the Nebraska NASCLA Journeyman Electrician examination with a more organized preparation process.
 
 ## Does Nebraska accept the NASCLA Journeyman Electrician examination?
 

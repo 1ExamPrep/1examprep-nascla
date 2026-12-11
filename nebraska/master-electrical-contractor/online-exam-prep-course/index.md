@@ -37,64 +37,6 @@ The NASCLA electrical examination is built around the knowledge expected of elec
 
 Because the examination is open book, efficient navigation of the approved references is a critical preparation skill. Candidates should become comfortable determining which book applies to a question, finding the appropriate section or table, and applying the requirement accurately. The Nebraska NASCLA Master Electrical Contractor - Online Exam Prep helps organize preparation around those practical exam skills instead of relying on passive reading alone.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is designed for Electrical Contractors, Master Electricians, and Unlimited Electricians. Nebraska administers the NASCLA Electrical Contractor/Master Electrician examination through the Nebraska State Electrical Division and PSI testing system.
-
-- **Examination:** NASCLA Accredited Trade Examination for Electrical Contractors
-- **Nebraska Classification:** Electrical Contractor
-- **NASCLA Classification:** Electrical Contractors / Master Electricians / Unlimited Electricians
-- **Scored Questions:** 100
-- **Minimum Passing Score:** 70
-- **Time Allowed:** 270 minutes
-- **Exam Type:** Open book
-- **Testing Provider:** PSI
-
-The NASCLA electrical examination evaluates technical knowledge as well as the ability to apply electrical requirements to realistic situations. Candidates should prepare to interpret questions, perform calculations, locate supporting information, and select the correct answer based on Code requirements, electrical principles, and trade practices.
-
-The examination content includes electrical theory, safety, project design and management, general Code requirements, wiring and protection, wiring methods and materials, equipment for general use, special occupancies and equipment, and communication-related electrical systems. These subjects reflect the broad responsibilities associated with professional electrical contracting.
-
-Nebraska has adopted the 2023 National Electrical Code as its minimum electrical wiring standard, and Nebraska electrical examinations have been based on the 2023 NEC since August 1, 2024. Candidates preparing for the Nebraska licensing process should therefore be comfortable navigating the 2023 NEC.
-
-## Open Book Test
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is an open-book examination. Candidates may use approved reference materials during the test according to current NASCLA, Nebraska State Electrical Division, and PSI examination rules.
-
-An open-book exam still requires extensive preparation. The National Electrical Code and supporting references contain a large amount of technical material, and searching unfamiliar books during a timed test can quickly consume valuable minutes. Candidates should prepare by learning the structure of each major reference before exam day.
-
-Reference navigation should be practiced alongside technical study. Become familiar with the NEC index, definitions, chapters, articles, tables, exceptions, and cross-references. Practice locating requirements involving branch circuits, feeders, services, conductor sizing, grounding and bonding, overcurrent protection, raceways, cables, motors, transformers, equipment, and special electrical installations.
-
-Supporting references are also important. Electrical theory questions may require formulas or principles found in electrical textbooks. Safety questions can involve OSHA construction regulations or NFPA 70E. Project-management questions may draw from project-management and contractor references, while energy-related material may involve the applicable ASHRAE/IES standard.
-
-NASCLA examination guidance allows approved reference materials to be highlighted, underlined, and permanently indexed while otherwise remaining unmarked. Temporary tabs and additional loose or attached papers are not permitted. Candidates should follow the current examination bulletin when preparing books for testing.
-
-## Licensing Steps
-
-1. **Review Nebraska electrical contractor qualifications.** The Nebraska State Electrical Division administers electrical licensing and determines whether an applicant meets the qualifications for the Electrical Contractor license.
-2. **Document the required electrical experience.** Applicants must satisfy one of the experience pathways established by the Nebraska State Electrical Board.
-3. **Apply through the Nebraska State Electrical Division.** Nebraska requires candidates using the NASCLA Electrical Contractor/Master Electrician examination for this licensing pathway to take the examination through the Nebraska State Electrical Division.
-4. **Receive approval to test.** The State Electrical Division reviews examination applications and submits approved candidate eligibility to PSI.
-5. **Schedule the examination with PSI.** Approved candidates receive scheduling information from PSI and can select an available testing appointment.
-6. **Prepare for the open-book NASCLA examination.** Study electrical theory, NEC requirements, safety, project management, wiring methods, protection, equipment, and reference navigation.
-7. **Take and pass the examination.** Complete the NASCLA Electrical Contractor/Master Electrician examination administered through Nebraska's approved testing process.
-8. **Complete Nebraska licensing requirements.** After satisfying the examination requirement, submit any remaining licensing documentation and complete the Nebraska State Electrical Division's licensing process.
-
-## State Requirements
-
-Electrical licensing in Nebraska is administered by the Nebraska State Electrical Division under the State Electrical Board. Nebraska licenses electrical contractors, journeyman electricians, residential journeyman electricians, and other regulated electrical classifications.
-
-An applicant for a Nebraska Electrical Contractor license may qualify through multiple experience pathways. One pathway allows a graduate of a four-year electrical engineering program at an accredited college or university to qualify with at least one year of experience acceptable to the Board as a journeyman electrician.
-
-Another pathway allows an applicant with at least one year of experience acceptable to the Board as a licensed journeyman electrician to qualify for the electrical contractor examination. Nebraska's current licensing application also identifies a pathway based on at least five years of experience acceptable to the Board involving planning, laying out, supervising, and installing wiring, apparatus, or equipment for electrical light, heat, and power.
-
-Nebraska has adopted the 2023 National Electrical Code. Electrical permits received by the State Electrical Division on or after August 1, 2024, are subject to the 2023 NEC, and Nebraska electrical examinations transitioned to the 2023 NEC beginning on that date.
-
-Nebraska requires electrical license applicants to complete the state's lawful-presence attestation requirements as part of the licensing process. Examination applicants should complete the required documentation so that licensing can proceed after successful completion of the examination.
-
-Applicants using the NASCLA Electrical Contractor/Master Electrician examination must take the exam through the Nebraska State Electrical Division. Nebraska's NASCLA participating-agency requirements state that the examination date must be after August 1, 2025, for the NASCLA examination result to be accepted under the current program.
-
-Passing the NASCLA examination does not automatically create a Nebraska electrical contractor license. The examination satisfies an accepted examination component, while Nebraska separately evaluates experience, application documentation, and other state licensing qualifications.
-
 ## Reference Books
 
 The following references are associated with this Nebraska NASCLA Master Electrical Contractor exam prep product. These materials support preparation in National Electrical Code requirements, theory, construction safety, electrical workplace safety, project management, energy standards, and practical calculations.
@@ -117,34 +59,6 @@ An electrical workplace-safety standard addressing practices and procedures inte
 A compact electrical field reference containing commonly used formulas, conversions, calculations, tables, and technical information useful for solving electrical problems.
 - **Understanding Electrical Theory for NEC Applications**
 A study reference connecting fundamental electrical theory and calculation methods with practical applications of National Electrical Code requirements.
-
-## Test Information and Study Materials
-
-A strong preparation plan for the Nebraska NASCLA Master Electrical Contractor examination should combine Code review with electrical theory, calculations, safety, project management, and repeated reference navigation. Passive reading alone may not provide the practice needed to perform efficiently on a timed open-book examination.
-
-Begin with foundational NEC subjects. Review branch circuits, feeders, services, conductor ampacity, overcurrent protection, grounding and bonding, wiring methods, boxes, raceways, cables, motors, transformers, and equipment requirements. Practice locating the actual Code provision that controls the answer rather than relying exclusively on memory.
-
-Electrical theory should be studied through problem solving. For each calculation, identify the information provided, determine what must be solved, select the appropriate electrical relationship or formula, maintain consistent units, and complete the calculation carefully. Then determine whether an NEC requirement affects the final answer.
-
-Safety preparation should include familiarity with both OSHA construction requirements and NFPA 70E electrical workplace safety concepts. Learn the role of each reference and practice recognizing which source applies to different types of safety questions.
-
-Project design and management should also receive regular attention. Electrical contractors are responsible for more than installation work. Planning, estimating, communication, coordination, risk, scheduling, and project execution are important professional responsibilities represented in NASCLA electrical preparation materials.
-
-Use timed reference practice as the examination approaches. Select a practice problem, identify the subject, choose the most likely reference, locate the information, and track the time required. If certain topics repeatedly take too long to find, spend additional time learning that portion of the reference.
-
-Nebraska candidates should also become familiar with state-specific requirements outside the NASCLA technical examination. The Nebraska State Electrical Division identifies the Nebraska State Electrical Act and state rules as important material within its broader electrical licensing process. Candidates should complete all state requirements associated with their examination authorization and licensing application.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps candidates approach the Nebraska NASCLA Master Electrical Contractor examination with a structured study plan focused on electrical knowledge, Code application, calculations, safety, project management, and reference navigation.
-
-Trade-focused review helps reinforce the connection between electrical theory and practical electrical requirements. Understanding why a rule applies can make it easier to interpret examination questions, determine which reference should be used, and apply the correct provision to the situation presented.
-
-Practice-oriented preparation helps candidates identify individual strengths and weaknesses. One candidate may need more work with electrical calculations, while another may understand theory but spend too much time navigating grounding and bonding provisions. Others may need additional review of workplace safety or project-management concepts.
-
-Reference navigation is particularly important for the open-book NASCLA examination. Regular work with the NEC and supporting references can help candidates become familiar with the structure of the books, locate important tables and requirements more efficiently, and reduce unnecessary searching during the examination.
-
-Pass Your NASCLA Exam Prep supports candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and a confidence-building study structure. The purpose is to help electrical professionals prepare more effectively without guaranteeing a passing examination score, state approval, or licensing outcome.
 
 ## Frequently asked questions
 

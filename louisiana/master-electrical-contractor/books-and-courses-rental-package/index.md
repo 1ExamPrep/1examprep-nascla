@@ -49,68 +49,6 @@ The rental format brings together the major technical references candidates can 
 
 Because the NASCLA Electrical Contractor examination is open book, the books should become working study tools rather than materials candidates first explore on exam day. Candidates can practice locating Code requirements, completing calculations, researching safety subjects, and identifying which reference is most appropriate for a particular type of question.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is designed for Electrical Contractors, Master Electricians, and Unlimited Electricians. It is part of the NASCLA Accredited Electrical Examination Program and is accepted by participating state and local licensing agencies.
-
-- **Examination:** NASCLA Accredited Trade Examination for Electrical Contractors
-- **Classification:** Electrical Contractor / Master Electrician / Unlimited Electrician
-- **Scored Questions:** 100
-- **Minimum Passing Score:** 70
-- **Time Allowed:** 270 minutes
-- **Exam Type:** Open book
-
-The examination covers a broad range of electrical knowledge and professional responsibilities. Current areas include electrical theory, personal and jobsite safety, project design, estimating and management, grounding and bonding, special systems and special equipment, tools and test equipment, circuit protection, wiring methods and practices, equipment for general use, and energy-related topics.
-
-This breadth makes it important to prepare with more than the NEC alone. Candidates should understand how the supporting references fit into the examination. A construction-safety question may lead to OSHA Part 1926, while an electrical workplace-safety question may involve NFPA 70E. Electrical theory questions may require calculations, and project-management questions may require another reference entirely.
-
-Louisiana accepts the NASCLA Electrical Contractor/Master Electrician examination for the Electrical classification. Applicants requesting credit from a NASCLA electrical examination must have the applicable NASCLA transcript made available to the Louisiana State Licensing Board for Contractors through the NASCLA examination database.
-
-## Open Book Test
-
-The NASCLA Electrical Contractor examination is an open-book examination. Approved references may be used according to current examination and testing-provider requirements.
-
-Open-book testing makes familiarity with the books especially valuable. A candidate may have access to the correct reference but still spend too much time searching if the organization of that book is unfamiliar. Regular study with the highlighted and tabbed rental references can help candidates learn where major subjects are located and how related information is organized.
-
-The 2023 National Electrical Code should receive extensive navigation practice. Candidates should become comfortable using the index, definitions, chapters, articles, tables, exceptions, and cross-references. Study should include branch circuits, feeders, services, conductor sizing, ampacity, overcurrent protection, grounding and bonding, wiring methods, motors, transformers, electrical equipment, special occupancies, and specialty systems.
-
-Electrical theory should be practiced through active problem solving. Work through voltage, current, resistance, power, circuit relationships, motors, transformers, and other electrical calculations. A consistent method can help candidates identify the information provided, determine what must be solved, select the proper formula, complete the calculation, and then determine whether a Code requirement affects the result.
-
-Safety preparation should include both OSHA Part 1926 and NFPA 70E. OSHA Part 1926 addresses federal construction-safety requirements, while NFPA 70E focuses on electrical safety in the workplace. Learning how these books differ and where major subjects are located can make reference searches more efficient.
-
-Project-management and contractor-business references should also be included in preparation. Electrical contractors work within projects that involve planning, communication, scheduling, coordination, risk, documentation, and professional responsibilities in addition to technical electrical work.
-
-## Licensing Steps
-
-1. **Determine the Louisiana contractor classification you need.** Electrical is a major commercial contractor classification administered by the Louisiana State Licensing Board for Contractors.
-2. **Complete the applicable contractor application.** The applicant business must provide the information and documentation required for the license being requested.
-3. **Designate a qualifying party.** Louisiana requires an eligible qualifying party to represent the contractor for the applicable classification.
-4. **Complete qualifying-party approval.** The qualifying party must satisfy the relationship and qualification requirements established by the Louisiana State Licensing Board for Contractors.
-5. **Use the NASCLA examination pathway when applicable.** Louisiana accepts the NASCLA Electrical Contractor/Master Electrician examination for the Electrical classification.
-6. **Prepare for the electrical trade examination.** Use the highlighted and tabbed rental references together with 6 months of course access to study electrical theory, Code requirements, calculations, safety, project management, and reference navigation.
-7. **Take and pass the applicable NASCLA examination.** Complete the trade examination according to the current testing process.
-8. **Release the NASCLA transcript to Louisiana.** Applicants requesting NASCLA credit must have the applicable examination transcript released to the Louisiana State Licensing Board for Contractors through the NASCLA examination database.
-9. **Complete Louisiana Business and Law requirements.** The qualifying party must satisfy the applicable Louisiana Business and Law requirement as part of the licensing process.
-10. **Complete the remaining licensing requirements.** The Louisiana State Licensing Board for Contractors must approve the applicant, qualifying party, classification, and required documentation before a license is issued.
-
-## State Requirements
-
-Electrical contractor licensing in Louisiana is administered by the Louisiana State Licensing Board for Contractors. Electrical is identified as a major classification within Louisiana's commercial contractor licensing system.
-
-Louisiana requires the applicable commercial contractor license when regulated Electrical work exceeds $10,000 in project value. The threshold includes labor and materials. Contractors performing work within this classification must satisfy the licensing requirements established by the Board.
-
-Louisiana contractor applicants must designate a qualifying party. The qualifying party represents the licensed entity for the classification and must satisfy the qualification requirements associated with the contractor's requested scope of work.
-
-Louisiana accepts the NASCLA Electrical Contractor/Master Electrician examination for the Electrical classification. When an applicant requests credit from a NASCLA Electrical examination, the passing transcript must be made available to the Louisiana State Licensing Board for Contractors through the NASCLA examination database.
-
-The Louisiana State Licensing Board for Contractors does not treat a NASCLA result as a contractor license by itself. The NASCLA examination is an accepted trade-examination credential, while Louisiana retains authority over the contractor application, qualifying-party approval, Business and Law requirements, classifications, and final licensing decision.
-
-Applicants should also distinguish between technical electrical preparation and Louisiana contractor-business requirements. The NASCLA electrical examination focuses on electrical trade knowledge, while Louisiana's licensing process includes separate contractor-business and qualifying-party components.
-
-The contractor business must maintain an eligible qualifying party for the applicable classification. Changes involving the qualifying party can affect the contractor's licensing status, so the qualifying-party relationship is an ongoing component of Louisiana contractor licensing rather than only an examination requirement.
-
-Passing the NASCLA Electrical Contractor examination can satisfy an accepted trade-examination component, but applicants must still complete the state application process and meet every licensing requirement associated with the Electrical classification.
-
 ## Reference Books
 
 The Louisiana NASCLA Master Electrical Contractor - Books & Courses Rental Package includes the following highlighted and tabbed rental references:
@@ -135,34 +73,6 @@ A compact electrical field reference containing commonly used formulas, calculat
 A technical study reference connecting electrical theory and calculation principles with practical applications of National Electrical Code requirements.
 
 **All rental books are highlighted and tabbed.Please allow up to 15 business days for book & course rental package orders.**
-
-## Test Information and Study Materials
-
-The combination of highlighted and tabbed rental references with **6 months of course access** gives candidates a structured way to approach NASCLA electrical examination preparation. The books provide the technical source material, while the course component helps organize study around major electrical subjects and reference-navigation skills.
-
-Begin with the 2023 National Electrical Code and use it as a working reference throughout preparation. Practice using the index, following cross-references, locating tables, and researching realistic electrical scenarios. The goal is to become comfortable navigating the Code instead of depending entirely on memorized section numbers.
-
-Electrical theory should be reinforced through calculations. Use Delmar's Standard Textbook of Electricity, Ugly's Electrical References, and Understanding Electrical Theory for NEC Applications to strengthen fundamental concepts and practical problem solving.
-
-Safety preparation should involve direct work with OSHA Part 1926 and NFPA 70E. Candidates should understand which reference applies to construction safety and which applies to electrical workplace safety so they can navigate to the appropriate source efficiently.
-
-Project-management and energy-efficiency material should also remain part of the study schedule. A balanced preparation plan should give candidates familiarity with all of the books rather than concentrating only on the NEC.
-
-Timed lookup drills are particularly useful for an open-book examination. Select a practice question, identify the subject, choose the most appropriate reference, locate the supporting information, and track how long the process takes. Repeated practice can reveal which books and technical areas need more attention.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical professionals organize preparation for the Louisiana NASCLA Master Electrical Contractor examination through structured study guidance, trade-focused review, practice-oriented preparation, and hands-on reference navigation.
-
-The highlighted and tabbed rental books provide candidates with an organized reference set that can be used throughout preparation. Tabs help make major sections easier to locate, while highlighting helps important material stand out during repeated study and practice.
-
-With **6 months of course access**, candidates can build a study schedule around work and personal responsibilities while continuing to review electrical theory, calculations, National Electrical Code application, safety, project management, and other trade-focused subjects.
-
-Trade-focused review helps connect electrical principles with practical Code application. Understanding the reasoning behind an electrical question can make it easier to determine whether the solution requires a calculation, a Code lookup, a safety standard, or another technical reference.
-
-Practice-oriented preparation can also help candidates identify weaker areas before test day. One candidate may need additional grounding and bonding work, while another may need more electrical theory or calculation practice. Other candidates may benefit from additional safety, project-management, or energy-efficiency review.
-
-Pass Your NASCLA Exam Prep supports candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and a confidence-building study structure. The program is designed to strengthen preparation and familiarity with the examination material without guaranteeing a passing score, licensing approval, or specific examination result.
 
 ## Frequently asked questions
 

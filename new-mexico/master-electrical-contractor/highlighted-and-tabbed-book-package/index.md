@@ -40,73 +40,6 @@ The NASCLA Electrical Contractor examination covers much more than individual Na
 
 The New Mexico NASCLA Master Electrical Contractor - Highlighted and Tabbed Book Package provides a structured reference foundation for candidates who want to strengthen Code navigation, practice calculations, review workplace safety requirements, and build confidence using multiple technical references under timed conditions.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is designed for Electrical Contractors, Master Electricians, and Unlimited Electricians. The examination is part of the NASCLA Accredited Electrical Examination Program, which provides standardized electrical trade examinations accepted by participating regulatory agencies.
-
-- **Examination:** NASCLA Accredited Trade Examination for Electrical Contractors
-- **Classification:** Electrical Contractors / Master Electricians / Unlimited Electricians
-- **Scored Questions:** 100
-- **Minimum Passing Score:** 70
-- **Time Allowed:** 270 minutes
-- **Exam Type:** Open book
-- **Testing Provider:** PSI
-
-The examination is developed around the work performed by experienced electrical professionals. Candidates should expect questions that require technical understanding and practical application rather than simple memorization of Code article numbers or isolated definitions.
-
-Major examination areas include electrical theory, personal and jobsite safety, project design and management, grounding and bonding, special systems and special equipment installations, tools and test equipment, circuit protection and installation, wiring methods and practices, equipment for general use, and energy-efficiency or energy-management concepts.
-
-This broad examination scope requires candidates to work with several different references. A grounding or wiring-method question may require the National Electrical Code, while a workplace-safety question may involve OSHA or NFPA 70E. Other questions may require electrical calculations, project-management concepts, or information from an energy standard.
-
-The 270-minute testing period also makes pacing important. Candidates benefit from learning which questions can be answered directly from trade knowledge and which require a reference search. Identifying the subject before opening a book can reduce unnecessary navigation and help candidates use their available testing time more effectively.
-
-## Open Book Test
-
-The NASCLA Electrical Contractor/Master Electrician examination is an open-book examination. Approved reference materials may be used during testing in accordance with current NASCLA and testing-provider requirements.
-
-Open-book testing makes reference organization an important part of preparation. Electrical codes, safety standards, technical textbooks, and project-management references contain a large amount of information. Candidates who know how their books are organized can move more efficiently between major topics than candidates who begin every question with an unfamiliar search.
-
-The highlighted and tabbed format is designed to support that preparation. Permanent tabs help candidates reach major sections and frequently referenced topics more quickly, while highlighting can make important provisions easier to identify during review. These tools support reference navigation but do not replace learning the technical concepts behind the examination.
-
-The National Electrical Code should receive extensive navigation practice. Candidates should become comfortable with the NEC index, definitions, articles, chapters, tables, exceptions, and cross-references. Common study areas include branch circuits, feeders, services, conductor sizing, ampacity, overcurrent protection, grounding and bonding, wiring methods, raceways, cables, motors, transformers, equipment, special occupancies, and specialty electrical installations.
-
-Supporting references should also become familiar study tools. OSHA Part 1926 addresses federal construction-safety requirements, while NFPA 70E focuses on electrical safety in the workplace. Electrical theory references support calculations and technical concepts. Project-management resources cover planning, communication, risk, coordination, and other professional responsibilities. Energy-efficiency standards introduce another specialized area of reference research.
-
-Timed reference practice can make the highlighted and tabbed package even more useful. Read a practice question, identify the main subject, select the appropriate book, navigate to the relevant tabbed section, locate the controlling information, and confirm how it applies. Repeating this process helps develop both technical understanding and more efficient reference-navigation habits.
-
-## Licensing Steps
-
-1. **Determine the New Mexico electrical classification you are pursuing.** Electrical contractor licensing is administered through the New Mexico Construction Industries Division.
-2. **Review the EE-98 licensing pathway.** New Mexico accepts the NASCLA Electrical Contractor/Master Electrician examination in lieu of the applicable trade examination for the EE-98 license pathway.
-3. **Meet the qualifying-party requirements.** New Mexico contractor licenses are issued to qualifying business entities that employ or are owned by one or more certified Qualifying Parties who are authorized for the scope of work involved.
-4. **Document qualifying experience.** A Qualifying Party applicant must document the required experience for the requested classification, and the qualifying experience must fall within the period recognized by New Mexico.
-5. **Meet the additional NASCLA acceptance condition.** Candidates using the New Mexico NASCLA pathway must provide a letter of good standing from another state licensing agency showing that they have been licensed for at least one year.
-6. **Complete the required examination process.** Qualifying Party applicants must satisfy the applicable trade examination requirement and New Mexico's Contractor Business and Law requirement.
-7. **Prepare with the applicable reference books.** Study the NEC, electrical theory, OSHA requirements, NFPA 70E, project-management concepts, energy-efficiency standards, and supporting electrical materials.
-8. **Take and pass the NASCLA Electrical Contractor examination.** Passing the examination can satisfy the accepted trade-exam component for the EE-98 pathway.
-9. **Submit the contractor license application.** The business must complete the New Mexico licensing process and submit the required contractor documentation.
-10. **Complete business licensing requirements.** New Mexico requires licensed entities to satisfy applicable bond, tax-registration, business-registration, workers' compensation, and qualifying-party requirements.
-
-## State Requirements
-
-Electrical contractor licensing in New Mexico is administered by the Construction Industries Division of the New Mexico Regulation and Licensing Department. The Division licenses contractors and enforces the laws, rules, standards, and codes governing construction contracting throughout the state.
-
-New Mexico participates in the NASCLA Accredited Electrical Examination Program and accepts the Electrical Contractor/Master Electrician examination in lieu of the applicable trade examination for the EE-98 license pathway. The state also accepts other NASCLA electrical examinations for applicable classifications and certificates.
-
-The EE-98 classification is associated with residential and commercial electrical contracting work. New Mexico separately regulates individual journeyman electricians, so candidates should distinguish between the contractor license, the Qualifying Party certification connected to the contractor, and individual journeyman certification.
-
-New Mexico contractor licenses are issued to qualifying business entities that employ or are owned by one or more Qualifying Parties who are properly certified for the scope of work performed by the licensed business. The Qualifying Party represents the technical qualification associated with the contractor's classification.
-
-Qualifying Party applicants must document the required experience for the classification they are seeking. New Mexico requires the qualifying experience to fall within the ten years immediately preceding the application. Qualifying Party applicants must also pass the examination or examinations applicable to the requested classification as well as the Contractor Business and Law requirement.
-
-Candidates using the NASCLA Electrical Contractor/Master Electrician examination for the New Mexico pathway have an additional condition. New Mexico requires a letter of good standing from another state licensing agency showing that the candidate has been licensed for at least one year.
-
-After the Qualifying Party requirements are satisfied, the contractor business must complete the license application. New Mexico requires the business to submit applicable license fees and supporting documentation, including a license bond, tax registration documentation, qualifying-party certification or examination documentation, and business-entity documentation when applicable.
-
-Workers' compensation coverage is required for licensed entities under the conditions established by New Mexico law. Contractor businesses must also complete the applicable registration requirements associated with their legal business structure.
-
-Passing the NASCLA examination does not automatically issue a New Mexico contractor license. The NASCLA result can satisfy an accepted trade-examination requirement, while the Construction Industries Division remains responsible for evaluating qualifying-party status, business documentation, bonding, licensing eligibility, and final license issuance.
-
 ## Reference Books
 
 The New Mexico NASCLA Master Electrical Contractor - Highlighted and Tabbed Book Package includes the following references prepared to support organized study and open-book navigation:
@@ -131,36 +64,6 @@ A compact electrical field reference containing commonly used formulas, conversi
 A study reference connecting electrical theory and calculation principles with practical applications of National Electrical Code requirements.
 
 **Please allow up to 15 business days for tabbed and highlighted book package orders.**
-
-## Test Information and Study Materials
-
-A highlighted and tabbed reference package is most useful when the books become part of the entire study routine. Candidates should use them while reviewing technical subjects, solving calculations, and working through practice questions so the organization of the references becomes familiar before examination day.
-
-Begin with the 2023 National Electrical Code. Practice locating requirements involving services, feeders, branch circuits, conductor sizing, ampacity, overcurrent protection, grounding and bonding, raceways, cables, boxes, motors, transformers, equipment, and special installations. Learn to follow cross-referenced Code sections and tables instead of relying entirely on memorized article numbers.
-
-Electrical theory should be studied through active calculations. Use the theory references to strengthen understanding of voltage, current, resistance, power, circuit relationships, motors, transformers, and other electrical principles. Develop a consistent process for identifying known values, choosing the appropriate formula, completing the calculation, and determining whether an NEC requirement affects the final result.
-
-Safety preparation should include both OSHA Part 1926 and NFPA 70E. Learning how each reference is organized can help candidates quickly determine whether a question involves general construction safety, electrical workplace safety, or another technical requirement.
-
-Project-management preparation should include planning, estimating, communication, coordination, risk, scheduling, documentation, and other professional responsibilities associated with electrical contracting. The project-management and NASCLA contractor references broaden preparation beyond installation knowledge alone.
-
-Energy-efficiency material should also remain part of the study plan. Candidates should become familiar with the terminology and organization of ANSI/ASHRAE/IES 90.1-2022 so related information can be found efficiently when needed.
-
-Use the highlighting and tabs during timed practice. Select a question, identify the subject, choose the correct reference, move to the relevant tabbed section, locate the applicable material, and track how long the process takes. This type of practice helps candidates combine technical knowledge with practical open-book navigation.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical professionals organize preparation for the New Mexico NASCLA Master Electrical Contractor examination around practical trade knowledge, National Electrical Code navigation, electrical theory, calculations, workplace safety, project management, and efficient reference use.
-
-A highlighted and tabbed book package gives candidates an organized starting point for open-book exam preparation. Permanent tabs make major sections easier to reach, while highlighting can help important technical material stand out during study and repeated reference searches.
-
-Trade-focused review helps connect electrical theory with practical Code application. Understanding the principles behind electrical systems can make it easier to interpret questions, choose the correct calculation method, and recognize which Code provision or supporting reference may apply.
-
-Practice-oriented preparation also helps candidates identify areas that need additional attention. One candidate may need more work with grounding and bonding, while another may need additional theory or calculation practice. Others may be comfortable with the NEC but need greater familiarity with OSHA, NFPA 70E, project-management concepts, or energy-efficiency standards.
-
-Reference navigation is especially important for an open-book electrical examination. Repeated use of highlighted and tabbed books can help candidates become more familiar with indexes, tables, definitions, formulas, article organization, and technical terminology while reducing unnecessary searching.
-
-Pass Your NASCLA Exam Prep supports candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and a confidence-building study structure. The emphasis is on developing stronger preparation habits and greater familiarity with the examination references without guaranteeing a passing score, licensing approval, or specific outcome.
 
 ## Frequently asked questions
 

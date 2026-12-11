@@ -15,6 +15,9 @@ on:
       - "tools/**"
       - "site-config.json"
       - "build.py"
+      - "tools/site_integrity.py"
+      - "tools/integrity.json"
+      - "tools/quiz/**"
   workflow_dispatch:
 
 permissions:

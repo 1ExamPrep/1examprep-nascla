@@ -31,56 +31,10 @@ Get your Georgia business, law, and project management reference organized for f
 
 The Georgia Construction Industry Licensing Board reference lists for multiple trades include this NASCLA 5th Edition title. These same reference lists also state that references may be **highlighted, underlined, or tabbed with permanent tabs**—and warn against bringing in photocopied materials or handwritten notes.
 
-## Exam Details
-
-This NASCLA 5th Edition book is listed on Georgia Secretary of State (Professional Licensing Boards Division) **exam reference lists** for multiple Georgia Construction Industry Licensing Board divisions, including:
-
-- **Conditioned Air Contractors:** Listed as an approved reference that may be used during the examination.
-- **Electrical Contractors:** Listed as an approved reference that may be used during the examination.
-- **Low Voltage Contractors:** Listed as an approved reference that may be used during the examination.
-- **Utility Managers:** Listed as an approved reference that may be used during the examination.
-- **Plumbing:** Listed on the reference list; however, the Georgia reference list specifies the **Journeyman Plumber** exam is open-book, and that for **all other plumbing exams** the reference materials may not be used during the examination.
-
-Because exam rules can vary by division and license class, always follow the current Georgia reference list for **your exact exam** to confirm whether books are permitted in the testing room.
-
-## Open Book Test
-
-Georgia reference lists for several Georgia Construction Industry Licensing Board exams state that **only the listed references may be used during the examination**, and include exam-room handling rules for those references. For Plumbing exams, the reference list specifically notes that the **Journeyman Plumber** exam is open-book, while **other plumbing exams** do not allow the references in the exam room.
-
-**Permanent tabs:** The Georgia reference lists for these trades state that references may be **highlighted, underlined, or tabbed with permanent tabs**. Temporary tabs and extra materials can cause issues at check-in, so keep your book clean, compliant, and limited to allowed materials only.
-
-## Licensing Steps
-
-1. **Select your trade division and license class:** (Plumbing, Conditioned Air, Low Voltage, Electrical, Utility, etc.).
-2. **Apply through the Georgia licensing process:** Submit the correct application and required documents for your division.
-3. **Receive exam eligibility:** Follow your division’s instructions for exam authorization and scheduling.
-4. **Prepare with the correct references:** Use the reference list for your exam to confirm the exact books and editions.
-5. **Test using approved materials only:** Bring only what your exam allows and keep references compliant with exam-room rules.
-
-## State Requirements
-
-Georgia contractor licensing requirements vary by trade division and license class under the Georgia Construction Industry Licensing Board. Always use the current application instructions and exam reference list for your specific division to confirm documentation requirements, exam rules, and permitted reference materials.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management — Georgia Construction Industry Licensing Board (5th Edition)**
 Georgia-specific NASCLA reference covering business planning, business operations, and project management topics for Georgia Construction Industry Licensing Board exams (including Plumbing, Conditioned Air, Low Voltage, Electrical, and Utility). ISBN: 978-1-934234-44-0.
-
-## Test Information and Study Materials
-
-- **Use pre-printed tabs for faster navigation:** Tabs help you locate frequently used sections quickly—especially helpful for open-book formats and reference-permitted exams.
-- **Keep your book exam-compliant:** Georgia reference lists warn against bringing in photocopied materials or handwritten notes (even if pasted into the book). Bring only approved references.
-- **Permanent tabs only:** Georgia reference lists for these exams allow tabbing with **permanent tabs**. Apply tabs neatly, consistently, and securely.
-- **Practice “find it fast” lookups:** If your exam permits references, don’t wait until exam day—practice using the table of contents and index under timed conditions.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps Georgia contractor candidates prepare with a structured, exam-focused approach—especially when reference navigation is part of your testing strategy. We support you with organized study guidance, practice-oriented preparation, and practical habits for using approved references efficiently when allowed.
-
-- **Organized study guidance:** Focus your review on the business, law, and project management concepts that show up across contractor licensing exams.
-- **Practice-oriented preparation:** Reinforce learning through repetition and application so you can answer confidently under time pressure.
-- **Reference navigation habits:** When your exam allows books, knowing where information is located can protect your pacing and reduce second-guessing.
-- **Confidence-building structure:** A steady plan helps reduce overwhelm and keeps your preparation consistent.
 
 ## Frequently asked questions
 

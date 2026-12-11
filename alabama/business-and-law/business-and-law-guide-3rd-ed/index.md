@@ -60,88 +60,6 @@ This Alabama-specific NASCLA publication is organized into three major sections 
 
 Its structure allows readers to move from understanding how to establish a contracting business to learning how to manage projects and maintain essential business records.
 
-## Exam Details
-
-The **Alabama General Contractor Business and Law Examination** evaluates knowledge of the business practices and legal responsibilities associated with general contracting.
-
-Alabama general contractor licensing is administered by the **Alabama Licensing Board for General Contractors**, with examinations delivered through PSI Services.
-
-Business and law knowledge is an important part of contractor licensing because construction professionals must understand their responsibilities as business owners, employers, contract parties, and project managers.
-
-Topics addressed by this book include:
-
-- Business planning and establishing a construction company.
-- Selecting an appropriate business structure.
-- Contractor licensing and insurance fundamentals.
-- Estimating, bidding, and project budgeting.
-- Construction contracts and contract administration.
-- Project scheduling and management.
-- Employee, subcontractor, and customer relationships.
-- Construction safety and environmental responsibilities.
-- Financial management and accounting fundamentals.
-- Tax responsibilities and construction lien laws.
-
-Studying these subjects helps candidates understand the business decisions and administrative responsibilities that arise throughout the life of a construction project.
-
-## Open Book Test
-
-The **Alabama General Contractor Business and Law Examination is an open book test**. The NASCLA Contractor's Guide to Business, Law and Project Management, Alabama General Contractors, 3rd Edition, is an authorized reference for this examination.
-
-Open-book testing emphasizes the ability to identify the relevant business or legal issue and locate the appropriate information in the approved reference publication.
-
-For example, a question involving construction contracts may require understanding the responsibilities of the contracting parties, while another question may address project management, employee relations, or financial recordkeeping.
-
-Candidates benefit from learning the organization of the guide before examination day. Becoming familiar with chapter titles and the location of important subjects can make reference navigation more efficient.
-
-Recommended preparation methods include:
-
-- Reading the introductory material and understanding the book's organization.
-- Reviewing each of the three major sections.
-- Studying business planning and licensing terminology.
-- Practicing questions involving contracts, estimating, and scheduling.
-- Reviewing financial management and tax concepts.
-- Studying employee and subcontractor management responsibilities.
-- Practicing how to locate information within the book.
-
-The ability to work efficiently with an approved reference is an important part of preparing for an open-book contractor licensing examination.
-
-## Licensing Steps
-
-The Alabama Licensing Board for General Contractors regulates general contractor licensing in the state.
-
-Applicants pursuing an Alabama general contractor license must follow the licensing procedures established by the Board and complete the applicable examination requirements.
-
-1. **Determine Your Contractor Classification:** Identify the type of general contracting work associated with your intended business activities.
-2. **Review Alabama Licensing Requirements:** Understand the qualifications, documentation, and requirements associated with your classification.
-3. **Prepare Business Information:** Gather the business and applicant information required by the licensing authority.
-4. **Complete the Licensing Application:** Submit the required application materials through the Alabama Licensing Board for General Contractors.
-5. **Prepare for the Business and Law Examination:** Study the NASCLA Alabama General Contractors Guide, 3rd Edition.
-6. **Prepare for the Trade Examination:** Review the technical knowledge applicable to the requested contractor classification.
-7. **Complete Required Examinations:** Meet the examination requirements established by the Board.
-8. **Complete Licensing Requirements:** Satisfy the remaining conditions for license issuance.
-
-The NASCLA guide supports the business and law portion of contractor preparation by presenting essential information about managing a construction company and meeting professional responsibilities.
-
-## State Requirements
-
-Alabama general contractors operate within a regulatory system designed to establish professional qualifications and accountability for construction businesses.
-
-The **Alabama Licensing Board for General Contractors** administers the licensing program and establishes requirements for applicable contractor classifications.
-
-Business and law knowledge supports compliance with responsibilities involving:
-
-- Contractor licensing and business organization.
-- Insurance and risk management.
-- Construction agreements and contract administration.
-- Project bidding, estimating, and financial planning.
-- Employee and subcontractor relationships.
-- Workplace safety and environmental responsibilities.
-- Business taxes, financial records, and lien laws.
-
-The Alabama-specific NASCLA guide helps contractors become familiar with these subjects and understand how business management principles apply to construction operations.
-
-Contractors who develop organized administrative practices are better positioned to manage documentation, communicate with project participants, and make informed business decisions.
-
 ## Reference Books
 
 - **NASCLA Contractor's Guide to Business, Law and Project Management, Alabama General Contractors, 3rd Edition**
@@ -265,16 +183,6 @@ The **Alabama NASCLA General Contractors Guide, 3rd Edition** is useful for seve
 - **Construction Office Personnel:** Individuals involved in contracts, documentation, financial administration, or project coordination.
 
 The book's coverage of both startup considerations and ongoing management responsibilities makes it relevant to contractors at different stages of their professional development.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports Alabama contractor licensing candidates through organized preparation, trade-focused review, practice-oriented learning, and guidance on working effectively with examination reference materials.
-
-The NASCLA Alabama General Contractors Guide is an important resource for understanding the business and law subjects associated with contractor licensing. Becoming familiar with its structure can help readers approach technical and administrative questions with greater confidence.
-
-Developing a study schedule that includes reading, reviewing important topics, and practicing how to locate information can make preparation more manageable.
-
-Whether your goal is to prepare for the Alabama Business and Law Examination or strengthen the business knowledge used in construction operations, Pass Your NASCLA Exam Prep encourages a structured approach to learning.
 
 ## Frequently asked questions
 

@@ -47,50 +47,6 @@ The highlighted and tabbed format is intended to support a more organized study 
 
 Please allow up to 15 business days for tabbed and highlighted book package orders..
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors, also known as the Master Electrician or Unlimited Electrician examination, is designed for candidates pursuing master-level electrical contractor licensing recognition in jurisdictions that accept the NASCLA electrical exam. It tests the knowledge expected of electrical contractors who install, maintain, repair, supervise, and manage electrical work in accordance with applicable codes, standards, and safety practices.
-
-The exam covers a wide range of electrical and contractor responsibilities. Candidates should be prepared for questions involving electrical code application, wiring methods, grounding and bonding, services, feeders, branch circuits, motors, equipment, special conditions, communication systems, electrical theory, safety standards, OSHA requirements, business practices, project management, and contractor responsibilities. The exam measures both trade knowledge and the ability to use references effectively.
-
-The NASCLA electrical exam is valuable for contractors who may want an exam result recognized by participating jurisdictions. However, passing the NASCLA exam does not automatically issue a Tennessee contractor license. Tennessee applicants must still apply through the Tennessee Board for Licensing Contractors and meet the requirements for the license classification they are seeking.
-
-For Tennessee candidates, the exam should be treated as one important part of the licensing process. Applicants should review the current state application requirements, identify the correct classification, prepare for any required examinations, and submit all required licensing materials according to the board’s process. The book package supports exam preparation, but the state determines licensing approval.
-
-Because this exam includes multiple references, candidates should build a study routine around both knowledge review and reference navigation. The highlighted and tabbed format can make that routine more efficient by helping candidates identify important material and move through the books with better organization.
-
-## Open Book Test
-
-The NASCLA electrical trade examinations are open-book exams. Candidates may use approved references during the exam, which makes book familiarity a critical part of preparation. Open book does not mean the exam is easy. Candidates still need to understand the material, choose the correct reference, locate the relevant section, and apply the information accurately within the time allowed.
-
-Highlighted and tabbed books are especially useful for open-book exam preparation because they help candidates create a cleaner path through large references. The National Electrical Code can be detailed, OSHA standards can be dense, and business or project management references can cover many topics. Tabs can help candidates move quickly to major sections, while highlighting can make important provisions easier to recognize during study.
-
-Candidates should practice using the highlighted and tabbed books before test day. The best approach is to answer practice questions while using the books exactly as they will be used during preparation. This helps candidates learn which reference to open first, which tabbed section to check, and how to confirm the answer without spending too much time on one question.
-
-Testing rules may include restrictions on book condition, highlighting, tabs, handwritten notes, loose papers, and other materials. Candidates should follow the current exam rules for approved references and book preparation. The purpose of highlighting and tabbing is to support compliant reference organization and efficient study, while the testing provider’s rules control what is allowed on exam day.
-
-## Licensing Steps
-
-Contractors pursuing a Tennessee NASCLA Master Electrical Contractor path should begin by identifying the correct Tennessee license classification for the type of electrical work they plan to perform. Electrical contracting can involve different scopes of work, and the classification should match the contractor’s intended business activity and project responsibilities.
-
-After identifying the proper classification, candidates should review the Tennessee Board for Licensing Contractors application process. The board controls contractor licensing in Tennessee and determines whether an applicant meets the requirements for the requested classification. The NASCLA electrical exam may be used as part of the process where accepted, but the board’s application review remains separate from the exam.
-
-The next step is exam preparation. Candidates should obtain the required reference books, organize their study schedule, and begin working through the topics covered by the exam. With the highlighted and tabbed package, candidates can begin studying with references that are already organized for faster lookup. This can be helpful for candidates who want to reduce preparation time spent marking and tabbing books from scratch.
-
-Candidates should then schedule and take the required exam according to the current testing instructions. During preparation, study should include timed practice, reference navigation, code review, safety review, electrical theory, business law, and project management. The open-book format rewards candidates who know how to work with their books quickly and accurately.
-
-After passing the examination, applicants must continue through the Tennessee licensing process. This may include submitting forms, business information, financial documentation, insurance-related materials, qualifying agent information, or other documentation required by the Tennessee Board for Licensing Contractors. Passing the exam is important, but it does not replace the board’s licensing review.
-
-## State Requirements
-
-Tennessee contractor licensing is administered by the Tennessee Board for Licensing Contractors. Electrical contractors working in Tennessee must follow the state’s licensing laws, classification rules, application procedures, and board requirements. Candidates pursuing a Tennessee NASCLA Master Electrical Contractor path should make sure the classification they select matches the work they intend to perform.
-
-The NASCLA electrical examination can help contractors who want an exam result recognized by participating jurisdictions, but every state controls its own licensing process. Tennessee applicants must still satisfy Tennessee-specific requirements, including the application process and any requirements tied to the requested classification.
-
-State licensing may involve more than the trade exam. Applicants may need to provide business information, identify a qualifying agent, meet financial or documentation requirements, comply with insurance-related rules, and satisfy any state business and law requirements that apply. Candidates should plan for both the exam and the application process so licensing preparation does not stop at the test.
-
-This highlighted and tabbed book package supports the study side of the licensing path. It does not guarantee a passing score, license approval, classification approval, or acceptance by any state agency. Candidates should use the books as part of a complete preparation plan that includes exam practice and careful attention to Tennessee licensing requirements.
-
 ## Reference Books
 
 Please allow up to 15 business days for tabbed and highlighted book package orders.
@@ -115,34 +71,6 @@ This energy standard addresses energy efficiency requirements for buildings and 
 This project management reference supports understanding of project planning, scheduling, communication, cost control, risk, execution, monitoring, and management practices used in construction and contractor operations.
 - **Code of Federal Regulations - 29 CFR 1910**
 This OSHA general industry safety reference covers workplace safety standards that may apply to electrical work environments, employer responsibilities, hazard controls, and safety compliance topics.
-
-## Test Information and Study Materials
-
-A strong study plan for the Tennessee NASCLA Master Electrical Contractor exam should combine electrical code review, safety study, electrical theory, business law, project management, and timed reference practice. The highlighted and tabbed format can help candidates work through these subjects with better organization, but candidates should still spend time learning the actual content and practicing exam-style questions.
-
-The National Electrical Code should be one of the main study priorities. Candidates should become comfortable with the NEC table of contents, article structure, definitions, index, tables, annexes, and common calculation sections. Important areas often include wiring and protection, wiring methods and materials, grounding and bonding, equipment for general use, special occupancies, special equipment, and communication systems.
-
-Electrical theory should also be reviewed carefully. Candidates may need to apply formulas, understand circuit relationships, calculate electrical values, and connect theory to practical code requirements. Ugly’s Electrical References and Understanding Electrical Theory for NEC Applications can help reinforce these concepts through quick reference material and theory-based explanations.
-
-Safety references are another important part of preparation. NFPA 70E, OSHA 29 CFR Part 1926, and OSHA 29 CFR 1910 each support different safety topics. Candidates should understand electrical workplace safety, jobsite hazard recognition, protective equipment concepts, employer responsibilities, safe work practices, and construction safety requirements.
-
-Business, law, and project management references should not be overlooked. Electrical contractors are responsible for more than technical installation work. They may also manage contracts, schedules, employees, subcontractors, budgets, change orders, risk, documentation, inspections, and customer obligations. The NASCLA Contractors Guide and project management reference help support this broader contractor knowledge.
-
-Because this is an open-book exam, candidates should make reference practice part of every study session. A useful routine is to answer a practice question, identify the correct reference, use the tabbed section to narrow the search, locate the answer, and review why the answer is correct. This repeated process helps build speed and accuracy.
-
-Highlighted and tabbed books can make study more efficient by showing candidates where important material appears, but the books should still be used actively. Candidates should not rely on tabs alone. They should learn the relationship between topics, understand how code sections connect, and practice applying information in realistic exam conditions.
-
-Time management is also important. Open-book exams can tempt candidates to spend too long searching for a single answer. During practice, candidates should learn to move through easier questions first, mark difficult questions for review, and return to challenging items after building momentum. Familiar books, highlighted sections, and organized tabs can help support that strategy.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps Tennessee NASCLA Master Electrical Contractor candidates prepare with organized study guidance and exam-focused support. Electrical contractor exams can feel overwhelming because they require code knowledge, theory, safety awareness, business understanding, and reference navigation. A structured preparation approach helps students move through the material with better direction.
-
-For open-book electrical exams, Pass Your NASCLA Exam Prep emphasizes reference navigation and practical study habits. Candidates need to know where to find information in the NEC, OSHA standards, NFPA 70E, business law materials, and project management references. Highlighted and tabbed books support that process by making important areas easier to locate during study and practice.
-
-Trade-focused review helps candidates connect field experience with the way exam questions are written. Many electrical professionals already understand installation work, troubleshooting, safety, and jobsite responsibilities, but exam questions often require candidates to locate the correct standard-based answer. Organized preparation helps bridge the gap between real-world experience and open-book test performance.
-
-Practice-oriented preparation can also help build confidence. By working through timed practice questions, reference lookup drills, topic review, and repeated book navigation, candidates can become more comfortable with the test format. While no book package or prep course can guarantee a passing score or licensing approval, the right preparation structure can help candidates study with more focus, organization, and confidence.
 
 ## Frequently asked questions
 

@@ -43,57 +43,6 @@ This highlighted and tabbed book package helps candidates study with more struct
 - **Residential electrical study support:** The package supports review across theory, jobsite safety, estimating, grounding, bonding, circuit protection, wiring methods, equipment, fire alarm systems, and photovoltaics.
 - **Code navigation structure:** The prepared books help candidates practice finding information quickly in the references used for residential electrical exam preparation.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Residential Electrical Contractors contains 100 questions. The minimum passing score is 70%, and the time allowed is 270 minutes. The examination is designed for residential electrical contractors and residential electricians and may be used by Arizona R-11 applicants as an alternative to the AZ ROC Electrical Residential trade exam.
-
-The exam content areas include:
-
-- **Theory:** 9 items
-- **Personal Jobsite Safety:** 8 items
-- **Project Design, Estimating, and Measurement:** 8 items
-- **Grounding and Bonding:** 14 items
-- **Special System and Special Equipment Installations:** 7 items
-- **Tools and Equipment:** 7 items
-- **Circuit Protection and Installation:** 16 items
-- **Wiring Methods and Practices:** 17 items
-- **Equipment for General Use:** 13 items
-- **Energy Efficiency/Management:** 1 item
-
-The examination may contain questions based on reference materials, trade knowledge, and general industry practices. Code questions are based on the listed code edition for the examination. This package includes NFPA 70 - National Electrical Code, 2017 edition, NFPA 72 National Fire Alarm and Signaling Code, 2016, Code of Federal Regulations - 29 CFR Part 1926 (OSHA), Ugly's Electrical References, and Photovoltaic Systems, 3rd Edition, 2011.
-
-Because this is the NASCLA residential electrical pathway, candidates should be prepared for a broader national-style residential electrical exam format. The exam is not limited to simple residential wiring tasks. It includes electrical theory, NEC navigation, safety, design, estimating, measurement, wiring methods, grounding, bonding, circuit protection, general-use equipment, special systems, and energy-related concepts.
-
-## Open Book Test
-
-The NASCLA Accredited Trade Examination for Residential Electrical Contractors is an open book test using approved reference materials. Candidates are responsible for bringing their own approved references to the examination center.
-
-For this Arizona R-11 NASCLA residential electrical package, the included references support preparation with Code of Federal Regulations - 29 CFR Part 1926 (OSHA), NFPA 70 - National Electrical Code, 2017 edition, NFPA 72 National Fire Alarm and Signaling Code, 2016, Ugly's Electrical References, and Photovoltaic Systems, 3rd Edition, 2011. Candidates should follow the current NASCLA and PSI reference rules for the exam version they schedule.
-
-Reference materials may be highlighted, underlined, annotated, and indexed before the examination session. Candidates may not write, highlight, underline, or index references during the exam. Additional papers, whether loose or attached, are not permitted with approved references.
-
-References may be tabbed or indexed with permanent tabs only. Permanent tabs are tabs that would tear the page if removed. Temporary tabs, removable sticky tabs, and loose papers are not permitted and must be removed before the examination begins. Downloaded references may be brought into the testing center only when bound, such as spiral-bound or placed in a binder after being hole-punched.
-
-Candidates may use a silent, nonprinting, non-programmable calculator in the examination center. A physical diagram or blueprint packet may be issued onsite at the testing center when applicable to the exam administration.
-
-## Licensing Steps
-
-Arizona contractor licensing is handled by the Arizona Registrar of Contractors. Applicants should begin by identifying the correct license classification and reviewing the examination options tied to that classification. For the R-11 Electrical Residential classification, applicants may choose the NASCLA Accredited Trade Examination for Residential Electrical Contractors or the AZ ROC Electrical Residential trade exam.
-
-The person completing the required examination process must serve as the qualifying party for the license. Candidates who choose the NASCLA residential electrical exam should prepare for the NASCLA content outline and the reference materials connected to that exam path.
-
-For many new Arizona contractor license applicants, the licensing process also includes the Arizona Statutes and Rules Exam, also known as the SRE. The SRE is separate from the trade examination. The NASCLA residential electrical exam focuses on residential electrical trade knowledge, electrical theory, OSHA safety, code use, wiring methods, grounding, bonding, circuit protection, estimating, and related electrical topics.
-
-After the required examinations are completed, the applicant submits the contractor license application and supporting documentation to the Arizona Registrar of Contractors. Examination requirements must be completed before the application can be accepted for processing. A practical path includes confirming the R-11 classification, choosing the NASCLA residential electrical trade exam option, studying the references, learning open book testing rules, completing the Arizona statutes and rules requirement when applicable, taking the trade exam, and submitting the completed license application package.
-
-## State Requirements
-
-The Arizona R-11 Electrical Residential classification is tied to installation and repair of electrical systems in residential settings. Candidates pursuing this classification should prepare for residential wiring methods, branch circuits, service equipment, grounding, bonding, raceways, boxes, conductors, overcurrent protection, equipment installation, safety, fire alarm concepts, and photovoltaic systems where they appear in the exam content.
-
-The NASCLA Accredited Examination Program was designed to provide a standardized trade examination accepted by participating jurisdictions. Passing a NASCLA accredited trade examination can allow candidates to send their transcript to participating agencies through NASCLA’s National Examination Database. Candidates must still follow the licensing application requirements of each state agency where they seek a license.
-
-Arizona licensing involves more than passing the trade examination. Applicants may also need to satisfy business, entity, bonding, experience, background, application, and qualifying party requirements depending on the applicant’s structure and license type. The trade exam is one major step in the process, but the license is issued only after the Arizona Registrar of Contractors reviews and processes the completed application.
-
 ## Reference Books
 
 - **Code of Federal Regulations - 29 CFR Part 1926 (OSHA)**
@@ -106,38 +55,6 @@ This fire alarm and signaling reference supports preparation for fire detection,
 This electrical field reference supports study of common electrical calculations, formulas, tables, conversions, conductor information, wiring references, symbols, and practical field information used by electrical professionals.
 - **Photovoltaic Systems, 3rd Edition, 2011**
 This photovoltaic reference supports preparation for solar electric system principles, photovoltaic modules, arrays, wiring, inverters, grounding, overcurrent protection, system sizing, installation concepts, and safety considerations.
-
-## Test Information and Study Materials
-
-The NASCLA residential electrical exam rewards candidates who combine residential electrical experience with organized reference use. Since the exam contains 100 questions and allows 270 minutes, candidates should practice using their references before exam day. The goal is not to read full code chapters during the test. The goal is to know which book to use, which article or section to open, and how to confirm an answer efficiently.
-
-The National Electrical Code is central to preparation. Candidates should practice locating definitions, branch circuit rules, feeder and service provisions, grounding and bonding requirements, conductor ampacity tables, adjustment and correction factors, raceway rules, box fill requirements, overcurrent protection rules, equipment requirements, and photovoltaic system requirements. NEC questions often require candidates to follow cross-references, notes, exceptions, and table instructions carefully.
-
-Grounding and bonding is one of the largest subject areas on the exam. Candidates should review grounding electrodes, grounding electrode conductors, equipment grounding conductors, bonding jumpers, grounding paths, service bonding, bonding of metal parts, and residential grounding requirements. This is an area where both code knowledge and accurate navigation are important.
-
-Circuit protection and installation should receive significant study time. Candidates should review overcurrent protection, branch circuit sizing, conductor protection, load conditions, disconnecting means, panelboards, breakers, fuses, equipment ratings, and installation rules. Electrical exam questions may include calculations or conditions that require candidates to apply the correct code rule rather than rely on memory.
-
-Wiring methods and practices is another major content area. Candidates should study cable wiring methods, raceways, boxes, fittings, support and securing requirements, conductor protection, installation locations, transition points, bending rules, and common residential wiring conditions. Practicing with the highlighted and tabbed NEC can help candidates build speed in this subject area.
-
-Personal jobsite safety should be studied through OSHA and related electrical safety knowledge. Candidates should review electrical hazards, personal protective equipment, ladders, scaffolds, fall protection, tools, excavation concerns, material handling, hazard communication, and general construction safety practices. Safety questions may involve recognizing hazards or finding requirements in OSHA Part 1926.
-
-NFPA 72 supports fire detection and alarm system preparation. Candidates should review initiating devices, notification appliances, circuits, power supplies, system layout concepts, testing concepts, and fire alarm terminology. Even candidates with strong general wiring experience may need extra study time in this area because fire alarm language can be specific.
-
-Photovoltaic Systems, 3rd Edition, 2011 supports solar electric preparation. Candidates should review photovoltaic modules, arrays, conductors, grounding, overcurrent protection, disconnects, inverters, mounting concepts, system sizing, wiring methods, and safety considerations. The NEC should also be used for code-based photovoltaic requirements.
-
-Ugly's Electrical References is useful for reviewing calculations, common electrical formulas, quick reference tables, conversions, wire information, and field terminology. Candidates should use it during study sessions to strengthen calculation speed and reinforce practical electrical reference habits.
-
-A practical study method is to work through the content outline one subject at a time. Start with wiring methods and practices, circuit protection and installation, grounding and bonding, equipment for general use, theory, personal jobsite safety, project design, estimating, measurement, special systems, special equipment, tools, and energy management. During each study session, candidates should use the highlighted and tabbed books under timed conditions to build speed and confidence.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps contractor candidates prepare with organized study materials, trade-focused review, and reference navigation support. This highlighted and tabbed book package is designed to help Arizona R-11 candidates using the NASCLA residential electrical exam option study with a clearer structure.
-
-For many candidates, the challenge is not only knowing residential electrical work. The challenge is knowing where to find information quickly inside the NEC, OSHA, NFPA 72, electrical field references, and photovoltaic study materials. Pass Your NASCLA Exam Prep helps simplify that process by preparing books with highlights and tabs that support focused review and faster navigation.
-
-The highlighted sections help direct attention to important material, while the tabs make it easier to move between major subjects during study sessions. Candidates can use the package to review electrical theory, jobsite safety, estimating, grounding, bonding, circuit protection, wiring methods, equipment, fire alarm systems, photovoltaics, OSHA safety, and electrical calculations in a more organized way.
-
-Pass Your NASCLA Exam Prep’s approach is practical and exam-focused. The goal is to help candidates study with less confusion, use their references more effectively, and build confidence through consistent preparation. No book package can guarantee a passing score or license approval, but organized references can make the preparation process clearer, more efficient, and easier to manage.
 
 ## Frequently asked questions
 

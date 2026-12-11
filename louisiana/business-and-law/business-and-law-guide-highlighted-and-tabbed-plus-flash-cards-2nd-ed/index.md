@@ -72,90 +72,6 @@ Preparing for a master-level licensing examination requires familiarity with bot
 
 The combination encourages active learning rather than simply reading the material once. Candidates can study a chapter, review the corresponding concepts, and return to the reference book to strengthen their understanding.
 
-## Exam Details
-
-The State Plumbing Board of Louisiana administers the Master Plumber and Master Natural Gas Fitter examinations. Both licensing examinations include a business and law component based on the NASCLA Louisiana Master Plumbers and Master Natural Gas Fitters, 2nd Edition.
-
-**Louisiana Master Plumber Examination**
-
-- **Part I:** 80 questions with a three-hour time limit, addressing plumbing code knowledge.
-- **Part II:** 25 questions with a two-hour time limit, addressing applicable sanitary code and sewage disposal requirements.
-- **Part III:** 40 questions with a two-hour time limit, based on the NASCLA Louisiana Master Plumbers and Master Natural Gas Fitters Guide to Business, Law and Project Management, 2nd Edition.
-
-**Louisiana Master Natural Gas Fitter Examination**
-
-- **Part I:** 80 questions with a three-hour time limit, based on the 2021 International Fuel Gas Code.
-- **Part II:** 40 questions with a two-hour time limit, based on the NASCLA Guide to Business, Law and Project Management, Louisiana Master Plumbers and Master Natural Gas Fitters, 2nd Edition.
-
-**Examination Provider:** State Plumbing Board of Louisiana.
-
-**Examination Locations:** Baton Rouge and Shreveport.
-
-The included NASCLA book supports preparation for the business and law examination components. The technical plumbing and natural gas portions use additional designated code references.
-
-## Open Book Test
-
-The Louisiana Master Plumber and Master Natural Gas Fitter written examinations are **open-book examinations**. Candidates may bring approved reference publications into the examination room, subject to the State Plumbing Board of Louisiana's examination requirements.
-
-The NASCLA Louisiana Master Plumbers and Master Natural Gas Fitters, 2nd Edition, is an approved reference for the applicable business and law portions.
-
-Open-book testing requires candidates to understand the reference's organization and efficiently locate relevant information during timed examination sessions.
-
-**Important Examination Reference Rules:**
-
-- Approved reference books may be highlighted and tabbed.
-- Written notes in reference materials are prohibited.
-- Candidates may not write in reference books during the examination.
-- Loose pages, sticky notes, and notepads are prohibited.
-- Permitted reference books must meet the Board's binding requirements.
-- Electronic devices capable of recording data are prohibited during the examination.
-
-The included flash cards are intended for studying and are **not examination-room reference materials**. Candidates should use them during preparation and bring only materials permitted by the State Plumbing Board of Louisiana to the examination.
-
-Highlighting and tabs can make navigation easier, but candidates should also understand the underlying material. Regular practice locating information helps develop useful habits for timed open-book testing.
-
-## Licensing Steps
-
-Louisiana regulates master-level plumbing and natural gas licenses through the State Plumbing Board of Louisiana. Applicants must meet the qualifications and complete the examination and licensing procedures for their selected classification.
-
-**Step 1: Choose Your Licensing Classification**
-
-Determine whether you are pursuing the Louisiana Master Plumber license or the Master Natural Gas Fitter license. Each classification involves different technical responsibilities and examination requirements.
-
-**Step 2: Review Eligibility Requirements**
-
-Review the qualifications established by the Board, including applicable trade experience and existing license requirements. Applicants must meet the eligibility standards for their selected classification.
-
-**Step 3: Complete the Examination Application**
-
-Submit the required examination application and supporting documentation to the State Plumbing Board of Louisiana according to its application instructions.
-
-**Step 4: Prepare Your Examination References**
-
-Study the appropriate technical code publications and use the highlighted and tabbed NASCLA guide for business and law preparation. Incorporate flash-card review into your study schedule.
-
-**Step 5: Attend the Scheduled Examination**
-
-Follow the Board's examination notification instructions and bring the required identification, admission materials, permitted supplies, and approved reference books.
-
-**Step 6: Complete the License Application Process**
-
-After passing the required examination, follow the Board's instructions for completing the applicable licensing paperwork and satisfying the remaining requirements.
-
-## State Requirements
-
-The State Plumbing Board of Louisiana establishes licensing requirements for professionals performing regulated plumbing and natural gas work.
-
-A Louisiana Master Plumber is qualified to perform plumbing installation, repair, and maintenance and may employ licensed journeyman plumbers and registered apprentices within the applicable regulatory framework.
-
-A Louisiana Master Natural Gas Fitter is qualified to install, repair, and alter natural gas systems and employ licensed natural gas fitters and registered apprentices.
-
-Master-level professionals must understand more than technical installation procedures. Business responsibilities, financial management, customer relationships, contracts, safety, and applicable laws are also important parts of operating professionally.
-
-The NASCLA guide addresses these business-related subjects and supports candidates preparing for the designated examination components.
-
-Louisiana license holders must also satisfy applicable continuing education and licensing renewal responsibilities established by the State Plumbing Board.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Louisiana Master Plumbers and Master Natural Gas Fitters, 2nd EditionIncluded Book:** The highlighted and tabbed reference supplied in this bundle. It addresses business planning, licensing, insurance, estimating, contracts, project management, employee relationships, financial administration, taxation fundamentals, and lien laws. It is designated for the business and law examination components.
@@ -167,26 +83,6 @@ An identified reference for the applicable residential plumbing content on the L
 Designated sanitary code material for the second portion of the Louisiana Master Plumber examination. This publication is not included in the featured bundle.
 - **2021 International Fuel Gas Code**
 The designated technical reference for Part I of the Louisiana Master Natural Gas Fitter examination. This publication is not included in the featured bundle.
-
-## Test Information and Study Materials
-
-The NASCLA Contractors Guide to Business, Law and Project Management, Louisiana Master Plumbers and Master Natural Gas Fitters, 2nd Edition, is organized into three major parts. These sections address the core business knowledge associated with operating a construction-related business.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces business planning, business structures, licensing, insurance, basic management, and marketing. These subjects help readers understand important decisions involved in establishing and organizing a contracting business.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on estimating, contract management, scheduling, project management, safety, environmental responsibilities, and professional relationships with employees, subcontractors, and customers.
-
-These subjects help contractors understand how business practices affect project organization, communication, and everyday operations.
-
-**Part 3: Business Administration**
-
-The third section covers financial management, taxation fundamentals, and lien laws. Understanding these concepts provides a foundation for managing important administrative responsibilities.
-
-The three-part structure helps candidates organize their preparation into manageable subjects and develop greater familiarity with the business and law material.
 
 ## How to Study with the Included Flash Cards
 
@@ -217,20 +113,6 @@ Using a highlighted and tabbed reference effectively requires familiarity with i
 - **Combine Study Methods:** Alternate between reading the manual and reviewing flash cards.
 
 These techniques help candidates develop both subject familiarity and reference-navigation skills, which are especially important when working with open-book examination materials.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that preparation for a professional licensing examination requires organization, consistent study, and familiarity with the designated reference materials.
-
-The Louisiana NASCLA Highlighted & Tabbed Guide + Flash Cards Bundle supports these goals by combining an official reference publication with useful study features.
-
-Highlighting helps direct attention toward important material, tabs support reference navigation, and flash cards encourage repeated review of business and law concepts.
-
-For experienced plumbing and natural gas professionals, studying contractor business responsibilities can introduce subjects that differ from everyday technical work. Topics such as business formation, contracts, financial management, employee responsibilities, and project administration require focused attention.
-
-Pass Your NASCLA Exam Prep encourages students to develop preparation routines built around trade-focused review, organized study guidance, practice-oriented learning, and efficient reference navigation.
-
-Our goal is to support candidates as they strengthen their understanding of examination material, develop productive study habits, and approach their licensing examinations with greater confidence.
 
 ## Frequently asked questions
 

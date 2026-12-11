@@ -51,47 +51,6 @@ Instead of purchasing a large reference library individually, this rental packag
 - **Package Cost:** $2,539.00 plus the $1,000 refundable book deposit, for a total of $3,539.00 due with the package.
 - **Processing Time:** Please allow up to 15 business days for book and course rental package orders.
 
-## Exam Details
-
-The trade examination used for Georgia General Contractor and General Contractor Limited Tier applicants is the **NASCLA Accredited Examination for Commercial General Building Contractors**. The examination tests broad commercial construction knowledge and requires candidates to work efficiently across numerous subject areas and reference materials.
-
-- **Trade Exam:** NASCLA Accredited Examination for Commercial General Building Contractors
-- **Testing Provider:** PSI
-- **Number of Questions:** 115
-- **Time Allowed:** 330 minutes
-- **Minimum Passing Score:** 70%, or 81 correct answers
-- **Additional Georgia Exam:** Georgia Business & Law is a separate examination requirement.
-
-The length and breadth of the NASCLA examination make reference familiarity especially important. Successful preparation involves more than reading each book from beginning to end. Candidates benefit from understanding major construction concepts, recognizing which reference applies to a particular question, and practicing how to locate specific information efficiently under timed conditions.
-
-## Open Book Test
-
-The Georgia NASCLA Commercial General Building Contractor examination is an **open-book test**. Candidates may use approved references during the examination, subject to testing-center reference rules.
-
-Open-book testing rewards preparation and efficient navigation. Having access to a reference does not eliminate the need to understand the subject. Searching through unfamiliar books for every question can consume valuable examination time. A stronger strategy is to study the concepts in advance, become familiar with the organization of each major reference, and use the books to confirm specific code provisions, tables, standards, procedures, or technical details when necessary.
-
-The rental books in this package are highlighted and tabbed for exam preparation. Candidates should still spend time working directly with the books before the examination so the location and structure of important information becomes familiar.
-
-References used at the testing center must comply with the applicable examination rules. References may be highlighted, underlined, and indexed but must otherwise remain unmarked. Additional loose or attached papers are not permitted, and tabs used for examination references must be permanent rather than temporary removable tabs.
-
-## Licensing Steps
-
-1. **Select the appropriate Georgia license classification.** Determine whether you are pursuing the General Contractor or General Contractor Limited Tier licensing path and the appropriate application type.
-2. **Complete the Georgia licensing application process.** Applicants submit the required information and documentation through Georgia's professional licensing process.
-3. **Receive examination eligibility.** Examination eligibility is determined through the applicable state licensing process.
-4. **Prepare for both required examinations.** Georgia candidates must plan for the NASCLA Commercial General Building Contractors examination and the separate Georgia Business & Law examination.
-5. **Study using the required references.** Use the rental books alongside the online course to build subject knowledge and improve reference navigation.
-6. **Practice under timed conditions.** Develop a consistent strategy for answering questions, locating important information, and managing the 330-minute examination period.
-7. **Complete remaining licensing requirements.** After satisfying examination requirements, follow the applicable Georgia licensing instructions for completion of the licensing process.
-
-## State Requirements
-
-Commercial General Contractor licensing in Georgia is administered through the State Licensing Board for Residential and Commercial General Contractors. Applicants must follow the requirements associated with their specific license classification and application type.
-
-Georgia uses the NASCLA Accredited Examination for Commercial General Building Contractors for the trade examination requirement applicable to General Contractor and General Contractor Limited Tier licensing paths. Candidates must also pass the separate Georgia Business & Law examination.
-
-The licensing process and the examination process are related but separate. Exam preparation helps candidates work toward satisfying the testing portion of the licensing requirements, while the Georgia licensing board determines application eligibility and license issuance.
-
 ## Reference Books
 
 - **Included Rental Book: Georgia NASCLA Contractors Guide to Business, Law and Project Management, Georgia State Licensing Board for Residential and General Contractors, 3rd Edition**
@@ -144,26 +103,6 @@ Reviews concrete construction practices with emphasis on planning, placement, fi
 Provides standards for EIFS materials, installation, drainage, and exterior building envelope applications.
 - **Included Rental Book: Developing Your Stormwater Pollution Prevention Plan – A Guide for Construction Sites, United States Environmental Protection Agency**
 Provides construction-site guidance related to stormwater pollution prevention planning and environmental responsibilities.
-
-## Test Information and Study Materials
-
-A large reference set is most valuable when you know how to use it efficiently. The NASCLA commercial building examination covers numerous construction disciplines, so your preparation should combine technical knowledge with repeated practice locating information in the books.
-
-Start by developing familiarity with each book's table of contents, index, chapter structure, terminology, and major subject areas. During practice, identify which references are most useful for specific types of questions. This builds the association between a construction topic and the book most likely to contain the answer.
-
-Timed practice is equally important. With 115 questions and 330 minutes available, spending too much time searching for one detail can affect your ability to complete the examination. Practice answering questions you know first, using references for confirmation when needed, and maintaining a steady pace throughout the session.
-
-The online course included with this package provides **6 months of course access**, giving you a structured study resource to use alongside the rental library. Combining course study with repeated reference navigation helps turn a large collection of books into a more manageable preparation system.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps contractor candidates approach exam preparation with organization, repetition, and practical study structure. A broad examination such as the NASCLA Commercial General Building Contractors exam can become difficult to manage when candidates jump between books without a plan. Structured preparation helps you divide the material into manageable areas and build familiarity over time.
-
-The course supports trade-focused review and practice-oriented preparation so you can work on understanding construction concepts while becoming more comfortable with the way exam questions may require you to apply them. Rather than relying solely on memorization, the goal is to strengthen your ability to identify the issue being tested and determine where supporting information can be found.
-
-Reference navigation is another important part of preparation. Because this is an open-book exam, learning how your books are organized can save valuable time. The highlighted and tabbed rental books provide an organized starting point, while regular practice helps you develop your own familiarity with the reference library.
-
-Pass Your NASCLA Exam Prep also helps create a more consistent preparation routine. Combining organized course study, reference work, and timed practice gives candidates a practical structure for preparing for a demanding commercial contractor examination without treating the books as a last-minute lookup tool.
 
 ## What Is Included in the Georgia NASCLA Book & Course Rental Package?
 

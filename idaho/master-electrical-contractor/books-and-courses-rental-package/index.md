@@ -49,65 +49,6 @@ The rental format gives candidates access to a broad collection of technical and
 
 For an open-book electrical exam, productive preparation involves more than simply owning or carrying the references. Candidates should develop familiarity with the organization of each book, understand what types of questions are likely to lead to each reference, and practice locating information under time pressure. Highlighted and tabbed books provide an organized foundation for that type of preparation.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is part of the NASCLA Accredited Electrical Examination Program. The examination is designed for Electrical Contractors, Master Electricians, and Unlimited Electricians and is accepted by participating state and local licensing agencies.
-
-The Idaho Electrical Board, operating through the Division of Occupational and Professional Licenses, is a participating NASCLA agency and accepts the Electrical Contractor/Master Electrician examination. Idaho also accepts the NASCLA Journeyman Electrician examination.
-
-The electrical contractor examination is designed around professional electrical knowledge used in the field. Candidates should prepare for topics involving electrical theory, National Electrical Code requirements, calculations, wiring methods, grounding and bonding, overcurrent protection, equipment, motors, transformers, safety, project design and management, special electrical systems, and other trade-related subjects.
-
-A strong study plan should involve the entire reference set rather than relying only on the National Electrical Code. Some questions may require NEC research, while others may involve OSHA construction-safety requirements, NFPA 70E workplace electrical-safety practices, electrical theory, energy standards, project-management concepts, or supporting technical references.
-
-Idaho also separately regulates individual electrical licenses and electrical contractor licenses. Candidates should understand which credential they need and how the individual electrician license relates to the contractor business they intend to operate or supervise.
-
-## Open Book Test
-
-The NASCLA Accredited Electrical Examination Program includes an open-book Electrical Contractor examination. Approved references may be used according to the testing rules applicable to the examination.
-
-Because the exam is open book, reference familiarity should be part of regular preparation. Technical books can contain hundreds of pages of material, and candidates who do not know where information is located can lose valuable time. Effective preparation includes identifying the subject of the question, selecting the most appropriate reference, and locating the relevant requirement efficiently.
-
-The 2023 National Electrical Code should receive extensive navigation practice. Candidates should become comfortable working with the index, definitions, chapters, articles, tables, exceptions, and cross-references. Important areas of study include branch circuits, feeders, services, conductor sizing, ampacity, overcurrent protection, grounding and bonding, wiring methods, electrical equipment, motors, transformers, special occupancies, special equipment, and specialized systems.
-
-Electrical theory should also be studied through active calculations and problem solving. Candidates should practice voltage, current, resistance, power, circuit relationships, motors, transformers, and other electrical concepts. A consistent calculation process can make it easier to identify the information provided, determine what must be solved, select the proper formula, and then check whether an NEC rule changes the final answer.
-
-Safety preparation should include both OSHA Part 1926 and NFPA 70E. OSHA Part 1926 addresses construction-safety requirements, while NFPA 70E focuses on electrical safety in the workplace. Candidates should understand how the references differ and practice locating the appropriate sections for different types of safety questions.
-
-The highlighted and tabbed format is particularly useful when candidates work with the books throughout the six-month course period. Repeated use can build familiarity with the tabs, help important information become easier to recognize, and support faster navigation during practice sessions.
-
-## Licensing Steps
-
-1. **Determine the Idaho electrical credential you need.** Idaho separately licenses Electrical Contractors, Master Electricians, Journeyman Electricians, and several specialty electrical classifications.
-2. **Review the qualification requirements.** The requirements differ depending on whether the applicant is applying as an individual electrical contractor or as a business entity.
-3. **Meet the individual contractor qualification when applicable.** An individual electrical contractor applicant must either complete 2,000 hours of work while holding an Idaho Electrical Journeyman license or hold an active Idaho Master Electrician license.
-4. **Designate a supervising employee for an entity application.** A business entity must designate an individual who is a supervisory employee to represent the entity for examination purposes.
-5. **Maintain an eligible supervising electrician.** An entity contractor must employ at least one active Idaho licensed Electrical Journeyman or Idaho Master Electrician. A supervising Journeyman must have completed the required 2,000 hours of work.
-6. **Prepare for the applicable examination.** Use the highlighted and tabbed rental books with 6 months of course access to review electrical theory, Code application, safety, calculations, project management, and reference navigation.
-7. **Use the NASCLA examination pathway when applicable.** Idaho participates in the NASCLA Accredited Electrical Examination Program and accepts the Electrical Contractor/Master Electrician examination.
-8. **Complete the applicable Idaho application process.** Submit the required application and supporting information to the Idaho Division of Occupational and Professional Licenses.
-9. **Complete insurance requirements after passing the examination.** Electrical contractor applicants must submit proof of the insurance required by the Idaho Electrical Board before the contractor license is issued.
-10. **Receive licensing approval.** Passing an examination does not by itself create an Idaho electrical contractor license. The applicant must complete the licensing process and receive approval from the Idaho Electrical Board.
-
-## State Requirements
-
-Electrical licensing in Idaho is administered through the Idaho Electrical Board within the Division of Occupational and Professional Licenses. Idaho regulates Electrical Contractors, Master Electricians, Journeyman Electricians, apprentices, specialty contractors, and specialty electricians.
-
-An individual applicant for an Idaho Electrical Contractor license must satisfy one of two qualification pathways. The applicant may have completed 2,000 hours of work while holding an Idaho Electrical Journeyman license, or the applicant may hold an active Idaho Master Electrician license.
-
-A business entity applying for an Electrical Contractor license must designate an individual to represent the entity for examination purposes. The designated person must be a supervisory employee and may not represent another contractor-license applicant at the same time.
-
-The entity must also employ at least one active Idaho licensed Electrical Journeyman or Idaho Master Electrician. When the supervising electrician is a Journeyman, the Journeyman must have completed 2,000 hours of qualifying work.
-
-Idaho's electrical rules connect the contractor's allowable scope of work to the license held by the supervising electrician. This makes the supervising electrician an important part of the contractor's ongoing licensing structure rather than simply an individual named for application purposes.
-
-The supervising Master Electrician, Journeyman Electrician, residential electrician, or limited electrical installer must be available during working hours to carry out supervisory responsibilities. The supervising electrician is responsible for supervising the electrical installations performed by the contractor within the scope of that person's license.
-
-After passing the applicable contractor examination, applicants must provide proof of insurance before the license is issued. Idaho requires electrical contractor applicants to provide proof of $300,000 in liability insurance and workers' compensation insurance unless the applicant qualifies for an exemption from workers' compensation requirements.
-
-Idaho participates in the NASCLA Accredited Electrical Examination Program and accepts both the NASCLA Electrical Contractor/Master Electrician examination and the NASCLA Journeyman Electrician examination. The NASCLA examination can satisfy an accepted testing component, but Idaho retains responsibility for approving and issuing the applicable state license.
-
-Candidates should distinguish between an Idaho Master Electrician license and an Idaho Electrical Contractor license. A Master Electrician is an individual credential, while an Electrical Contractor license authorizes the individual or business entity to operate as an electrical contractor under Idaho's licensing rules.
-
 ## Reference Books
 
 The Idaho NASCLA Master Electrical Contractor - Books & Courses Rental Package includes the following highlighted and tabbed rental references:
@@ -134,34 +75,6 @@ A technical study reference connecting electrical theory and calculation princip
 An Idaho contractor business and law study reference included in the package to support preparation involving contractor responsibilities, business practices, licensing concepts, and professional requirements.
 
 **All rental books are highlighted and tabbed.Please allow up to 15 business days for book & course rental package orders.**
-
-## Test Information and Study Materials
-
-The combination of highlighted and tabbed reference books with **6 months of course access** gives candidates a structured approach to NASCLA electrical preparation. The books provide the technical source material, while the course helps organize study around important electrical subjects and practical reference-navigation skills.
-
-Start with the 2023 National Electrical Code and use it regularly throughout preparation. Practice using the index, following cross-references, locating tables, and researching realistic electrical situations. Candidates should aim to understand how Code requirements are organized and how multiple sections may interact within a single electrical problem.
-
-Electrical-theory study should include calculations and conceptual review. Use Delmar's Standard Textbook of Electricity, Ugly's Electrical References, and Understanding Electrical Theory for NEC Applications to reinforce foundational concepts and practical problem solving.
-
-Safety preparation should involve repeated use of OSHA Part 1926 and NFPA 70E. Understanding which reference applies to construction safety and which addresses electrical workplace safety can help candidates approach safety questions more efficiently.
-
-Project-management and contractor-business preparation should also be part of the study schedule. Electrical contracting involves planning, communication, supervision, documentation, scheduling, risk management, and business responsibilities in addition to technical installation work.
-
-Timed reference exercises can help candidates build speed with the highlighted and tabbed books. Select a practice question, identify the subject, choose the most appropriate reference, locate the supporting information, and track the time required. Consistent practice can show which subjects and references need additional review.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical professionals organize preparation for the Idaho NASCLA Master Electrical Contractor examination through structured study guidance, trade-focused review, practice-oriented preparation, and hands-on reference navigation.
-
-The highlighted and tabbed rental books give candidates an organized reference set they can use throughout the preparation period. Tabs help major sections become easier to locate, while highlighting helps important information stand out during repeated review and practice.
-
-With **6 months of course access**, candidates can build a study schedule around work and personal responsibilities while reviewing electrical theory, calculations, National Electrical Code requirements, safety, project management, and contractor-business material.
-
-Trade-focused preparation helps connect electrical principles with Code application. Candidates can practice determining whether a problem requires an NEC lookup, calculation, safety reference, technical textbook, or project-management resource.
-
-Practice-oriented study can also help identify weaker areas. One candidate may need additional grounding and bonding review, while another may benefit from more electrical-theory or calculation work. Others may need more practice with safety references, project-management material, or contractor-business topics.
-
-Pass Your NASCLA Exam Prep supports candidates with organized study guidance, practical reference exercises, trade-focused review, and a confidence-building study structure. The program is designed to strengthen preparation and familiarity with the material without guaranteeing a passing score, licensing approval, or specific examination result.
 
 ## Frequently asked questions
 

@@ -40,71 +40,6 @@ The included Georgia NASCLA Contractors Guide to Business, Law and Project Manag
 
 Please allow 15 business days for preparation of highlighted and tabbed book package orders. This preparation period allows the complete set to be assembled, inspected, highlighted, permanently tabbed, and organized before shipment.
 
-## Exam Details
-
-This complete reference package supports preparation for two separate examinations associated with Georgia commercial general contractor licensing: the NASCLA Accredited Examination for Commercial General Building Contractors and the Georgia Business and Law examination.
-
-The NASCLA examination addresses the technical knowledge used to plan, manage, supervise, and complete commercial building projects. Its broad subject coverage reflects the responsibilities of a commercial general contractor coordinating multiple construction trades and project phases.
-
-The listed references address construction jobsite management, project management, estimating, contracts, safety, structural concrete, reinforcing steel, precast concrete, post-tensioning, steel decking, steel joists, wood trusses, masonry, excavation, carpentry, roofing, accessibility, commercial building codes, stormwater controls, green building, gypsum construction, exterior insulation systems, and mechanical and electrical coordination.
-
-The Georgia Business and Law examination focuses on the legal, financial, administrative, and operational responsibilities involved in conducting a contracting business in Georgia. Study areas include contractor licensing, business organization, financial management, contracts, employment responsibilities, insurance, bonding, safety, liens, project administration, and other state-specific business requirements.
-
-Georgia uses PSI to administer its contractor examination program. Eligibility to take the Georgia licensing examinations is determined through the State Licensing Board for Residential and Commercial General Contractors. Candidates must follow the Board’s application and examination-approval procedures before scheduling.
-
-General Contractor and General Contractor Limited Tier candidates must pass both the Georgia Business and Law examination and the NASCLA Accredited Examination for Commercial General Building Contractors within the eligibility period provided after approval. Passing the examinations does not independently issue a contractor license. Applicants must complete the licensing application and satisfy all other Georgia requirements.
-
-Candidates who have previously passed the NASCLA examination may transmit their results to Georgia through the NASCLA National Examination Database. The transcript is paired with the applicant’s Georgia licensing materials, but it does not replace the state Business and Law examination or the remaining application requirements.
-
-## Open Book Test
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is an open-book examination. Candidates are responsible for obtaining and bringing permitted references to the testing center. The examination site does not provide the complete book library.
-
-The open-book format allows candidates to consult approved publications, but it does not eliminate the need for detailed study. The reference set contains thousands of pages across codes, textbooks, manuals, standards, and technical guides. Candidates who are unfamiliar with the books may spend too much time searching for information during the examination.
-
-A reliable open-book strategy starts with recognizing the subject of the question. The candidate should then select the publication most likely to contain the answer and use the index, table of contents, chapter headings, definitions, code sections, or technical tables to locate the relevant material.
-
-A structural concrete question may require ACI 318, while a question about concrete placement or field quality may involve The Contractor’s Guide to Quality Concrete Construction. A reinforcing-bar question may require Placing Reinforcing Bars. Steel construction questions may involve the Steel Deck Institute manual or the technical digest covering steel joists and joist girders.
-
-Accessibility questions may rely on ICC A117.1, while broader commercial code questions may require the International Building Code. Excavation and underground utility questions may involve Pipe and Excavation Contracting, and jobsite safety questions may require 29 CFR Part 1926.
-
-The highlighting and permanent tabs in this package support faster reference navigation. Candidates should still practice with the books before test day so they understand what each tab represents and how the highlighted material fits within the surrounding chapter or code section.
-
-All references brought into the testing room must comply with the current examination rules. Candidates should review the applicable candidate bulletin before test day and avoid adding loose papers, removable notes, unauthorized inserts, or other prohibited materials.
-
-## Licensing Steps
-
-1. **Select the appropriate Georgia license type.** Determine whether the applicant is seeking a General Contractor or General Contractor Limited Tier license and whether the license will be held by an individual or through a qualifying agent.
-2. **Review the application requirements.** Applicants should understand the experience, financial, insurance, qualifying-party, examination, and supporting-document requirements for the selected license.
-3. **Complete the Georgia application.** Submit the required business, personal, ownership, qualifying-agent, and classification information through the Georgia licensing process.
-4. **Provide supporting documentation.** The application may require experience verification, financial information, insurance documentation, references, affidavits, and other materials.
-5. **Receive examination approval.** The Georgia Board determines eligibility before the candidate may schedule the required examinations.
-6. **Prepare for the Georgia Business and Law examination.** Study the Georgia-specific NASCLA business book and practice locating information efficiently.
-7. **Prepare for the NASCLA trade examination.** Use the complete technical reference set to review construction subjects and practice open-book navigation.
-8. **Schedule the examinations through PSI.** Approved candidates follow PSI’s registration and scheduling procedures.
-9. **Pass both required examinations.** General Contractor and General Contractor Limited Tier candidates must complete the Georgia Business and Law and NASCLA trade examinations.
-10. **Submit or transmit examination results.** Previously earned NASCLA results may be transmitted through the NASCLA National Examination Database when applicable.
-11. **Complete the licensing review.** The Georgia Board reviews the application, examination results, experience, financial documents, insurance information, and other required materials.
-12. **Receive the license before contracting.** Applicants must obtain the appropriate Georgia license before offering or performing covered commercial general contractor services for compensation.
-
-## State Requirements
-
-The Georgia State Licensing Board for Residential and Commercial General Contractors regulates commercial general contractor licensing. A person or business offering or performing covered general contractor services for compensation must hold the appropriate state license unless the work falls within a recognized exemption.
-
-Georgia offers General Contractor and General Contractor Limited Tier licenses. The unlimited General Contractor license and the Limited Tier license have different scopes and financial requirements. Applicants should choose the license category that matches the size and nature of the projects they intend to perform.
-
-A license may be issued to an individual or connected with a business through a qualifying agent. The application type should reflect how the applicant intends to conduct business. Qualifying-agent applicants must satisfy the requirements associated with representing and qualifying the business entity.
-
-Georgia candidates applying by examination must pass the NASCLA Accredited Examination for Commercial General Building Contractors and the Georgia Business and Law examination. The Business and Law requirement also applies in situations where an applicant uses a previously earned NASCLA result.
-
-Applicants must demonstrate the experience required for the selected license. The documentation should accurately describe the applicant’s responsibilities, project involvement, supervisory duties, and commercial construction background.
-
-Financial responsibility is part of the licensing process. The required financial information depends on the license type and application category. Applicants should submit current, complete documents that meet the Board’s instructions.
-
-Insurance and business documentation may also be required. Applicants should review the current checklist for their exact application type and provide every requested item. Missing forms, incomplete affidavits, unresolved qualifying-agent information, or insufficient financial materials can delay the licensing review.
-
-Georgia contractor licenses must be renewed according to the state’s renewal schedule. Commercial general contractor licenses are renewed by June 30 of even-numbered years. License holders are responsible for maintaining the required status and completing renewal before the applicable deadline.
-
 ## Reference Books
 
 - **Mechanical and Electrical Systems for Construction Managers, 4th Edition**
@@ -155,30 +90,6 @@ Explains concrete materials, preparation, placement, consolidation, finishing, c
 Explains stormwater planning, erosion and sediment controls, pollution prevention, inspections, documentation, and construction-site responsibilities.
 - **Georgia NASCLA Contractors Guide to Business, Law and Project Management, Georgia State Licensing Board for Residential and General Contractors, 3rd Edition**
 Supports preparation for the Georgia Business and Law examination with state-focused material involving licensing, contracts, finance, insurance, employment, safety, liens, and project administration.
-
-## Test Information and Study Materials
-
-Begin by separating the Georgia Business and Law reference from the NASCLA technical library. This makes it easier to create a focused study plan for each required examination.
-
-For Business and Law preparation, review the Georgia guide’s chapter structure and index. Practice locating information involving licensing, contracts, financial management, insurance, workers’ compensation, liens, employment responsibilities, safety, and project administration.
-
-For the NASCLA examination, organize the technical books into manageable groups. Create separate groups for project management, safety, building codes, accessibility, concrete, structural systems, masonry, carpentry, roofing, excavation, environmental controls, and mechanical and electrical systems.
-
-Practice identifying the correct book before searching for the answer. Read a sample question, isolate the main subject, select the publication most likely to contain the information, and then use the tabs, index, or table of contents to locate the applicable section.
-
-Timed exercises help candidates develop a repeatable open-book process. The goal is to recognize the topic, select the correct reference, find the supporting material, and evaluate the answers without spending unnecessary time searching unrelated books.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps Georgia contractor candidates turn a large business and technical reference library into an organized preparation system. Highlighting and permanent tabs reduce the initial setup work and give candidates a consistent structure for studying.
-
-Trade-focused review becomes more manageable when the references are divided by subject. Candidates can connect concrete, masonry, steel, roofing, excavation, accessibility, safety, project-management, and building-system questions with the publications most likely to contain the answers.
-
-Practice-oriented preparation encourages candidates to use the books actively. Students can work through questions, recognize important terms, choose the correct publication, and use the prepared tabs to locate technical information.
-
-Reference-navigation practice is especially important for an open-book examination with a large library. Becoming familiar with the highlighting, indexes, chapters, code sections, and technical tables helps candidates develop a more efficient exam-day method.
-
-Pass Your NASCLA Exam Prep does not guarantee a passing examination result, licensing approval, or license issuance. The complete highlighted and tabbed book set provides organized study support, trade-focused preparation, reference-navigation practice, and a stronger foundation for pursuing a Georgia commercial general contractor license.
 
 ## Frequently asked questions
 

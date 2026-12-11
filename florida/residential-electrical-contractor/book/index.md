@@ -58,64 +58,6 @@ ACE introduces AI-supported learning designed to help candidates connect hands-o
 
 The free ACE demo introduces an interactive approach to studying electrical concepts and developing more consistent examination preparation habits.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Residential Electrical Contractors is a national examination administered by PSI Services LLC through NASCLA's accredited examination program.
-
-The examination evaluates the technical knowledge associated with residential electrical installation, maintenance, repair, and service.
-
-- **Examination:** NASCLA Accredited Trade Examination for Residential Electrical Contractors.
-- **Examination Sponsor:** National Association of State Contractors Licensing Agencies (NASCLA).
-- **Testing Provider:** PSI Services LLC.
-- **Examination Format:** Computer-based, multiple-choice examination.
-- **Scored Questions:** 100.
-- **Additional Questions:** 10 unscored experimental questions.
-- **Minimum Passing Score:** 70 correct answers out of 100 scored questions.
-- **Time Limit:** 270 minutes, or 4 hours and 30 minutes.
-- **Reference Format:** Open book.
-- **Examination Approval:** NASCLA preapproval before PSI scheduling.
-- **Florida Licensing Connection:** Residential Electrical Specialty Contractor certification by endorsement.
-
-The examination covers electrical theory, workplace safety, project design, grounding and bonding, special systems, testing equipment, circuit protection, wiring methods, general-use equipment, and energy efficiency.
-
-Passing results can be transmitted through the NASCLA National Examination Database to participating licensing agencies.
-
-## Open Book Test
-
-The **NASCLA Residential Electrician examination is an open book test**. Candidates may bring approved reference materials into the PSI examination center.
-
-Open book testing requires effective preparation because candidates must answer technical questions while managing their examination time.
-
-The examination includes 100 scored questions and 10 unscored experimental questions within the designated testing period.
-
-Approved references may be highlighted, underlined, and indexed before the examination. Permanent reference tabs are permitted, but temporary tabs and handwritten notes are prohibited.
-
-Reference books cannot contain additional loose or attached papers. Candidates must bring their own authorized reference materials.
-
-PSI permits a silent, battery-operated, nonprinting, nonprogrammable calculator without an alphabetic keyboard.
-
-For questions involving construction plans, the testing center provides a physical diagram and blueprint packet.
-
-Effective preparation includes practicing code lookups, understanding electrical terminology, and recognizing which reference contains the applicable information.
-
-ACE encourages candidates to strengthen these skills through technical review and practice-oriented preparation. AI tutoring platforms and online practice resources are intended for studying rather than use during the proctored examination.
-
-## Licensing Steps
-
-Preparing for the NASCLA Residential Electrician examination and obtaining a Florida contractor license involve separate processes.
-
-1. **Identify your licensing goal:** Review the NASCLA examination classification and the Florida Residential Electrical Specialty Contractor endorsement pathway.
-2. **Evaluate your qualifications:** Determine whether your existing electrical contractor license and professional experience satisfy the applicable Florida endorsement requirements.
-3. **Apply for NASCLA approval:** Submit the examination application through the NASCLA National Examination Database.
-4. **Study the examination outline:** Review residential electrical theory, wiring methods, safety requirements, grounding, and circuit protection.
-5. **Prepare with authorized references:** Practice navigating the National Electrical Code and the other designated examination books.
-6. **Schedule with PSI:** After receiving NASCLA approval, arrange your examination appointment through PSI.
-7. **Complete the examination:** Take the computer-based residential electrical contractor examination.
-8. **Transmit examination results:** Use the NASCLA National Examination Database to send your passing transcript to an accepting licensing agency.
-9. **Complete Florida endorsement requirements:** Submit the applicable electrical specialty contractor endorsement application and supporting documentation to Florida DBPR.
-
-NASCLA examination results satisfy only the examination component accepted by a participating licensing authority. Professional licensure requires completion of the applicable state process.
-
 ## Florida State Requirements
 
 Florida regulates electrical contractors through the Department of Business and Professional Regulation (DBPR) and the Electrical Contractors' Licensing Board.
@@ -160,32 +102,6 @@ Provides requirements for product safety signs, labels, hazard communication, an
 Addresses construction requirements for one- and two-family dwellings, including residential systems and building provisions relevant to electrical installation coordination.
 
 NASCLA identifies these references for examination preparation and authorized open book use. Candidates should become familiar with the organization of each reference and the subjects it addresses.
-
-## Test Information and Study Materials
-
-The NASCLA Residential Electrician examination evaluates ten subject categories. Understanding each category helps candidates organize study sessions and prioritize technical review.
-
-**Electrical Theory – 9 Questions:** Review Ohm's law, electrical power, voltage, current, resistance, circuit relationships, and basic electrical calculations.
-
-**Personal and Jobsite Safety – 8 Questions:** Study electrical hazards, safe work practices, OSHA construction requirements, and NFPA 70E electrical safety principles.
-
-**Project Design, Estimating and Management – 8 Questions:** Review construction plans, electrical materials, project coordination, estimating concepts, and professional electrical contracting responsibilities.
-
-**Grounding and Bonding – 14 Questions:** Study grounding electrode systems, equipment grounding conductors, bonding requirements, grounding connections, and electrical fault-current paths.
-
-**Special Systems and Special Equipment Installations – 7 Questions:** Review electrical requirements involving specialized residential equipment and related installations.
-
-**Tools and Test Equipment – 7 Questions:** Study meters, testing instruments, diagnostic procedures, and tools commonly used in electrical installation and maintenance.
-
-**Circuit Protection and Installation – 16 Questions:** Review overcurrent protective devices, circuit ratings, equipment protection, branch circuits, and installation requirements.
-
-**Wiring Methods and Practices – 17 Questions:** Study conductor selection, wiring materials, cable assemblies, raceways, boxes, installation methods, and related NEC provisions.
-
-**Equipment for General Use – 13 Questions:** Review switches, receptacles, luminaires, appliances, motors, panels, and other commonly installed electrical equipment.
-
-**Energy Efficiency and Management – 1 Question:** Review basic electrical energy management and efficiency concepts relevant to residential installations.
-
-Wiring Methods and Practices, Circuit Protection and Installation, and Grounding and Bonding account for a combined **47 scored questions**, making these subjects important priorities for examination preparation.
 
 ## Preparing for National Electrical Code Questions
 
@@ -246,22 +162,6 @@ ACE introduces personalized AI-supported preparation that encourages candidates 
 Reviewing incorrect answers can reveal unfamiliar terminology, calculation mistakes, or difficulty navigating the appropriate reference.
 
 Focused review helps candidates spend additional time on challenging topics while reinforcing existing electrical knowledge.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports professionals preparing for contractor licensing and certification examinations through organized study guidance, trade-focused review, and practice-oriented preparation.
-
-With ACE, Pass Your NASCLA Exam Prep introduces AI-supported learning designed to strengthen technical understanding and encourage productive study habits.
-
-The Florida NASCLA Residential Electrician Exam Prep Free Demo Personal AI Tutor introduces a preparation approach centered on electrical theory, residential wiring, circuit protection, grounding and bonding, workplace safety, technical calculations, and code navigation.
-
-For professionals pursuing NASCLA Residential Electrical Contractor examination success, structured studying helps connect practical installation experience with examination-style questions.
-
-ACE emphasizes technical explanations, targeted review, and stronger familiarity with the authorized reference materials.
-
-Whether you are pursuing residential electrical contractor licensing in a participating jurisdiction or exploring Florida specialty electrical contractor endorsement, the free demo introduces an interactive way to organize your preparation.
-
-**Explore personalized NASCLA Residential Electrician exam preparation with ACE by 1 Exam Prep.** Visit the [ACE Personal AI Exam Coach page](https://1examprep.com/pages/ace-by-1-exam-prep-your-personal-ai-exam-coach) to discover the learning experience.
 
 ## Frequently asked questions
 

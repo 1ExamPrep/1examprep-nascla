@@ -58,62 +58,6 @@ The package also includes the **NASCLA Contractors Guide to Business, Law, and P
 - **Total Due:** $3,539, including the refundable deposit.
 - **Order Processing:** Please allow up to 15 business days for book & course rental package orders.
 
-## Exam Details
-
-Tennessee contractor applicants must complete the examinations required for their requested classification. The Tennessee Board for Licensing Contractors requires new contractor applicants to pass the Tennessee **Business and Law** examination, while trade examinations are required for classifications that have a technical testing requirement.
-
-For the BC-B Commercial Building classification, Tennessee accepts the **NASCLA Accredited Examination for Commercial General Building Contractors** as an alternative to the Tennessee-specific commercial building trade examination.
-
-- **NASCLA Exam:** Accredited Examination for Commercial General Building Contractors
-- **Number of Questions:** 115
-- **Time Allowed:** 330 minutes
-- **Minimum Passing Score:** 70%, or 81 correct answers
-- **Tennessee Classification:** BC-B Commercial Building
-- **Additional Tennessee Exam:** Business and Law
-
-The BC-B classification covers commercial building work, including buildings intended for public use and occupancy, residential construction involving more than four units, and buildings exceeding three stories. The NASCLA commercial examination provides an accepted trade-exam pathway for candidates seeking this classification.
-
-The NASCLA examination covers a wide range of construction subjects, including general requirements, site construction, concrete, masonry, metals, wood construction, thermal and moisture protection, finishes, mechanical and plumbing systems, electrical systems, and procurement and contracting requirements.
-
-Tennessee changed its contractor examination provider in 2026. Beginning July 1, 2026, Prov became the Board's provider for new Tennessee contractor exam scheduling. Candidates who had already scheduled certain PSI appointments after July 1 were allowed to keep those appointments during the transition period. New Tennessee exam scheduling is handled through Prov.
-
-## Open Book Test
-
-Tennessee contractor examinations are **Open Book Test** examinations. The Tennessee Board for Licensing Contractors identifies the Business and Law exam as open book, and candidates use approved reference materials according to the applicable examination rules.
-
-Open-book testing makes preparation with the actual reference materials especially important. Having access to books during an examination does not eliminate the need to understand the material. Candidates who are unfamiliar with their references may spend too much time trying to determine which book contains a particular answer.
-
-The rental books included with this package are highlighted and tabbed for exam preparation. These features provide an organized starting point for study and navigation. Candidates should still work with the references regularly so they become familiar with tables of contents, indexes, chapters, technical tables, code sections, terminology, and major subject areas.
-
-A useful open-book strategy is to first identify what a question is testing. From there, select the reference most likely to contain the information, perform a focused lookup, confirm the answer, and move forward. For example, accessibility questions should direct you toward ICC A117.1, OSHA safety questions toward 29 CFR Part 1926, and structural concrete questions toward ACI 318 and related concrete references.
-
-The same principle applies to the Tennessee Business and Law examination. Candidates should become comfortable navigating the Tennessee edition of the NASCLA business and law guide so they can quickly locate state-specific material involving contractor responsibilities, business practices, law, and project management.
-
-## Licensing Steps
-
-1. **Determine the appropriate Tennessee contractor classification.** Candidates pursuing commercial building work generally review the BC-B Commercial Building classification and its scope.
-2. **Identify the Qualifying Agent.** Tennessee uses a Qualifying Agent to complete required examinations for the business seeking licensure. The QA may be an owner, officer, or full-time employee of the applicant entity.
-3. **Complete the Tennessee Business and Law examination.** All new contractor license applicants must pass Tennessee's Business and Law exam.
-4. **Satisfy the commercial trade examination requirement.** For BC-B, Tennessee accepts the NASCLA Accredited Examination for Commercial General Building Contractors as an alternative to the Tennessee commercial trade exam.
-5. **Prepare the contractor license application.** The applicant entity submits the required licensing documentation to the Tennessee Board for Licensing Contractors.
-6. **Provide the applicable financial documentation.** Tennessee contractor licensing includes financial requirements that affect the monetary limit assigned to the license.
-7. **Address the business structure and required registrations.** Complete applicable business registration and entity requirements before licensing.
-8. **Submit the completed application for Board review.** The Board reviews the application, examination results, financial information, experience, and other required materials before issuing a license.
-
-## State Requirements
-
-Contractor licensing in Tennessee is administered by the **Tennessee Board for Licensing Contractors**. Tennessee requires a contractor license before contracting, bidding, offering to engage, or negotiating a price on projects that meet the state's applicable contractor licensing threshold.
-
-The Board issues contractor licenses with both a **classification** and a **monetary limit**. The classification determines the type of work the contractor may perform, while the monetary limit determines the maximum project amount authorized under the license.
-
-The BC-B Commercial Building classification applies to commercial construction and includes buildings for public use and occupancy, residential projects with more than four units, and buildings exceeding three stories. Tennessee accepts the NASCLA National Commercial examination for BC-B.
-
-All new Tennessee contractor applicants must pass the Business and Law examination. A separate trade examination is required for classifications that carry a technical testing requirement. The same person does not have to take both examinations; Tennessee allows the applicant entity to designate the applicable Qualifying Agent for the required testing.
-
-The Board also reviews financial information as part of the licensing process. Beginning July 1, 2026, Tennessee added a contractor surety bond option as an alternative to certain CPA-reviewed or CPA-audited financial statement requirements, subject to the Board's applicable rules.
-
-Passing NASCLA does not automatically issue a Tennessee contractor license. Candidates must still complete Tennessee's Business and Law requirement and satisfy the application, classification, monetary limit, financial, business, and other licensing requirements established by the Board.
-
 ## Reference Books
 
 - **Included Rental Book: NASCLA Contractors Guide to Business, Law, and Project Management, 4th Edition - Tennessee**
@@ -166,36 +110,6 @@ Reviews concrete planning, placement, finishing, quality practices, and practica
 Provides standards addressing exterior insulation and finish systems, including applications incorporating drainage.
 - **Included Rental Book: Developing Your Stormwater Pollution Prevention Plan – A Guide for Construction Sites, United States Environmental Protection Agency**
 Provides guidance for developing and implementing stormwater pollution prevention plans on construction sites.
-
-## Test Information and Study Materials
-
-This package includes **6 months of course access**, giving candidates a structured period to review commercial construction material while becoming familiar with the rental reference library and Tennessee-specific Business and Law material.
-
-**Separate NASCLA study from Tennessee Business and Law preparation.** The NASCLA examination focuses on commercial construction trade knowledge, while Tennessee requires a separate Business and Law exam. Treat them as distinct study goals and allocate preparation time to each.
-
-**Study by construction subject.** Divide NASCLA preparation into general requirements, site work, concrete, masonry, metals, carpentry, safety, roofing, accessibility, building systems, and procurement and contracting.
-
-**Build subject-to-reference associations.** Learn which book should be your first choice for each type of question. This can reduce unnecessary searching and make open-book navigation more efficient.
-
-**Use your highlighted and tabbed books regularly.** Tabs and highlighting provide useful organization, but repeated use is what builds familiarity. Practice with indexes, chapter headings, technical tables, standards, and code sections.
-
-**Practice under timed conditions.** The NASCLA commercial exam contains 115 questions and provides 330 minutes. Timed question sets can help you develop a better sense of pacing and recognize when a reference lookup is taking too long.
-
-**Use the course and books together.** Review a topic in the course, apply that material through practice-oriented study, and then navigate the corresponding reference. This approach reinforces both construction knowledge and open-book navigation skills.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps Tennessee contractor candidates approach NASCLA and state-specific exam preparation with an organized structure built around trade review, practice, reference navigation, and consistent study.
-
-**Organized study guidance** helps divide a broad commercial construction exam into manageable subjects so candidates can work through the material systematically.
-
-**Trade-focused review** reinforces knowledge across project management, OSHA safety, concrete, masonry, framing, roofing, structural systems, accessibility, building codes, excavation, and building systems.
-
-**Practice-oriented preparation** helps candidates apply what they study rather than relying only on passive reading. Exam-focused exercises can strengthen the ability to recognize the construction principle being tested and determine when a reference lookup is appropriate.
-
-**Reference navigation** supports efficient open-book preparation. Regular work with highlighted and tabbed references can help candidates become more familiar with indexes, chapters, standards, tables, and code provisions.
-
-**Confidence-building study structure** develops through consistent review. Combining the rental reference set with **6 months of course access** gives candidates an organized preparation framework for both NASCLA commercial trade knowledge and Tennessee Business and Law.
 
 ## Frequently asked questions
 

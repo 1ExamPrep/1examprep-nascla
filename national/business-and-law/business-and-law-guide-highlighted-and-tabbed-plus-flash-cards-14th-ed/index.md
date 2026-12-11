@@ -75,122 +75,6 @@ This bundle offers complementary learning tools that support different parts of 
 
 The combination helps you develop a preparation routine that goes beyond reading chapters once. Study a topic, review its key concepts, practice recalling the information, and return to the reference when additional review is needed.
 
-## Exam Details
-
-The NASCLA Contractor's Guide to Business, Law and Project Management, Basic 14th Edition, is identified by NASCLA as a reference for several licensing and certification examination programs.
-
-**Examinations That Use the NASCLA Basic 14th Edition:**
-
-- NASCLA Accredited Examination for Commercial General Building Contractors
-- NASCLA Accredited Trade Examination for Electrical Contractors
-- NASCLA Accredited Trade Examination for Residential Electrical Contractors
-- Alabama Electrical examinations administered by Prov
-- Alabama HVAC examinations administered by Prov
-- Alabama Plumbing, Heating and Gas Fitters examinations administered by Prov
-- California Business and Law examination
-- Illinois Roofing examinations administered by Continental Testing Services
-- Kentucky Electrical examinations administered by Prov
-- Massachusetts Electrical examinations
-- New Mexico Business and Law examination
-- National Institute for Certification in Engineering Technologies examinations
-- Oklahoma Business and Law examination
-
-**NASCLA Accredited Examination for Commercial General Building Contractors**
-
-This examination evaluates commercial construction knowledge across a range of subjects. The Basic 14th Edition is included among its examination references.
-
-Major examination content areas include general requirements, site construction, concrete, masonry, metals, wood, thermal and moisture protection, doors and windows, finishes, mechanical and plumbing systems, electrical systems, and procurement and contracting requirements.
-
-The Basic 14th Edition is particularly useful when reviewing business administration, contracts, project management, and construction management principles.
-
-**Exam Format:** Open book.
-
-**Examination Provider:** PSI Services.
-
-**Reference Publication:** NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition.
-
-Other licensing examinations that use this book have their own content outlines, time limits, passing requirements, and approved reference materials. Candidates preparing for technical trade examinations may also need separate codebooks and specialized construction references.
-
-## Open Book Test
-
-The **NASCLA Accredited Examination for Commercial General Building Contractors is an open-book test**. The NASCLA Basic 14th Edition is one of the publications identified for use with this examination.
-
-Open-book testing allows candidates to consult approved references while answering examination questions. However, the ability to locate information efficiently remains an important preparation skill.
-
-The highlighted and tabbed NASCLA guide helps candidates become familiar with the publication's organization and practice finding important material.
-
-**Important Examination Reference Rules:**
-
-- Only approved reference publications may be used during the examination.
-- Designated references may be highlighted and underlined.
-- Permanent indexing tabs are permitted when they comply with examination requirements.
-- Temporary tabs and removable sticky notes are prohibited.
-- Reference materials must otherwise remain unmarked and cannot contain handwritten notes.
-- Loose papers and unauthorized additional materials are not permitted.
-- Testing center personnel determine whether reference materials meet examination requirements.
-
-**Important Tab Acceptance Notice**
-
-The testing facility proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-**Flash Cards:** The included flash cards are supplemental preparation materials and are not approved examination-room references.
-
-The open-book designation above applies to the NASCLA Accredited Commercial General Building Contractor examination. Other examination programs have their own rules concerning reference materials and testing procedures.
-
-## Licensing Steps
-
-The NASCLA Basic 14th Edition is used by candidates pursuing contractor licensing through different examination programs. The licensing process depends on the jurisdiction and contractor classification.
-
-**Step 1: Identify Your Contractor Classification**
-
-Determine the professional classification associated with the construction services you intend to perform. These may include commercial general building, electrical, residential electrical, HVAC, plumbing, or other regulated contracting activities.
-
-**Step 2: Review Licensing Qualifications**
-
-Review the experience, education, qualifying-party, business documentation, insurance, and financial responsibilities established by the applicable licensing authority.
-
-**Step 3: Identify Required Examinations**
-
-Determine whether your selected classification requires a NASCLA Accredited Examination, a business and law examination, a technical trade examination, or a combination of examinations.
-
-**Step 4: Prepare Your Examination References**
-
-Study the NASCLA Basic 14th Edition for applicable business and management subjects. Use the highlighted material and tabs to practice locating information, and incorporate flash-card review into your preparation schedule.
-
-**Step 5: Complete Examination Registration**
-
-Follow the application and scheduling procedures established by the licensing agency or testing provider responsible for your examination.
-
-**Step 6: Complete Your Examination**
-
-Attend your scheduled examination with the required identification and permitted reference materials. Follow the examination provider's testing procedures.
-
-**Step 7: Complete the Licensing Process**
-
-After satisfying examination requirements, submit the necessary licensing documents and complete the approval process established by the applicable authority.
-
-Passing a NASCLA Accredited Examination does not automatically grant a contractor license. Individual jurisdictions maintain their own licensing requirements.
-
-## State Requirements
-
-Contractor licensing requirements vary by state, trade classification, and licensing authority. Some jurisdictions administer separate business and law examinations, while others recognize qualifying results from NASCLA Accredited Examinations.
-
-The NASCLA Accredited Examination Program provides standardized testing programs that participating licensing agencies may recognize for designated classifications.
-
-**Common Contractor Licensing Responsibilities Include:**
-
-- **License Classification:** Selecting the appropriate classification for the construction services performed.
-- **Professional Qualifications:** Meeting applicable experience, education, and qualifying-party requirements.
-- **Examination Requirements:** Completing required business, law, or technical trade examinations.
-- **Business Registration:** Establishing an appropriate business structure and completing required registrations.
-- **Insurance:** Maintaining coverage required by the licensing authority.
-- **Financial Responsibilities:** Providing applicable documentation and maintaining appropriate financial records.
-- **Professional Compliance:** Following construction regulations, contractual obligations, workplace safety requirements, and licensing responsibilities.
-
-The NASCLA Basic 14th Edition introduces construction business management principles that support understanding these responsibilities.
-
-For professionals who already possess technical trade experience, studying business operations can provide a broader understanding of the administrative and legal obligations associated with professional contracting.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th EditionIncluded Book:** The professionally highlighted and tabbed NASCLA publication supplied in this bundle. It covers business planning, organizational structures, licensing, insurance, estimating, contract management, scheduling, project management, workplace safety, environmental responsibilities, financial administration, tax fundamentals, and lien laws. ISBN: 978-1-948558-39-6.
@@ -198,34 +82,6 @@ For professionals who already possess technical trade experience, studying busin
 **Included Study Materials:** Highlighted and tabbed NASCLA Basic 14th Edition reference book and supplemental flash cards.
 
 Additional technical examination references and online course access are not part of the stated bundle.
-
-## Test Information and Study Materials
-
-The NASCLA Contractor's Guide to Business, Law and Project Management, Basic 14th Edition, is organized into three major parts addressing business planning, construction business operations, and administration.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces important concepts involved in establishing and organizing a contracting business.
-
-Topics include developing a business plan, choosing a business structure, understanding licensing and insurance responsibilities, and developing management and marketing skills.
-
-These subjects help contractors recognize the planning and organizational decisions involved in establishing professional construction operations.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on managing construction projects and business responsibilities.
-
-Topics include estimating, contract management, scheduling, project management, workplace safety, environmental responsibilities, and professional relationships with employees, subcontractors, and customers.
-
-These subjects provide an understanding of construction coordination, project planning, and important operational responsibilities.
-
-**Part 3: Business Administration**
-
-The third section addresses financial management, taxation fundamentals, and lien laws.
-
-Understanding these subjects helps contractors develop familiarity with administrative obligations, financial responsibilities, and the legal considerations associated with operating construction businesses.
-
-The three-part organization provides a practical framework for dividing preparation into manageable study areas.
 
 ## How to Study with the Included Flash Cards
 
@@ -277,20 +133,6 @@ Review flash cards, identify unfamiliar concepts, and locate related explanation
 Develop an organized approach to identifying subjects and locating relevant information.
 
 Combining these techniques helps candidates establish a consistent study routine and become more comfortable with the NASCLA reference publication.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that contractor licensing preparation involves more than technical construction knowledge. Candidates must also develop familiarity with business operations, contracts, estimating, financial administration, workplace safety, and professional management responsibilities.
-
-The NASCLA Contractor's Highlighted & Tabbed Guide to Business, Law and Project Management, Basic 14th Edition + Flash Cards Bundle supports these preparation goals by combining an established reference publication with complementary study resources.
-
-Professionally highlighted information supports focused review, chapter tabs help readers navigate the publication, and flash cards encourage repeated practice with important concepts.
-
-Pass Your NASCLA Exam Prep encourages a study approach built around organized guidance, trade-focused review, practice-oriented preparation, effective reference navigation, and consistent reinforcement.
-
-For experienced construction professionals, business and law examination subjects may introduce responsibilities different from everyday fieldwork. Dedicated preparation helps connect practical construction experience with important administrative and legal knowledge.
-
-Our goal is to help candidates develop stronger subject familiarity, productive study habits, and greater confidence as they prepare for contractor licensing examinations.
 
 ## Frequently asked questions
 

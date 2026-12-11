@@ -1,0 +1,221 @@
+{
+ "title": "Free Contractor Practice Test: 14 Business, Law and Safety Questions",
+ "seo_title": "Free Contractor Practice Test (14 Questions)",
+ "description": "Free 14-question contractor exam practice test with answers: payroll taxes, I-9 rules, OSHA fall and trench limits, markup and margin, concrete math, liens.",
+ "about": "Contractor and business and law licensing exams",
+ "lead": "This free contractor practice test has 14 original questions on the subjects business and law and trade exams share across states: payroll taxes, hiring paperwork, OSHA construction safety limits, markup and margin, depreciation, financial ratios, concrete math, retainage and lien waivers. Answer them all, check your score, and read why each answer is right.",
+ "questions_heading": "Contractor practice questions",
+ "next": "Business and law exams are open book, so the skill that matters is finding the answer fast. If you missed the payroll or OSHA questions, tab those chapters of your contractor's manual first. State lien laws, bond amounts and license limits differ by state, so those come from your state's own reference, which your candidate bulletin names.",
+ "faq": [
+  [
+   "Are these real contractor exam questions?",
+   "No. They are original practice questions written to the same subjects. Testing companies keep real exam questions confidential."
+  ],
+  [
+   "Why no state law questions?",
+   "Lien deadlines, bond amounts and license limits differ by state and change. This test sticks to federal rules and math that apply everywhere; the state-specific parts are in your state's reference book."
+  ],
+  [
+   "What score should I aim for?",
+   "Most business and law exams need 70% to pass. Aim for 11 of 14 here before you sit a full timed practice exam."
+  ],
+  [
+   "Do I need an account or an email address?",
+   "No. The test runs in your browser, nothing is saved and nothing is sent anywhere. Refresh the page or press Start over to take it again."
+  ],
+  [
+   "How long does the free practice test take?",
+   "Most people finish in 15 to 25 minutes. Time yourself: licensing exams give roughly 2 to 3 minutes per question, so aim to stay under that pace."
+  ],
+  [
+   "How is it different from the practice exams in the packages?",
+   "The packages include full-length practice exams at the length and time limit of the real exam, with explanations for every question. This free test is a short sample of the same subjects."
+  ]
+ ],
+ "questions": [
+  {
+   "topic": "Payroll and taxes",
+   "q": "What is the employer's share of FICA tax (Social Security plus Medicare) on wages under the Social Security wage base?",
+   "options": [
+    "1.45%",
+    "6.2%",
+    "7.65%",
+    "15.3%"
+   ],
+   "answer": 2,
+   "why": "The employer pays 6.2% Social Security plus 1.45% Medicare = 7.65%, and withholds the same 7.65% from the employee."
+  },
+  {
+   "topic": "Payroll and taxes",
+   "q": "Federal unemployment tax (FUTA) applies to the first how many dollars paid to each employee in a year?",
+   "options": [
+    "$1,500",
+    "$7,000",
+    "$10,000",
+    "The full Social Security wage base"
+   ],
+   "answer": 1,
+   "why": "FUTA applies to the first $7,000 of wages per employee per year."
+  },
+  {
+   "topic": "Hiring",
+   "q": "By when must the employer complete Section 2 of Form I-9 for a new hire?",
+   "options": [
+    "Before the job offer",
+    "Within 3 business days of the first day of work",
+    "Within 30 days",
+    "By the end of the calendar year"
+   ],
+   "answer": 1,
+   "why": "The employer examines the documents and completes Section 2 within 3 business days of the employee's first day of work. The employee completes Section 1 by the first day."
+  },
+  {
+   "topic": "Records",
+   "q": "How long must an employer keep the OSHA 300 injury and illness log?",
+   "options": [
+    "1 year",
+    "3 years",
+    "5 years",
+    "7 years"
+   ],
+   "answer": 2,
+   "why": "29 CFR 1904.33 requires keeping the OSHA 300 log, 300A summary and 301 forms for 5 years after the end of the calendar year they cover."
+  },
+  {
+   "topic": "Safety (OSHA 1926)",
+   "q": "In construction, at what height above a lower level does OSHA generally require fall protection?",
+   "options": [
+    "4 feet",
+    "6 feet",
+    "10 feet",
+    "15 feet"
+   ],
+   "answer": 1,
+   "why": "29 CFR 1926.501(b)(1): 6 feet or more above a lower level on walking or working surfaces with an unprotected side or edge."
+  },
+  {
+   "topic": "Safety (OSHA 1926)",
+   "q": "What is the required height of a guardrail's top rail above the walking surface?",
+   "options": [
+    "36 inches, plus or minus 3",
+    "39 inches minimum",
+    "42 inches, plus or minus 3",
+    "48 inches minimum"
+   ],
+   "answer": 2,
+   "why": "29 CFR 1926.502(b)(1): 42 inches plus or minus 3 inches."
+  },
+  {
+   "topic": "Safety (OSHA 1926)",
+   "q": "When a portable ladder is used to reach an upper landing, how far must its side rails extend above the landing?",
+   "options": [
+    "1 foot",
+    "2 feet",
+    "3 feet",
+    "4 feet"
+   ],
+   "answer": 2,
+   "why": "29 CFR 1926.1053(b)(1): at least 3 feet above the upper landing surface."
+  },
+  {
+   "topic": "Safety (OSHA 1926)",
+   "q": "Unless the excavation is entirely in stable rock, at what depth does OSHA require a protective system for a trench?",
+   "options": [
+    "3 feet",
+    "4 feet",
+    "5 feet",
+    "20 feet"
+   ],
+   "answer": 2,
+   "why": "29 CFR 1926.652(a)(1): 5 feet or deeper. Trenches 20 feet or deeper need a system designed by a registered professional engineer."
+  },
+  {
+   "topic": "Estimating",
+   "q": "A job costs $10,000 and is marked up 25%. What is the selling price and the profit margin?",
+   "options": [
+    "$12,500 and 20%",
+    "$12,500 and 25%",
+    "$13,333 and 25%",
+    "$12,000 and 20%"
+   ],
+   "answer": 0,
+   "why": "Price = 10,000 x 1.25 = $12,500. Margin = profit / price = 2,500 / 12,500 = 20%. Markup is figured on cost, margin on price."
+  },
+  {
+   "topic": "Estimating",
+   "q": "How many cubic yards of concrete does a 30 ft x 20 ft slab, 4 inches thick, need (before waste)?",
+   "options": [
+    "2.2 cubic yards",
+    "7.4 cubic yards",
+    "22.2 cubic yards",
+    "200 cubic yards"
+   ],
+   "answer": 1,
+   "why": "30 x 20 x 0.333 ft = 200 cubic feet; 200 / 27 = 7.4 cubic yards."
+  },
+  {
+   "topic": "Accounting",
+   "q": "A $50,000 truck with a $5,000 salvage value is depreciated straight-line over 5 years. What is the yearly depreciation?",
+   "options": [
+    "$9,000",
+    "$10,000",
+    "$11,000",
+    "$45,000"
+   ],
+   "answer": 0,
+   "why": "(Cost - salvage) / useful life = (50,000 - 5,000) / 5 = $9,000 per year."
+  },
+  {
+   "topic": "Accounting",
+   "q": "A contractor has $150,000 in current assets and $100,000 in current liabilities. What is the current ratio?",
+   "options": [
+    "0.67",
+    "1.5",
+    "2.5",
+    "50,000"
+   ],
+   "answer": 1,
+   "why": "Current ratio = current assets / current liabilities = 150,000 / 100,000 = 1.5."
+  },
+  {
+   "topic": "Contracts and liens",
+   "q": "Money an owner holds back from each progress payment until the work is complete is called:",
+   "options": [
+    "A performance bond",
+    "Retainage",
+    "A change order",
+    "Liquidated damages"
+   ],
+   "answer": 1,
+   "why": "Retainage is a percentage withheld from progress payments, released at completion. The allowed percentage and release deadlines are set by contract and often by state law."
+  },
+  {
+   "topic": "Contracts and liens",
+   "q": "A conditional lien waiver takes effect when:",
+   "options": [
+    "It is signed",
+    "The payment it names is actually received",
+    "The project is complete",
+    "It is recorded with the county"
+   ],
+   "answer": 1,
+   "why": "A conditional waiver gives up lien rights only once the named payment clears. An unconditional waiver takes effect when signed, paid or not, so sign one only after the money is in hand."
+  }
+ ],
+ "cite": [
+  [
+   "OSHA's construction standards (29 CFR 1926)",
+   "https://www.osha.gov/laws-regs/regulations/standardnumber/1926"
+  ],
+  [
+   "the IRS Employer's Tax Guide",
+   "https://www.irs.gov/publications/p15"
+  ]
+ ],
+ "takeaways": [
+  "14 original questions on payroll taxes, hiring, OSHA safety, estimating, accounting and liens.",
+  "Every answer comes with an explanation and the rule or formula behind it.",
+  "Most business and law exams need 70% to pass, so aim for 11 of 14.",
+  "Free, no account, scored instantly in your browser."
+ ]
+}

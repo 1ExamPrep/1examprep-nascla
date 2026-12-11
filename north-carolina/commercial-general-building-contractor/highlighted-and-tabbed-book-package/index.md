@@ -46,56 +46,6 @@ This product is the **complete book set**. It provides the listed references pre
 - **Broad Exam Coverage:** References address project management, building codes, OSHA safety, accessibility, concrete, masonry, carpentry, structural systems, roofing, excavation, mechanical and electrical systems, and additional commercial construction topics.
 - **Open-Book Study Resource:** The set allows candidates to practice finding and confirming information using the same reference library throughout their preparation.
 
-## Exam Details
-
-The **NASCLA Accredited Examination for Commercial General Building Contractors** is a standardized commercial building trade examination accepted by participating licensing agencies. The North Carolina Licensing Board for General Contractors accepts the NASCLA examination for the North Carolina **Building classification**.
-
-- **Exam:** NASCLA Accredited Examination for Commercial General Building Contractors
-- **Number of Questions:** 115
-- **Time Allowed:** 330 minutes
-- **Minimum Passing Score:** 81 correct answers, equivalent to 70%
-- **North Carolina Acceptance:** Accepted by the North Carolina Licensing Board for General Contractors for the Building classification
-
-The NASCLA examination covers the broad knowledge expected of a commercial general building contractor. Candidates should prepare for subjects involving general construction requirements, site construction, concrete, masonry, metals, wood construction, thermal and moisture protection, finishes, building systems, and contracting responsibilities.
-
-The exam's 115-question format makes pacing an important part of preparation. Candidates should develop a system for answering questions they understand directly while identifying questions that require confirmation from a reference. Spending too much time searching several books for a single answer can reduce the time available for the rest of the examination.
-
-Field experience is valuable, but the NASCLA examination reaches beyond any single specialty. A candidate who is highly experienced in framing, concrete, or project supervision may still need additional preparation in accessibility, OSHA requirements, building codes, project management, steel systems, roofing, or another topic represented by the exam reference library.
-
-## Open Book Test
-
-The NASCLA Commercial General Building Contractor examination is an **Open Book Test**. Approved reference materials may be used during the examination according to the applicable testing requirements.
-
-Open book does not mean that every answer should be searched from scratch. The exam is long and timed, so successful preparation includes learning how to use reference books selectively. Candidates should first identify the construction concept being tested, determine which reference is most likely to contain the needed information, and then perform a focused lookup when necessary.
-
-The highlighted and tabbed books included in this package are designed to support that type of preparation. Highlighting can make important material easier to identify, while tabs can help organize major sections and subjects. Candidates should still spend time using each book before the examination so the organization of the reference becomes familiar.
-
-Practice using tables of contents, indexes, definitions, technical tables, chapter headings, and code sections. Learn which references are associated with concrete, masonry, OSHA safety, accessibility, steel deck, carpentry, roofing, mechanical and electrical systems, and other major exam topics.
-
-A practical open-book workflow is to **identify, locate, confirm, and move on**. Recognize the subject, choose the appropriate reference, confirm the specific provision or detail, and continue to the next question. Regular practice with the complete book set can help make this process more efficient.
-
-## Licensing Steps
-
-1. **Select the appropriate North Carolina classification.** The North Carolina Licensing Board for General Contractors issues licenses according to classifications and limitations. Candidates using the NASCLA commercial examination for North Carolina should be pursuing the Building classification for which the Board accepts NASCLA.
-2. **Choose the applicable license limitation.** North Carolina license limitations determine the project value a contractor may undertake.
-3. **Submit the North Carolina general contractor license application.** Applicants begin the licensing process through the North Carolina Licensing Board for General Contractors.
-4. **Identify the qualifier.** The applicant must have a qualifying individual who has satisfied an examination accepted by the Board.
-5. **Use the NASCLA examination for the Building classification when applicable.** North Carolina accepts the NASCLA Accredited Examination for Commercial General Building Contractors for this classification.
-6. **Meet the applicable financial and application requirements.** Requirements vary depending on the license limitation requested.
-7. **Complete the Board's review process.** Licensing is issued only after the applicant satisfies the North Carolina application and qualification requirements.
-
-## State Requirements
-
-General contractor licensing in North Carolina is administered by the **North Carolina Licensing Board for General Contractors**. North Carolina licenses are organized by both classification and limitation. The classification determines the type of work the contractor may perform, while the limitation determines the size of projects the contractor may undertake.
-
-The North Carolina Building classification covers a broad range of building construction and demolition activity, including commercial, industrial, institutional, and residential building construction within the scope established by the Board.
-
-The Board accepts the NASCLA Accredited Examination for Commercial General Building Contractors for the Building classification. Candidates who have already passed the NASCLA examination can use that examination toward the applicable North Carolina trade-exam requirement, but passing NASCLA does not automatically issue a North Carolina contractor license.
-
-Applicants must still follow the North Carolina Licensing Board for General Contractors application process and meet the applicable classification, limitation, financial, qualification, and other licensing requirements.
-
-North Carolina law generally requires a general contractor license when undertaking construction work meeting the state's statutory contractor licensing threshold. Candidates should select the classification and limitation that correspond with the type and size of work they intend to perform.
-
 ## Reference Books
 
 - **Mechanical and Electrical Systems for Construction Managers, 4th Edition**
@@ -146,34 +96,6 @@ Reviews concrete planning, placement, finishing, quality practices, and proper c
 Provides standards addressing exterior insulation and finish systems, including systems incorporating drainage.
 - **Developing Your Stormwater Pollution Prevention Plan – A Guide for Construction Sites, United States Environmental Protection Agency**
 Provides guidance for developing and implementing stormwater pollution prevention plans on construction sites.
-
-## Test Information and Study Materials
-
-The NASCLA Commercial General Building Contractor examination contains 115 questions and allows 330 minutes for completion. Candidates must answer 81 questions correctly to achieve the 70% minimum passing score.
-
-**Study by subject rather than by book.** Organize your preparation into construction management, safety, site construction, concrete, masonry, steel, wood construction, roofing, accessibility, building codes, and building systems. Then connect each subject to the references most likely to support it.
-
-**Develop reference associations.** Accessibility questions should immediately bring the ICC accessibility standard to mind. OSHA questions should direct you toward 29 CFR Part 1926. Structural concrete questions may require ACI 318, while broad commercial building requirements may involve the International Building Code.
-
-**Use the highlighted and tabbed preparation actively.** The tabs can help you identify important areas quickly, but repeated practice is what builds familiarity. Work with the books regularly instead of waiting until the final days before the examination.
-
-**Practice timed navigation.** Complete practice questions while using a clock. Train yourself to recognize when a lookup is becoming too long and move to another question when necessary.
-
-**Understand before searching.** Start by determining what the question is asking. If you know the answer, avoid an unnecessary search. If confirmation is needed, choose the correct reference and look for the specific information rather than scanning multiple books.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps North Carolina contractor candidates approach the NASCLA Commercial General Building Contractor examination with a more organized preparation structure. A large open-book exam becomes easier to manage when candidates understand how the subjects, references, and practice strategies fit together.
-
-**Organized study guidance** helps break the commercial construction scope into manageable areas so candidates can focus on specific subjects without becoming overwhelmed by the size of the library.
-
-**Trade-focused review** reinforces important construction knowledge across project management, OSHA safety, concrete, masonry, carpentry, roofing, accessibility, building codes, structural systems, and other commercial building disciplines.
-
-**Practice-oriented preparation** encourages candidates to apply construction knowledge to realistic questions. This helps strengthen the ability to recognize what a problem is testing and determine whether a reference lookup is necessary.
-
-**Reference navigation** is especially important for open-book testing. Working consistently with highlighted and tabbed references can help you become more comfortable using indexes, chapters, technical tables, standards, and code sections.
-
-**Confidence-building study structure** develops through repetition and familiarity. As candidates become more comfortable with the reference library and exam topics, they can approach test day with a clearer strategy for pacing, answering questions, and confirming technical information.
 
 ## Does North Carolina Accept the NASCLA Commercial General Building Contractor Exam?
 

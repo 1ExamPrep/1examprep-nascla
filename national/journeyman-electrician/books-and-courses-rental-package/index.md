@@ -56,61 +56,6 @@ Highlighting can help important provisions stand out during study. Permanent tab
 
 The prepared books do not replace studying or trade experience. Candidates still need to understand electrical systems, recognize the subject being tested, choose the correct reference, locate the applicable requirement, review exceptions and notes, and apply the information accurately.
 
-## Exam Details
-
-The NASCLA Journeyman Electrical exam evaluates knowledge associated with journeyman-level electrical work. Preparation should include electrical installation requirements, workplace safety, electrical theory, calculations, wiring methods, wiring protection, equipment, fire alarm systems, plans, specifications, testing, and troubleshooting.
-
-A major part of preparation involves the National Electrical Code. Candidates should understand how to navigate the code and how general requirements interact with rules for specific equipment, occupancies, systems, and installation conditions.
-
-Common areas of electrical code study include branch circuits, feeders, services, conductors, overcurrent protection, grounding, bonding, raceways, cables, boxes, fittings, motors, transformers, equipment installation, special occupancies, special equipment, emergency systems, and communication systems.
-
-Electrical safety preparation should include both OSHA regulations and NFPA 70E. Candidates should be able to distinguish between construction-industry requirements, general-industry requirements, and electrical safety-related work practices.
-
-Electrical theory remains important even though the exam is open book. Candidates should review voltage, current, resistance, power, series circuits, parallel circuits, alternating-current principles, transformers, motors, formulas, and common electrical calculations.
-
-Testing and troubleshooting preparation should focus on systematic problem-solving. Candidates may need to recognize likely electrical faults, select appropriate testing methods, interpret circuit behavior, and identify safe corrective actions.
-
-Plans and specifications may require candidates to interpret electrical symbols, schedules, notes, equipment information, circuit designations, conductor details, and written project requirements. Study should include both technical knowledge and the ability to locate supporting information in the permitted references.
-
-## Open Book Test
-
-The NASCLA Journeyman Electrical exam is an open-book test. Candidates are responsible for bringing the permitted references and following all current examination rules governing books, tabs, highlighting, calculators, identification, and testing procedures.
-
-An open-book format does not mean candidates can depend on searching every answer from the beginning. Time can be lost quickly when a student does not know which book applies, where the subject is located, or how a requirement should be interpreted.
-
-The highlighted and tabbed rental books are intended to support more efficient navigation. Highlighting helps useful provisions, tables, definitions, and safety requirements stand out. Permanent tabs make it easier to move to major sections without repeatedly searching through the full publication.
-
-Candidates should use the books throughout the entire six-month course-access period. Regular use helps students learn the layout of each publication, understand the purpose of each reference, and develop a repeatable method for locating answers.
-
-A practical open-book process is to identify the subject of the question, select the most likely reference, use the index or tabs to locate the section, read the complete requirement, check for exceptions or table notes, and confirm the answer before moving forward.
-
-Testing rules can change, and candidates are responsible for reviewing the current candidate information before exam day. All references should remain compliant with the testing provider’s requirements.
-
-## Licensing Steps
-
-Passing the NASCLA Journeyman Electrical exam does not automatically issue a license. Licensing authority remains with the state or local agency responsible for the credential the candidate is seeking.
-
-1. **Choose the licensing jurisdiction.** Identify the state, county, city, or regulatory agency where you plan to apply.
-2. **Confirm exam acceptance.** Verify that the agency accepts the NASCLA Journeyman Electrical exam for the intended license classification.
-3. **Review eligibility requirements.** Determine whether the jurisdiction requires documented work experience, apprenticeship completion, classroom education, employer verification, or other qualifications.
-4. **Complete the required application.** Submit the forms and supporting documents required for examination approval or licensing eligibility.
-5. **Obtain the correct references.** Use the rental package to access the listed books during preparation and for the permitted rental period.
-6. **Study with the online trade course.** Use the 6 months of course access to organize code review, safety preparation, theory study, calculations, and reference navigation.
-7. **Schedule and take the exam.** Follow all current registration, identification, calculator, security, and reference-book rules.
-8. **Submit the passing result.** Complete the process required by the accepting licensing agency.
-9. **Finish the licensing application.** Submit any remaining fees, experience records, supporting documents, or other jurisdiction-specific requirements.
-10. **Return the rental books.** Return the books in similar condition within six months to qualify for the refundable $500 deposit.
-
-## State Requirements
-
-Journeyman electrician licensing requirements vary by jurisdiction. A state or local agency may establish its own experience standards, education requirements, application procedures, license classifications, fees, renewal rules, and continuing education obligations.
-
-An agency may accept the NASCLA exam while still requiring the applicant to complete additional licensing steps. These requirements may include documenting electrical work experience, providing employer verification, submitting apprenticeship records, completing an application, and paying jurisdiction-specific fees.
-
-Some locations regulate journeyman electricians through a statewide agency. Others use city, county, or municipal licensing systems. Candidates should identify the exact jurisdiction and license classification before registering for the exam.
-
-A passing NASCLA exam result should not be treated as a national electrician license. The receiving licensing authority reviews the complete application and determines whether the candidate satisfies all applicable requirements.
-
 ## Reference Books
 
 - **National Electrical Code, 2023Included Rental Book:** The 2023 National Electrical Code contains requirements for electrical installations, including wiring and protection, wiring methods, equipment, special occupancies, special equipment, special conditions, and communication systems.
@@ -154,28 +99,6 @@ The $500 deposit is refundable when the rental books are returned in similar con
 Students should keep all seven books together and store them in a clean, dry location. Returning the complete set in similar condition protects deposit eligibility and ensures the books remain usable.
 
 Shipping and return arrangements should be completed within the six-month rental period. Candidates should plan ahead rather than waiting until the final day to begin the return process.
-
-## Test Information and Study Materials
-
-The included course and books support a preparation plan based on technical review, code navigation, safety study, calculations, and timed practice. Students should work through the course while keeping the rental books nearby for direct reference.
-
-For NEC study, practice using the index, table of contents, definitions, articles, tables, exceptions, and cross-references. Review conductors, branch circuits, feeders, services, grounding, bonding, overcurrent protection, wiring methods, equipment, motors, transformers, special installations, and communication systems.
-
-For safety preparation, compare the OSHA construction standards, OSHA general industry standards, and NFPA 70E. Learn which reference applies to construction work, general workplace conditions, or electrical safety-related work practices.
-
-For electrical theory, practice formulas and calculations involving voltage, current, resistance, power, series circuits, parallel circuits, transformers, motors, and common trade applications. Focus on understanding the problem before selecting a formula.
-
-Timed practice is important. Arrange the books as they will be used during the exam, answer mixed questions, and track how quickly information can be located. Review incorrect answers to determine whether the issue involved technical knowledge, code interpretation, navigation, or calculation accuracy.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps candidates prepare through organized study guidance, trade-focused review, practice-oriented learning, and structured reference navigation. This package combines the required rental books with 6 months of course access, giving students a coordinated way to prepare for the NASCLA Journeyman Electrical open-book exam.
-
-The online trade course helps candidates organize code review, electrical theory, safety standards, calculations, troubleshooting, and exam-reference practice. Students can study a subject in the course and then locate the related requirements in the included books.
-
-Highlighted and tabbed references support a more efficient study routine. Candidates can become familiar with the arrangement of the books, identify frequently used sections, and practice moving between publications under timed conditions.
-
-The goal is to build confidence through consistent preparation. Pass Your NASCLA Exam Prep does not guarantee a passing score, licensing approval, or a particular examination outcome. The package provides the materials and study structure needed for focused preparation.
 
 ## Are the books included as rentals?
 

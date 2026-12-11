@@ -73,132 +73,6 @@ The NASCLA Contractor's Guide provides essential information about the business 
 
 The combination of highlighted information and permanent reference tabs encourages consistent study habits while helping readers recognize important business concepts and locate related material efficiently.
 
-## Exam Details
-
-The **New Mexico Business and Law examination** is administered by PSI Services as part of the contractor licensing process regulated by the New Mexico Construction Industries Division.
-
-The examination evaluates general business knowledge, construction laws, licensing responsibilities, and administrative principles associated with professional contracting.
-
-**New Mexico Business and Law Examination Information:**
-
-- **Examination Name:** New Mexico Business and Law
-- **Licensing Authority:** New Mexico Construction Industries Division
-- **Testing Provider:** PSI Services
-- **Examination Format:** Open book
-- **Approved NASCLA Reference:** Contractors Guide to Business, Law and Project Management, Basic 14th Edition
-- **Examination Subjects:** Contractor licensing, business operations, construction law, and project management
-
-The New Mexico Business and Law examination addresses important business and regulatory knowledge. Depending on the contractor classification, applicants must also complete a separate technical trade examination.
-
-New Mexico law permits applicants to satisfy the Business and Law knowledge requirement through an approved course of study instead of the examination.
-
-**Important Business and Law Study Areas:**
-
-- Construction business planning and organization
-- Contractor licensing requirements
-- Business structures and management
-- Insurance and risk management
-- Estimating and bidding
-- Construction contracts and agreements
-- Project scheduling and administration
-- Workplace safety and environmental responsibilities
-- Financial management and taxation
-- Lien laws and business obligations
-
-The NASCLA Basic 14th Edition addresses these general construction business subjects. New Mexico-specific laws and administrative rules provide additional information about state licensing responsibilities.
-
-## Open Book Test
-
-The **New Mexico Business and Law examination is an open-book test**. Candidates may use designated reference materials according to PSI examination requirements.
-
-The NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition, is an approved reference for this examination.
-
-Open-book testing requires candidates to understand the examination subjects and locate relevant information within the permitted publications.
-
-The highlighted and tabbed edition helps readers develop these skills through regular reference practice.
-
-**Important New Mexico Open-Book Examination Rules:**
-
-- Only designated reference materials may be brought into the examination room.
-- Approved references may be highlighted and underlined before the examination.
-- Permanent indexing tabs are permitted when they comply with examination requirements.
-- Temporary tabs, including removable sticky notes, are not permitted.
-- Reference materials containing unauthorized writing are prohibited.
-- Candidates may not write in reference materials during the examination.
-- Loose papers and unauthorized attached materials are not permitted.
-- Testing personnel determine whether reference materials meet examination requirements.
-
-**IMPORTANT: EXAMINATION TAB ACCEPTANCE**
-
-The Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-The professionally installed reference tabs support convenient navigation, while highlighted passages help direct attention toward important information throughout the guide.
-
-Consistent preparation should include identifying relevant chapters, reviewing important terminology, and practicing how to locate answers using the permitted reference publications.
-
-New Mexico-specific statutory and regulatory materials are also important for the Business and Law examination because the NASCLA Basic Edition primarily addresses general contractor business and management principles.
-
-## Licensing Steps
-
-New Mexico contractor licensing is administered through the Construction Industries Division of the New Mexico Regulation and Licensing Department.
-
-The process involves selecting the appropriate contractor classification, establishing a qualifying party, completing applicable examination requirements, and submitting the company licensing application.
-
-**Step 1: Identify Your Contractor Classification**
-
-Determine the classification corresponding to the construction services your business intends to perform. New Mexico maintains different classifications for general construction, electrical, mechanical, and specialty activities.
-
-**Step 2: Establish Your Qualifying Party**
-
-Identify the individual responsible for satisfying the experience and examination requirements associated with the requested contractor classification.
-
-**Step 3: Submit the Qualifying Party Application**
-
-Prepare the qualifying party application and required work experience documentation. Examination authorization follows the applicable review and approval process.
-
-**Step 4: Satisfy the Business and Law Requirement**
-
-Complete the New Mexico Business and Law examination or an approved Business and Law course.
-
-**Step 5: Complete the Required Trade Examination**
-
-Prepare for and complete the technical examination associated with your contractor classification when required.
-
-**Step 6: Submit the Company License Application**
-
-Prepare the contractor license application and provide the required business and qualifying-party documentation.
-
-**Step 7: Complete Licensing Approval**
-
-Submit applicable bonding, tax registration, and organizational documents and complete the remaining requirements established by the Construction Industries Division.
-
-Contractors must obtain the appropriate license before performing construction activities requiring authorization under New Mexico law.
-
-## State Requirements
-
-The **New Mexico Construction Industries Division** regulates contractor licensing and enforces construction industry requirements throughout the state.
-
-Licensed contractors must operate within their approved classifications and satisfy the obligations associated with their businesses and qualifying parties.
-
-**Important New Mexico Contractor Licensing Responsibilities:**
-
-- **Contractor Classification:** Select the classification appropriate for the construction work performed.
-- **Qualifying Party:** Maintain an appropriately certified individual for the licensed classification.
-- **Experience Requirements:** Satisfy the applicable qualifying-party experience standards.
-- **Business and Law Qualification:** Complete the examination or approved course requirement.
-- **Technical Examination:** Complete the required trade examination when applicable.
-- **Company Application:** Submit the business licensing application and supporting documentation.
-- **License Bond:** Provide the bonding documentation required for the license.
-- **Tax Registration:** Complete applicable New Mexico business tax registration requirements.
-- **Business Entity Documentation:** Provide organizational records when required.
-- **Workers' Compensation:** Maintain coverage required for licensed contracting entities.
-
-New Mexico contractor requirements are established through the Construction Industries Licensing Act and related administrative regulations.
-
-The NASCLA Basic 14th Edition introduces general business and management principles, while New Mexico statutory and regulatory materials address the licensing rules specific to the state.
-
-Understanding these areas supports effective examination preparation and familiarity with the responsibilities involved in operating a contracting business.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition**
@@ -211,34 +85,6 @@ State administrative regulations addressing contractor licensing and qualifying-
 **Product Inclusion:** This listing includes the professionally highlighted and tabbed NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition.
 
 The New Mexico statutes and administrative regulations listed above are additional examination references and are not separate publications included with this product.
-
-## Test Information and Study Materials
-
-The NASCLA Basic 14th Edition is organized into three major sections covering business planning, construction operations, and business administration.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces important subjects involved in establishing and organizing a construction business.
-
-Topics include developing a business plan, selecting a business structure, understanding licensing and insurance responsibilities, and building management and marketing skills.
-
-These subjects help contractors understand the organizational decisions associated with professional construction operations.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on everyday construction business management and project administration.
-
-Topics include estimating, contract management, scheduling, project management, workplace safety, environmental responsibilities, and professional relationships with employees, subcontractors, and customers.
-
-These concepts help readers understand how business management decisions affect construction projects and operations.
-
-**Part 3: Business Administration**
-
-The third section addresses financial management, taxation fundamentals, and lien laws.
-
-These subjects introduce important administrative responsibilities involved in operating and maintaining a professional contracting business.
-
-The guide's three-part structure provides an organized framework for creating a consistent preparation schedule and reviewing important examination topics.
 
 ## How to Study with the Highlighted & Tabbed NASCLA Guide
 
@@ -288,20 +134,6 @@ It is especially useful for candidates who prefer an organized reference publica
 - Construction business owners strengthening management knowledge
 
 The publication also provides useful information about contracts, estimating, financial administration, and professional construction management beyond examination preparation.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that contractor licensing preparation requires more than technical construction experience. Candidates must also develop familiarity with business regulations, estimating, contracts, financial administration, project management, and professional responsibilities.
-
-The New Mexico NASCLA Highlighted & Tabbed Contractor's Guide to Business, Law and Project Management, Basic 14th Edition, supports preparation by making an approved examination reference easier to study and navigate.
-
-Professionally highlighted passages help direct attention toward important material, while permanent reference tabs support convenient chapter navigation during study sessions.
-
-Pass Your NASCLA Exam Prep encourages a structured approach built around organized study guidance, trade-focused review, practice-oriented preparation, reference familiarity, and consistent reinforcement of business and law concepts.
-
-For experienced construction professionals, Business and Law examination subjects may introduce responsibilities different from everyday fieldwork. Dedicated preparation helps connect technical experience with the administrative knowledge involved in operating a contracting business.
-
-Our goal is to help candidates develop productive study habits, strengthen subject familiarity, and approach licensing examinations with greater confidence.
 
 ## Frequently asked questions
 

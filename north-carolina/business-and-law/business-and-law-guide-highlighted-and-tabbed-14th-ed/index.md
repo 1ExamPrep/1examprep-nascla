@@ -75,118 +75,6 @@ The highlighted and tabbed format supports two essential study activities: under
 
 By reviewing important passages and using the installed tabs regularly, candidates can build a more organized approach to examination preparation.
 
-## Exam Details
-
-The **North Carolina State Board of Examiners of Electrical Contractors** oversees electrical contractor licensing and examinations. PSI Services administers the examinations on behalf of the Board.
-
-North Carolina offers Limited, Intermediate, Unlimited, and Special Restricted electrical contractor classifications. Examinations cover technical electrical subjects, state licensing laws, Board rules, and construction business practices.
-
-**North Carolina Electrical Examination Information:**
-
-- **Licensing Authority:** North Carolina State Board of Examiners of Electrical Contractors
-- **Testing Provider:** PSI Services
-- **Examination Format:** Computer-based, open-book examination
-- **Passing Grade:** 70%
-- **Approved NASCLA Reference:** Contractors Guide to Business, Law and Project Management, North Carolina Electrical, 14th Edition
-- **Business Study Subjects:** Licensing laws, business practices, construction administration, contracts, and project management
-
-**Examination Formats by Classification:**
-
-- **Limited, Intermediate, and Unlimited:** 100 multiple-choice questions with six hours allowed.
-- **Special Restricted Fire Alarm/Low Voltage:** 50 multiple-choice questions with three hours allowed.
-- **Other Special Restricted Classifications:** Examination requirements vary by classification.
-
-Technical examination subjects differ depending on the electrical contracting classification. Candidates preparing for a specific examination should study the associated electrical code requirements and other designated reference materials.
-
-The NASCLA North Carolina Electrical 14th Edition supports business and law preparation. It complements technical electrical code study rather than replacing it.
-
-## Open Book Test
-
-The **North Carolina electrical contractor examinations are open book**. The Board permits candidates to consult designated reference publications during testing, including the NASCLA Contractors Guide to Business, Law and Project Management, North Carolina Electrical Edition.
-
-The 14th Edition is the accepted North Carolina Electrical NASCLA edition beginning June 16, 2026.
-
-Open-book examinations still require preparation. Candidates need to understand the subject of a question, recognize the appropriate reference, and locate relevant information within the available testing time.
-
-This professionally highlighted and tabbed NASCLA guide supports reference-navigation practice before examination day.
-
-**Important Examination Reference Guidelines:**
-
-- Only designated reference publications may be brought into the examination room.
-- Reference books must be properly bound; loose-leaf references are not permitted.
-- Approved references may be highlighted, underlined, and annotated before the examination in accordance with the Board's rules.
-- Permanent indexing tabs are permitted when they meet examination requirements.
-- Temporary tabs, removable sticky notes, stapled tabs, and divider tabs are not permitted.
-- Unauthorized loose papers and additional attached materials are prohibited.
-- Candidates may not write in reference publications during the examination.
-- Testing personnel determine whether reference materials and tabs meet the examination requirements.
-
-**IMPORTANT: TESTING FACILITY TAB ACCEPTANCE**
-
-Please note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-Regularly practicing with the tabbed NASCLA guide helps candidates become familiar with the book's organization and develop a consistent method for locating business and law information.
-
-For technical questions, candidates should also practice navigating the electrical code publications designated for their examination classifications.
-
-## Licensing Steps
-
-North Carolina electrical contractor licensing is administered through the North Carolina State Board of Examiners of Electrical Contractors.
-
-The process includes selecting an electrical contractor classification, meeting examination qualifications, completing the applicable examination, and applying for licensure.
-
-**Step 1: Choose Your Electrical Contractor Classification**
-
-Determine whether your intended contracting work requires a Limited, Intermediate, Unlimited, or Special Restricted license.
-
-**Step 2: Review the Qualification Requirements**
-
-Study the Board's eligibility standards for the requested classification and prepare the required experience information.
-
-**Step 3: Submit Your Examination Application**
-
-Complete the Board's examination application and submit the supporting documents required for consideration.
-
-**Step 4: Receive Examination Authorization**
-
-After approval, the Board provides a Notice of Approval identifying the authorized examination classification and scheduling period.
-
-**Step 5: Schedule Your PSI Examination**
-
-Complete the examination scheduling process after receiving the required PSI eligibility information.
-
-**Step 6: Prepare with Approved References**
-
-Study the highlighted and tabbed NASCLA guide for business and law subjects. Review the applicable electrical codes, licensing laws, and Board rules separately.
-
-**Step 7: Complete the Examination**
-
-Attend your scheduled examination with the required identification and permitted reference publications.
-
-**Step 8: Complete the Licensing Application**
-
-After meeting examination requirements, submit the appropriate licensing application and complete any remaining Board requirements.
-
-Contractors must satisfy the Board's applicable requirements before performing electrical contracting work that requires licensure.
-
-## State Requirements
-
-The **North Carolina State Board of Examiners of Electrical Contractors** regulates electrical contracting through the state's Electrical Contractors Licensing Law and associated administrative rules.
-
-North Carolina recognizes several electrical contractor license classifications, with different scopes of authorized work.
-
-Important licensing and professional responsibilities include:
-
-- **Electrical Contractor Classification:** Obtain the classification appropriate for the intended electrical contracting activities.
-- **Experience Qualifications:** Meet the eligibility standards established for the requested classification.
-- **Examination Approval:** Complete the Board's application and examination authorization process.
-- **Electrical Code Knowledge:** Study the technical code requirements associated with the classification.
-- **Business and Law Knowledge:** Understand applicable licensing regulations, contracts, and management principles.
-- **Administrative Responsibilities:** Maintain professional records and manage financial and contractual obligations.
-- **Regulatory Compliance:** Follow North Carolina electrical contractor laws and Board rules.
-
-The NASCLA North Carolina Electrical 14th Edition introduces business management subjects that complement the state's electrical licensing laws and technical regulations.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, North Carolina Electrical, 14th EditionIncluded Book:** The professionally highlighted and tabbed NASCLA publication supplied with this product. It covers business planning, licensing, insurance, estimating, contracts, scheduling, project management, workplace safety, financial administration, taxation fundamentals, and lien laws. ISBN: 978-1-948558-50-1.
@@ -202,34 +90,6 @@ Administrative rules implementing the state's electrical contractor licensing re
 **Product Inclusion:** This product includes the professionally highlighted and tabbed NASCLA Contractors Guide to Business, Law and Project Management, North Carolina Electrical, 14th Edition.
 
 The additional electrical codes and regulatory materials listed above are separate references and are not included with this product.
-
-## Test Information and Study Materials
-
-The NASCLA North Carolina Electrical 14th Edition is organized into three primary sections addressing construction business planning, operations, and administration.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces essential subjects involved in establishing and organizing a contracting business.
-
-Topics include business planning, organizational structures, licensing, insurance, management, and marketing.
-
-These subjects help electrical contractors understand the business decisions and responsibilities associated with professional contracting operations.
-
-**Part 2: Construction Business Operations**
-
-The second section addresses practical construction management responsibilities.
-
-Topics include estimating, contract management, scheduling, project management, workplace safety, environmental responsibilities, and professional relationships with employees, subcontractors, and customers.
-
-These concepts support understanding of how construction projects are organized, coordinated, and administered.
-
-**Part 3: Business Administration**
-
-The third section covers financial management, taxation fundamentals, and lien laws.
-
-These subjects introduce important administrative responsibilities involved in maintaining an organized electrical contracting business.
-
-The publication's three-part structure provides an effective framework for reviewing business and law subjects throughout your examination preparation.
 
 ## Recommended Study Strategies for the North Carolina Electrical Contractor Exam
 
@@ -264,20 +124,6 @@ Schedule dedicated study sessions for electrical codes, business management, lic
 Revisit unfamiliar topics and explain important business principles in your own words.
 
 Consistent review supports stronger subject familiarity and a more organized approach to examination preparation.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that preparing for a North Carolina electrical contractor license involves more than technical electrical experience. Candidates must also understand licensing laws, contracts, estimating, financial management, project administration, and professional business responsibilities.
-
-The North Carolina Electrical NASCLA Highlighted & Tabbed Contractor's Guide to Business, Law and Project Management, 14th Edition supports these preparation goals by making an approved reference more convenient to review and navigate.
-
-Professionally highlighted passages help focus attention on important information, while installed chapter tabs support efficient reference navigation during study sessions.
-
-Pass Your NASCLA Exam Prep encourages structured study guidance, trade-focused review, practice-oriented preparation, consistent reference use, and confidence-building study habits.
-
-For experienced electricians, construction business and law subjects may require a different approach from technical code study. Dedicated preparation helps connect practical electrical experience with the administrative responsibilities of operating a contracting business.
-
-Our goal is to help candidates develop productive study routines, strengthen their understanding of important concepts, and approach their examinations with greater confidence.
 
 ## Frequently asked questions
 

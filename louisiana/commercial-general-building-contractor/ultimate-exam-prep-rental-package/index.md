@@ -50,60 +50,6 @@ The Ultimate package price is **$2,669**. A **$1,000 refundable rental-book depo
 - **Total Initial Payment:** $3,669.
 - **Order Processing:** Please allow an additional 15 business days for highlighted and tabbed book package orders.
 
-## Exam Details
-
-This Ultimate package supports preparation for two separate areas of contractor licensing study. The Louisiana business and law component focuses on the responsibilities involved in operating a contracting business in the state. The NASCLA Accredited Examination for Commercial General Building Contractors addresses the technical, managerial, and administrative knowledge associated with commercial general building work.
-
-The NASCLA commercial building examination is designed to evaluate knowledge across a broad range of construction subjects. The included references address general requirements, project management, jobsite operations, site construction, concrete, masonry, reinforcing steel, structural steel, precast concrete, post-tensioning, wood construction, roofing, gypsum systems, accessibility, safety, mechanical systems, electrical systems, stormwater controls, procurement, and contracting.
-
-Because the examination spans multiple construction disciplines, candidates should prepare for both technical questions and reference-based questions. A candidate may need to identify the correct construction standard, locate information in a code book, interpret a table, review a safety requirement, or determine which publication applies to a particular construction activity.
-
-The Louisiana business and law course complements the trade preparation by focusing on contractor business responsibilities. Subjects may include business organization, contracts, financial practices, project administration, risk management, employment concerns, insurance, and state-specific licensing concepts.
-
-Passing an examination is only one part of the contractor licensing process. Applicants must also complete the applicable Louisiana application process and satisfy the requirements connected with the business entity, qualifying party, requested classification, financial documentation, insurance, and other supporting information.
-
-## Open Book Test
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is an open-book test. Candidates are responsible for bringing permitted references and following the current examination rules for books, tabs, highlighting, markings, bindings, and supplemental materials.
-
-An open-book format does not remove the need for detailed preparation. The reference library contains thousands of pages, and candidates cannot depend on reading complete chapters during the examination. They must identify the subject of the question, select the correct reference, locate the appropriate section, and interpret the information efficiently.
-
-The highlighted and tabbed rental books help create a practical navigation system. Tabs can make major chapters, construction divisions, and code subjects easier to locate. Highlighting can draw attention to selected definitions, procedures, requirements, tables, formulas, and technical concepts.
-
-Candidates should use the books throughout the one-year course-access period. When completing practice questions, locate the supporting information in the applicable reference and review the surrounding section. This method connects technical knowledge with the organization and location of information inside each publication.
-
-Testing rules may restrict loose papers, removable notes, temporary tabs, handwritten additions, or other materials. Candidates should inspect the books before the examination and follow the current instructions issued for their scheduled test.
-
-## Licensing Steps
-
-1. **Select the appropriate Louisiana contractor classification.** Determine which classification matches the commercial construction work the business plans to bid, contract for, supervise, and perform.
-2. **Establish the applying business entity.** Complete the required business registration and use the legal business name consistently throughout the licensing process.
-3. **Identify the qualifying party.** Designate the individual who will satisfy the examination or qualification requirements for the requested classification.
-4. **Review the application requirements.** Gather the business, ownership, financial, insurance, and qualifying-party information requested for the contractor license application.
-5. **Prepare for Louisiana business and law requirements.** Study contractor licensing concepts, business operations, contracts, financial management, project administration, safety, and state-specific responsibilities.
-6. **Apply for the NASCLA examination.** Complete the NASCLA examination application and receive authorization before scheduling the commercial general building test.
-7. **Prepare with the approved references.** Use the highlighted and tabbed rental books with the trade course to study the principal commercial construction subjects.
-8. **Attend live classes.** Use instructor-led review to reinforce difficult topics and maintain a consistent preparation schedule.
-9. **Pass the required examinations.** Complete the applicable Louisiana business and law requirement and the NASCLA commercial general building examination.
-10. **Submit the NASCLA transcript.** Send the passing examination result to the appropriate licensing authority when required.
-11. **Submit the contractor application.** Provide the completed application and all required supporting documents for review.
-12. **Respond to application requests.** Supply corrections, missing records, or additional documentation requested during the licensing review.
-13. **Receive the license before contracting.** Do not offer, bid, or perform work requiring a Louisiana contractor license until the appropriate license and classification have been approved.
-
-## State Requirements
-
-Louisiana contractor licensing requires applicants to select a classification that matches the type of work they intend to perform. Commercial general building work may involve broad responsibility for coordinating construction activities, managing subcontractors, supervising projects, and ensuring that work complies with applicable plans, specifications, codes, and safety requirements.
-
-The contractor license is issued to the approved applicant or business entity. The applying business must provide the information requested for its ownership, organization, qualifying party, financial responsibility, and insurance. The exact requirements depend on the requested classification and the current licensing rules.
-
-A qualifying party is generally associated with the business and establishes the examination or technical qualification for the requested classification. The qualifying party does not replace the business entity’s responsibility to meet all remaining application, financial, insurance, and compliance obligations.
-
-The NASCLA commercial general building examination may be used for an accepted trade-examination pathway where permitted. The NASCLA result does not replace Louisiana-specific business and law requirements or the remaining application requirements.
-
-Contractors must also comply with local permit, inspection, business-license, zoning, tax, and registration requirements. A state contractor license does not replace approvals required by cities, parishes, project owners, or other authorities.
-
-Applicants should use current forms and instructions when submitting a license application. Business names, qualifying-party information, examination records, financial documents, and insurance records should be consistent across all application materials.
-
 ## Reference Books
 
 - **Included Rental Book: Louisiana NASCLA Contractors Guide to Business, Law and Project Management**
@@ -156,34 +102,6 @@ Explains construction stormwater planning, erosion control, pollution prevention
 Covers materials, installation, application, performance, and drainage practices for exterior insulation and finish systems.
 - **Included Rental Book: Mechanical and Electrical Systems for Construction Managers, 4th Edition, 2023**
 Introduces mechanical, electrical, plumbing, fire-protection, controls, and building-service systems for construction managers.
-
-## Test Information and Study Materials
-
-Separate your preparation into Louisiana business and law study and NASCLA commercial construction study. For Louisiana-specific preparation, focus on contractor licensing concepts, business organization, contracts, financial responsibilities, project administration, insurance, employment obligations, safety, and state regulatory responsibilities.
-
-For the NASCLA examination, organize the books by construction discipline. Before opening a reference, identify which publication is most likely to contain the answer. This habit can reduce unnecessary searching and create a more consistent open-book testing strategy.
-
-Use the rental books while completing the courses. When a subject is introduced, locate the related chapter, code provision, table, formula, or technical illustration. Reviewing the surrounding material can help candidates understand the topic in context rather than relying on a single highlighted passage.
-
-Complete timed practice sessions with the books open. After answering a question, confirm the supporting information in the appropriate reference. Record the books used most often and the topics that require additional review.
-
-Use the live classes to reinforce difficult concepts and maintain a regular preparation schedule. After each session, return to the related references and complete additional practice while the material remains fresh.
-
-Study across the full range of commercial building subjects, including project management, jobsite operations, concrete, masonry, structural steel, reinforcing systems, wood framing, roofing, accessibility, excavation, safety, building codes, mechanical systems, electrical systems, stormwater controls, procurement, and contracting.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports Louisiana contractor candidates through organized study guidance, trade-focused review, highlighted and tabbed rental references, live instruction, practice-oriented preparation, and Application Service.
-
-The Louisiana business and law course helps candidates review contractor responsibilities, licensing concepts, contracts, financial management, insurance, project administration, and Louisiana-specific material. The NASCLA trade course provides structured preparation across the commercial construction subjects represented by the reference library.
-
-The highlighted and tabbed rental books help turn a large group of technical publications into a more manageable study system. Candidates can use the prepared references during lessons, independent review, live classes, and timed practice to become familiar with the organization of each book.
-
-Practice-oriented preparation can reveal weaker subject areas before test day. Candidates can adjust their study schedule, revisit difficult references, and spend additional time on unfamiliar construction topics while reinforcing stronger areas.
-
-Application Service is included with the Ultimate package to support candidates through the Louisiana contractor license application process. Final examination results, qualifying-party determinations, classification approvals, application reviews, and licensing decisions remain with the applicable authorities.
-
-Pass Your NASCLA Exam Prep does not guarantee a passing score or license approval. The package provides organized books, structured courses, live review, reference-navigation practice, and application support to help candidates approach their Louisiana contractor licensing goals with greater confidence.
 
 ## What is included in the Ultimate rental package?
 

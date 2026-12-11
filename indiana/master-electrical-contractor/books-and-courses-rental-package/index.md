@@ -49,70 +49,6 @@ The rental package brings together the major technical references used for prepa
 
 Because this is an open-book examination, candidates should become familiar with the books before test day. Effective preparation includes recognizing which reference is most likely to answer a particular question, knowing how the book is organized, and practicing efficient lookups under time pressure. Highlighting and permanent tabs can make that study process more organized when candidates use the books consistently throughout their preparation.
 
-## Exam Details
-
-Vanderburgh County has contracted with Prov to administer the NASCLA Electrical Contractor examination for Master Electrician and Unlimited Electrician candidates. The examination is computer-administered and must be taken in Evansville, Indiana for candidates seeking acceptance through Vanderburgh County.
-
-- **Exam:** NASCLA Electrical Contractor (Master Electrician/Unlimited Electrician)
-- **Testing Provider:** Prov
-- **Total Questions:** 110
-- **Experimental Questions:** 10
-- **Time Allowed:** 4.5 hours
-- **Passing Score:** 75%
-- **Testing Location Requirement:** Candidates must test in Evansville, Indiana.
-- **Exam Type:** Open book
-
-The examination is organized around multiple electrical subject areas. The current breakdown includes Project Design and Management, Safety, Electrical Theory and Principles, General Code Requirements, Wiring and Protection, Wiring Methods and Materials, General Equipment Use, Special Occupancies and Special Equipment, Communication Systems, and experimental questions.
-
-The published exam outline assigns 8 questions to Project Design and Management, 9 to Safety, 11 to Electrical Theory and Principles, 17 to General Code Requirements, 17 to Wiring and Protection, 16 to Wiring Methods and Materials, 13 to General Equipment Use, 8 to Special Occupancies, Special Equipment, and Special Conditions, 1 to Communication Systems, and 10 experimental questions.
-
-This range of subjects makes it important to prepare with the complete reference set rather than concentrating only on the National Electrical Code. Candidates should practice determining whether a problem requires an NEC lookup, a theory calculation, an OSHA reference, an NFPA 70E safety provision, a project-management resource, or another supporting book.
-
-## Open Book Test
-
-The Vanderburgh County NASCLA Electrical Contractor examination is open book. Approved references may be brought into the examination room according to Prov's current rules for examination materials.
-
-Prov permits approved references to be highlighted and underlined in pen before testing. Permanent tabs may also be attached to help candidates organize their books. Temporary or movable tabs, including Post-it-style tabs, are not permitted. Candidates may not add handwritten notes or additional photocopied material to the references, and they may not mark the books during the examination.
-
-The highlighted and tabbed format of this rental package is designed around organized open-book preparation. Candidates should still spend time learning how each book is structured. A tab is most useful when the candidate already understands what information is likely to be found in that section.
-
-The 2023 National Electrical Code should receive extensive navigation practice. Candidates should become comfortable using definitions, articles, tables, exceptions, cross-references, and the index. Important study areas include branch circuits, feeders, services, conductor sizing, ampacity, overcurrent protection, grounding and bonding, wiring methods, motors, transformers, electrical equipment, special occupancies, and specialized systems.
-
-Electrical theory should be studied through active problem solving. Candidates should practice voltage, current, resistance, power, circuit relationships, motors, transformers, and other calculations. A consistent approach to calculations can make it easier to identify the known values, determine what must be solved, select the correct formula, and check whether a Code requirement affects the result.
-
-Safety preparation should include OSHA Part 1926 and NFPA 70E. OSHA Part 1926 addresses construction-safety requirements, while NFPA 70E addresses electrical safety in the workplace. Candidates should understand the purpose of both books and practice determining which reference applies to a particular safety question.
-
-## Licensing Steps
-
-1. **Determine the Vanderburgh County electrical credential you need.** The county administers licensing examinations for NASCLA Electrical Contractor/Master Electrician and Journey-level Electrician candidates.
-2. **Register with the local licensing authority.** Candidates must begin the licensing and examination process through Vanderburgh County before scheduling the applicable examination.
-3. **Receive authorization to test.** Complete the local eligibility requirements necessary before scheduling with Prov.
-4. **Prepare for the examination.** Use the highlighted and tabbed rental references together with 6 months of course access to review electrical theory, Code requirements, calculations, safety, wiring methods, project management, and reference navigation.
-5. **Schedule the examination with Prov.** After completing the required local registration process, candidates schedule their examination through Prov.
-6. **Test in Evansville, Indiana.** Vanderburgh County candidates must take the applicable NASCLA examination in Evansville.
-7. **Earn the required passing score.** The current passing score for the Vanderburgh County NASCLA Electrical Contractor examination is 75%.
-8. **Receive examination results.** Candidate results are provided through the testing process, and Vanderburgh County receives the applicable examination information.
-9. **Complete local licensing requirements.** Passing the examination does not itself issue the electrical contractor or Master Electrician license.
-10. **Receive approval from the local licensing authority.** Candidates must satisfy all applicable Vanderburgh County requirements before operating under the requested credential.
-
-## State Requirements
-
-Vanderburgh County is a participating jurisdiction in the NASCLA Accredited Electrical Examination Program and accepts the NASCLA Electrical Contractor/Master Electrician examination as well as the NASCLA Journey-level Electrician examination.
-
-For candidates seeking acceptance through Vanderburgh County, the examination process is local. Candidates can schedule through Prov after completing the applicable registration and eligibility process, and the examination must be taken in Evansville, Indiana.
-
-Vanderburgh County does not currently accept NASCLA transcripts. This means a candidate cannot simply send a NASCLA Electrical Contractor transcript from another participating jurisdiction and use that transcript as a substitute for the Vanderburgh County examination process. Candidates pursuing this jurisdiction must take the examination in Evansville.
-
-The local NASCLA Electrical Contractor examination is administered for Master Electrician and Unlimited Electrician candidates. Passing the examination establishes the applicable testing result, but the examination itself is not a contractor license or electrician credential.
-
-Candidates must still complete the local licensing process and satisfy the applicable requirements established for the credential they seek. NASCLA examination participation does not replace local authority over licensing approval, application requirements, or professional qualification.
-
-The examination is administered by Prov under contract with Vanderburgh County. Candidates should follow the current Prov candidate instructions when preparing examination materials, scheduling the test, arriving at the testing site, and complying with open-book reference requirements.
-
-The current examination is computer-administered and includes 110 total questions. Ten are experimental questions, and the overall examination time is 4.5 hours. Candidates should build time management into their preparation so they can balance calculations, Code lookups, and technical reference searches within the available testing period.
-
-The current passing score is 75%. Candidates should use practice questions not only to test their technical knowledge but also to improve their ability to locate supporting information efficiently within the reference books.
-
 ## Reference Books
 
 The Vanderburgh County Indiana NASCLA Master Electrical Contractor - Books & Courses Rental Package includes the following highlighted and tabbed rental references:
@@ -137,34 +73,6 @@ A compact electrical field reference containing commonly used formulas, calculat
 A technical study resource connecting electrical theory and calculation principles with practical applications of National Electrical Code requirements.
 
 **All rental books are highlighted and tabbed.Please allow up to 15 business days for book & course rental package orders.**
-
-## Test Information and Study Materials
-
-The combination of highlighted and tabbed rental references with **6 months of course access** gives candidates a structured way to prepare for the Vanderburgh County NASCLA Electrical Contractor examination. The books provide the technical source material while the course helps candidates organize preparation around the major subjects found on the examination.
-
-Begin with the 2023 National Electrical Code and make reference navigation part of every study week. Practice using the index, following cross-references, locating tables, and working through realistic electrical problems. Familiarity with the structure of the Code can make it easier to move from a question to the applicable requirement.
-
-Electrical theory should be reinforced through calculations and technical review. Use Delmar's Standard Textbook of Electricity, Ugly's Electrical References, and Understanding Electrical Theory for NEC Applications to strengthen work with circuits, electrical formulas, motors, transformers, and related principles.
-
-Safety preparation should involve OSHA Part 1926 and NFPA 70E. Candidates should become comfortable recognizing whether a question involves general construction safety or workplace electrical safety and then selecting the correct source.
-
-Project-management and energy-efficiency material should also remain part of the preparation schedule. The examination distributes questions across multiple subject areas, so candidates benefit from becoming familiar with every approved reference rather than relying on only one or two books.
-
-Timed reference drills can help candidates develop a practical testing rhythm. Choose a practice question, identify the topic, select the appropriate book, locate the supporting information, and note how long the search takes. Repeated drills can expose slower areas and show where additional navigation practice may be useful.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical professionals organize preparation for the Vanderburgh County Indiana NASCLA Master Electrical Contractor examination through structured study guidance, trade-focused review, practice-oriented preparation, and hands-on reference navigation.
-
-The highlighted and tabbed rental books provide an organized reference set that candidates can use throughout the preparation period. Permanent tabs help major sections become easier to locate, while highlighting helps important information stand out during repeated study and practice.
-
-With **6 months of course access**, candidates can build a study schedule around work and personal responsibilities while continuing to review electrical theory, calculations, National Electrical Code requirements, safety, wiring methods, project management, and other examination subjects.
-
-Trade-focused preparation helps candidates connect electrical principles with practical Code application. Candidates can practice recognizing whether a question requires an NEC lookup, electrical calculation, safety standard, theory resource, or project-management reference.
-
-Practice-oriented review can also help identify weaker areas. One candidate may need additional grounding and bonding work, while another may need more theory or calculation practice. Others may benefit from more navigation work with safety references, energy standards, wiring methods, or project-management material.
-
-Pass Your NASCLA Exam Prep supports candidates with organized study guidance, reference navigation, trade-focused review, practice-oriented preparation, and a confidence-building study structure. The program is designed to strengthen familiarity with the examination material without guaranteeing a passing score, licensing approval, or specific examination outcome.
 
 ## Frequently asked questions
 

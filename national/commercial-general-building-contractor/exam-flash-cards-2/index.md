@@ -59,25 +59,6 @@ The NASCLA Commercial General Building Contractor examination covers 12 construc
 
 Procurement, contracting requirements, general requirements, and site construction collectively account for approximately 62% of the scored examination. Dedicate substantial preparation time to these areas while maintaining a balanced understanding of the remaining construction subjects.
 
-## Open Book Test
-
-The NASCLA General Contractor examination is an **open-book examination**. Candidates may consult authorized construction reference publications during testing.
-
-Although approved reference books are permitted, effective preparation requires more than bringing books into the testing room. Candidates should understand construction terminology, recognize relevant technical concepts, and develop efficient reference navigation skills.
-
-NASCLA examination reference requirements include:
-
-- Candidates must supply their authorized reference books.
-- Highlighting and underlining are permitted.
-- Permanent reference book tabs are permitted.
-- Temporary adhesive tabs are prohibited.
-- Handwritten notes are prohibited.
-- Additional loose or attached papers are prohibited.
-- Qualifying nonprogrammable calculators are permitted.
-- A physical diagram and blueprint packet is supplied at the testing center.
-
-The 500 NASCLA General Contractor flash cards and included cram sheet are supplemental study resources intended for preparation before your examination. They are not authorized examination-room materials.
-
 ## NASCLA General Contractor Licensing Steps
 
 The NASCLA examination provides a pathway for satisfying commercial General Contractor trade examination requirements in participating jurisdictions.
@@ -211,16 +192,6 @@ Effective NASCLA exam preparation involves combining construction knowledge, mat
 - **Review Building Codes:** Study applicable commercial construction regulations and technical requirements.
 - **Use Your Cram Sheet:** Incorporate concentrated review between longer preparation sessions.
 - **Practice Time Management:** Complete timed practice questions and improve reference lookup habits.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At Pass Your NASCLA Exam Prep, we understand that preparing for the NASCLA General Contractor examination requires commitment, construction knowledge, and effective study resources. Our contractor exam preparation materials are designed to support professionals pursuing licensing and business advancement opportunities.
-
-Our approach encourages organized study guidance, trade-focused review, practice-oriented preparation, construction reference navigation, and consistent reinforcement of important technical concepts.
-
-The NASCLA General Contractor Exam Study Flash Cards + Cram Sheet Combo supports this approach by providing two complementary resources for commercial construction examination preparation.
-
-Explore additional NASCLA contractor exam preparation courses, construction reference books, and study resources at [Pass Your NASCLA Exam Prep](https://1examprep.com/) to develop a comprehensive study plan that supports your professional licensing goals.
 
 ## Frequently asked questions
 

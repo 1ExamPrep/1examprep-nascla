@@ -82,127 +82,6 @@ This bundle provides complementary resources for studying those subjects. The gu
 
 The result is an organized preparation approach that combines reading, reference navigation, and knowledge review. Each method reinforces a different part of your study routine.
 
-## Exam Details
-
-The **Ohio Construction Industry Licensing Board (OCILB)** regulates commercial specialty contractors in five trades: electrical, heating, ventilating and air conditioning (HVAC), refrigeration, plumbing, and hydronics.
-
-PSI Services administers the contractor licensing examinations associated with this program. Candidates prepare for Business and Law subjects along with the technical examination for their selected trade.
-
-**Ohio Contractor Business and Law Examination Information:**
-
-- **Examination:** Ohio Contractor Business and Law
-- **Licensing Authority:** Ohio Construction Industry Licensing Board
-- **Testing Provider:** PSI Services
-- **Examination Format:** Open book
-- **Designated NASCLA Reference:** Contractors Guide to Business, Law and Project Management, Ohio Construction Industry Licensing Board, 4th Edition
-- **Applicable Trades:** Electrical, HVAC, refrigeration, plumbing, and hydronics
-
-The Ohio examination program transitioned to the NASCLA 4th Edition on July 7, 2025. This edition is the designated publication for the current Ohio Business and Law examination program.
-
-**Important Business and Law Study Topics:**
-
-- Business planning and startup
-- Contractor licensing responsibilities
-- Business organization and insurance
-- Estimating and bidding
-- Construction contracts and agreements
-- Project scheduling and administration
-- Workplace safety and environmental responsibilities
-- Employee, subcontractor, and customer relationships
-- Financial management and tax fundamentals
-- Lien laws and professional obligations
-
-The technical trade examination addresses additional subjects related to the contractor license being pursued. Electrical, plumbing, HVAC, refrigeration, and hydronics candidates must prepare for their respective technical responsibilities.
-
-This NASCLA bundle supports Business and Law preparation and complements the technical study required for the selected trade.
-
-## Open Book Test
-
-The **Ohio Contractor Business and Law examination is an open-book test**. Candidates may consult the designated NASCLA Ohio 4th Edition reference according to PSI examination rules.
-
-Open-book testing still requires dedicated preparation. Candidates need to understand the subjects, identify the appropriate chapter, and locate relevant information efficiently.
-
-The professionally highlighted and tabbed NASCLA guide helps you practice those skills before examination day.
-
-**Open-Book Preparation Guidelines:**
-
-- **Review the Table of Contents:** Learn how the publication is organized.
-- **Practice Using Chapter Tabs:** Locate important sections while reviewing study questions.
-- **Study Highlighted Passages:** Focus on emphasized information about business and law responsibilities.
-- **Understand Important Terminology:** Become familiar with contracts, insurance, estimating, and financial concepts.
-- **Practice Efficient Navigation:** Identify the subject of a question before locating supporting information.
-- **Follow Testing Rules:** Use only permitted examination materials and comply with reference-marking requirements.
-
-Permanent chapter tabs support reference navigation when accepted under the examination requirements. Testing personnel determine whether reference markings and tabs comply with the applicable rules.
-
-**IMPORTANT: TESTING FACILITY TAB ACCEPTANCE**
-
-Please note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-**Flash Cards:** The flash cards included with this bundle are supplemental study materials intended for preparation before examination day. They are not approved examination-room references.
-
-Practice using the highlighted and tabbed guide consistently to build greater familiarity with the publication and strengthen your ability to locate important information.
-
-## Licensing Steps
-
-The Ohio Construction Industry Licensing Board administers state licensing for commercial contractors working in electrical, HVAC, refrigeration, plumbing, and hydronics.
-
-The process involves establishing eligibility, completing the appropriate application, passing the required examinations, and satisfying the remaining licensing requirements.
-
-**Step 1: Identify Your Contractor Trade**
-
-Determine which OCILB specialty corresponds to the commercial contracting work you intend to perform.
-
-**Step 2: Review Eligibility Qualifications**
-
-Review the Board's experience and qualification requirements for your selected trade and prepare the supporting documentation.
-
-**Step 3: Submit the Examination Application**
-
-Complete the applicable application and provide the information required for Board review.
-
-**Step 4: Complete the Approval Process**
-
-Follow the Board's procedures for examination authorization and applicable background checks.
-
-**Step 5: Study the NASCLA Ohio 4th Edition**
-
-Review highlighted passages, practice with the installed tabs, and use the included flash cards to reinforce business and law concepts.
-
-**Step 6: Prepare for Your Technical Examination**
-
-Study the technical knowledge and approved references associated with the contractor specialty being pursued.
-
-**Step 7: Complete the Required Examinations**
-
-Follow the authorized scheduling process and complete the required testing through PSI Services.
-
-**Step 8: Complete Contractor Licensing**
-
-After satisfying the examination requirements, submit the remaining licensing documentation and meet the Board's applicable professional requirements.
-
-Passing the examination is one component of contractor licensing. Applicants must complete the applicable OCILB requirements before performing regulated commercial contracting work.
-
-## State Requirements
-
-The **Ohio Construction Industry Licensing Board** operates within the Ohio Department of Commerce and regulates commercial contractors in its five specialty trades.
-
-Ohio Revised Code Chapter 4740 establishes important provisions relating to construction industry licensing and professional responsibilities.
-
-**Important Ohio Contractor Licensing Requirements:**
-
-- **Appropriate Trade License:** Obtain the authorization corresponding to the regulated work performed.
-- **Experience Qualifications:** Satisfy the applicable trade experience standards or another recognized qualification pathway.
-- **Examination Application:** Submit the required documentation for Board review.
-- **Background Checks:** Complete applicable background-check requirements.
-- **Required Examinations:** Complete the Business and Law examination and the technical examination for the selected trade.
-- **Liability Insurance:** Maintain the coverage required for the contractor license.
-- **Professional Compliance:** Follow applicable Ohio contractor laws and Board regulations.
-
-Ohio's state licensing program applies to designated commercial specialty trades. Additional local requirements may apply depending on the type of construction work and location.
-
-Studying contractor business fundamentals alongside state licensing requirements helps candidates understand the professional responsibilities involved in managing a contracting business.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Ohio Construction Industry Licensing Board, 4th EditionIncluded Book:** The professionally highlighted and tabbed Ohio NASCLA reference supplied with this bundle. The publication covers business planning, licensing, insurance, estimating, contracts, scheduling, project management, workplace safety, environmental responsibilities, financial administration, taxation fundamentals, and lien laws. ISBN: 978-1-948558-42-6.
@@ -210,34 +89,6 @@ Studying contractor business fundamentals alongside state licensing requirements
 **Included Study Materials:** Professionally highlighted and tabbed NASCLA Ohio Construction Industry Licensing Board 4th Edition reference book and supplemental flash cards.
 
 Technical examination publications for individual trades are separate preparation materials and are not included in this bundle.
-
-## Test Information and Study Materials
-
-The NASCLA Ohio 4th Edition is organized into three major parts that address important construction business responsibilities.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces the fundamentals of establishing and organizing a construction business.
-
-Topics include business planning, organizational structures, licensing, insurance, management, and marketing.
-
-These subjects help contractors understand the planning decisions and responsibilities involved in starting a professional construction business.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on daily construction business activities and project management.
-
-Topics include estimating, contract management, scheduling, project administration, workplace safety, environmental responsibilities, and relationships with employees, subcontractors, and customers.
-
-These concepts help contractors understand how construction projects are organized and managed.
-
-**Part 3: Business Administration**
-
-The third section covers financial management, taxation fundamentals, and lien laws.
-
-These subjects introduce important responsibilities associated with maintaining records, managing finances, and understanding contractual and administrative obligations.
-
-The publication's three-part structure provides a practical framework for organizing study sessions and reviewing important topics consistently.
 
 ## How to Study with the Included Flash Cards
 
@@ -289,20 +140,6 @@ Use study questions to identify relevant topics and locate supporting informatio
 Maintain dedicated study sessions for the technical examination associated with your OCILB specialty.
 
 Regular review helps candidates strengthen subject familiarity and develop a more organized approach to examination preparation.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that contractor licensing preparation requires more than technical construction experience. Candidates must also understand licensing responsibilities, estimating, contracts, financial management, and project administration.
-
-The Ohio NASCLA Highlighted & Tabbed Contractor's Guide to Business, Law and Project Management, Construction Industry Licensing Board, 4th Edition + Flash Cards Bundle supports these goals by combining an established examination reference with complementary study resources.
-
-Professionally highlighted passages help direct attention toward important concepts, installed chapter tabs support convenient reference navigation, and supplemental flash cards encourage repeated recall practice.
-
-Pass Your NASCLA Exam Prep emphasizes organized study guidance, trade-focused review, practice-oriented preparation, reference-navigation skills, and confidence-building study habits.
-
-For experienced tradespeople, Business and Law subjects may require a different study approach from technical construction work. Dedicated preparation helps connect practical experience with the administrative responsibilities of operating a licensed contracting business.
-
-Our goal is to help candidates develop productive study routines, strengthen their understanding of important subjects, and approach their examinations with greater confidence.
 
 ## Frequently asked questions
 

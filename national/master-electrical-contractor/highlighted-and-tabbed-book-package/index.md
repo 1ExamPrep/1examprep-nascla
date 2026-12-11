@@ -50,65 +50,6 @@ This highlighted and tabbed package is intended to help candidates organize thei
 
 The most effective preparation combines technical knowledge with reference navigation. A candidate may understand an electrical concept but still lose valuable time searching in the wrong publication. Working with the complete set before exam day helps develop a repeatable process for identifying the topic, selecting the correct book, locating the applicable section, and interpreting the requirement accurately.
 
-## Exam Details
-
-The NASCLA Accredited Examination for Electrical Contractors is designed for individuals performing or supervising contractor-level electrical work. It addresses knowledge associated with electrical system installation, maintenance, repair, project planning, safety, code compliance, and contractor operations.
-
-Exam preparation should include general electrical code requirements, wiring and protection, wiring methods and materials, equipment for general use, special occupancies, special equipment, special conditions, communication systems, electrical theory, workplace safety, project management, and energy-efficiency requirements.
-
-The National Electrical Code is a central reference for the examination. Candidates should understand how the NEC is organized and how its general requirements interact with rules for specific equipment, locations, systems, and installation conditions. Useful preparation areas include branch circuits, feeders, services, conductors, overcurrent protection, grounding, bonding, raceways, cables, boxes, motors, transformers, and electrical equipment.
-
-Contractor-level candidates should also prepare for project design and management topics. These subjects can involve planning, scheduling, cost awareness, quality, communication, procurement, risk, contracts, coordination, and project delivery. The included project management and NASCLA contractor references help support this area of study.
-
-Safety preparation should include construction requirements, general-industry standards, and electrical safety-related work practices. Candidates should learn how the OSHA construction regulations, OSHA occupational safety standards, and NFPA 70E differ so they can select the appropriate book for a safety question.
-
-The included energy standard supports preparation involving energy-efficient building systems, electrical power, lighting, controls, and related requirements for applicable buildings and sites. Candidates should learn the structure of the standard and practice locating provisions instead of attempting to memorize the entire publication.
-
-Electrical theory remains important in an open-book contractor examination. Candidates should review voltage, current, resistance, power, series and parallel circuits, alternating-current principles, motors, transformers, and commonly used formulas. Strong theory knowledge helps candidates understand what a question is asking before searching for a code section or table.
-
-Plan and specification questions may require candidates to interpret symbols, equipment schedules, circuit information, notes, conductor details, and written requirements. Practice should combine blueprint review with the ability to confirm code and project requirements in the appropriate references.
-
-## Open Book Test
-
-The NASCLA Electrical Contractors examination is an open-book test. Candidates are responsible for bringing the permitted reference materials and following the current rules for book preparation, highlighting, tabs, calculators, identification, and testing-center security.
-
-Open-book testing requires both subject knowledge and efficient navigation. Candidates may need to move among the National Electrical Code, OSHA regulations, NFPA 70E, the energy standard, project management material, contractor business guidance, Ugly’s Electrical References, and electrical theory material during the same examination.
-
-The highlighted and tabbed books in this package are prepared to support that navigation. Highlighting helps useful material stand out on a page, while permanent tabs make major sections easier to reach. Candidates should still read the complete applicable provision, including exceptions, notes, definitions, and table information.
-
-A productive study method begins with learning each book individually. Review the table of contents, index, chapter layout, key terms, major tables, and appendices. Once the organization is familiar, complete mixed study sessions that require movement between several books.
-
-Permanent tabs are most useful when candidates understand what the tab represents and when that section should be used. Repeated practice with the prepared books can help turn the tab system into a familiar navigation tool rather than an unfamiliar feature encountered for the first time on exam day.
-
-Candidates should review the current candidate information bulletin before testing. Examination rules may regulate handwritten notes, loose papers, removable tabs, attached materials, inserted pages, and other modifications. The references should remain compliant with all current testing-provider requirements.
-
-## Licensing Steps
-
-Passing the NASCLA Electrical Contractors examination does not automatically issue a master electrician, unlimited electrician, or electrical contractor license. The examination may satisfy a trade-testing requirement for a participating agency, but the candidate must still complete the licensing process established by the applicable jurisdiction.
-
-1. **Choose the licensing jurisdiction.** Identify the state or regulatory agency where you intend to apply for an electrical contractor, master electrician, or unlimited electrician credential.
-2. **Confirm examination acceptance.** Verify that the agency accepts the NASCLA Accredited Examination for Electrical Contractors for the specific classification you are pursuing.
-3. **Review eligibility standards.** Determine whether the jurisdiction requires documented electrical experience, supervisory experience, education, financial information, business registration, insurance, or other qualifications.
-4. **Complete the application process.** Submit the forms and supporting documents required for examination approval or licensing eligibility.
-5. **Obtain the required references.** Use this package to prepare with the listed books and editions.
-6. **Study the exam subjects.** Build a preparation plan that includes code, safety, theory, project management, energy standards, contractor business practices, and reference navigation.
-7. **Schedule the examination.** Follow the current instructions for registration, approval, payment, and testing-center selection.
-8. **Take the examination.** Follow all rules concerning identification, calculators, reference materials, arrival time, security, and prohibited items.
-9. **Transmit the passing result.** Follow the applicable process for sending the examination transcript to a participating licensing agency.
-10. **Complete the license application.** Submit any remaining state forms, fees, experience records, financial documents, insurance information, or business credentials.
-
-## State Requirements
-
-Electrical contractor licensing requirements vary by state and jurisdiction. An agency may accept the NASCLA Electrical Contractors examination while still requiring the applicant to meet separate experience, education, financial, insurance, business, and administrative requirements.
-
-Some jurisdictions issue individual master electrician or unlimited electrician licenses. Others regulate electrical contracting businesses and require a designated qualifying individual to pass the trade examination. Candidates should confirm the exact credential and scope of work before registering.
-
-A state may require a separate business and law examination even though this NASCLA exam package includes contractor business and project management references. Acceptance of the trade examination does not automatically waive a jurisdiction’s separate business-law requirement.
-
-Applicants may also be required to document qualifying work history, provide employer verification, submit financial statements, register a business entity, obtain liability insurance, or complete a background review. These requirements are determined by the licensing authority rather than by the book package.
-
-The NASCLA examination should not be treated as a national contractor license. A passing result may be transmitted to participating agencies, but each agency independently reviews the applicant and determines whether the licensing requirements have been satisfied.
-
 ## Reference Books
 
 - **National Electrical Code, 2023**
@@ -155,34 +96,6 @@ The permanent tabs identify major divisions and useful reference points within e
 Ugly’s Electrical References, 2023 will not be highlighted or tabbed. Its compact design already organizes commonly used formulas, charts, tables, and field information for convenient reference.
 
 Please allow an additional 15 business days for highlighted and tabbed trade book package orders. The preparation period is necessary because eligible books are individually processed before the package is ready. Candidates should order early enough to allow time for delivery, book review, and repeated practice before the exam.
-
-## Test Information and Study Materials
-
-Begin preparation by dividing study time among the major exam subjects. Electrical code topics should receive substantial attention, but project management, safety, energy standards, business practices, theory, and special electrical systems should remain part of the study plan.
-
-For NEC preparation, practice using the index, table of contents, definitions, articles, tables, exceptions, and cross-references. Review conductors, branch circuits, feeders, services, grounding, bonding, overcurrent protection, raceways, cables, boxes, equipment, motors, transformers, special occupancies, and communication systems.
-
-For project management, study planning, schedules, stakeholders, procurement, cost, quality, contracts, coordination, risk, and project delivery. Use the PMBOK Guide together with the NASCLA Contractors Guide to connect broad project management principles with contractor-focused responsibilities.
-
-For safety preparation, compare OSHA construction requirements, OSHA general-industry requirements, and NFPA 70E electrical safety practices. Learn which publication applies to a particular work environment or hazard.
-
-For energy-standard preparation, become familiar with the structure of ANSI/ASHRAE/IES Standard 90.1. Practice locating provisions related to electrical power, lighting systems, controls, and applicable energy-efficiency requirements.
-
-Electrical theory study should include formulas, units, circuit relationships, power calculations, motors, transformers, and alternating-current concepts. Work problems without immediately searching for the answer so that the underlying principle becomes familiar.
-
-Timed practice should include all nine references. Identify the subject, select the correct book, locate the provision, read the complete requirement, and confirm the answer. Review missed questions to determine whether the issue involved technical knowledge, navigation, calculation accuracy, or interpretation.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps candidates organize contractor-level electrical preparation through trade-focused review, structured reference navigation, practical study guidance, and confidence-building repetition. This highlighted and tabbed package brings the listed references together in one coordinated collection.
-
-The prepared books can help candidates focus on learning rather than spending unnecessary time creating a navigation system from the beginning. Highlighting directs attention to useful material, while permanent tabs support faster movement through eligible references.
-
-Effective preparation connects the books rather than treating each publication as an isolated resource. Candidates should understand when a question belongs in the NEC, OSHA regulations, NFPA 70E, the energy standard, project management material, contractor business guidance, a field reference, or an electrical theory book.
-
-Practice-oriented study can improve both knowledge and efficiency. Repeated exercises help candidates learn how to use an index, locate a table, identify an exception, interpret a formula, and apply a requirement to a contractor-level question.
-
-Confidence develops through consistent study and familiarity with the materials. Pass Your NASCLA Exam Prep supports that process with an organized reference package, but no exam preparation product can guarantee a passing score, license approval, or acceptance by a regulatory agency.
 
 ## Is the NASCLA Master Unlimited Electrical Contractor exam open book?
 

@@ -42,50 +42,6 @@ The Tennessee NASCLA Commercial Building Contractor - Online Exam Prep supports 
 
 Many candidates have field experience but still need help translating that experience into exam readiness. Commercial contractor exams often require a reference-supported answer, not just a practical guess. Online exam prep helps students connect real-world construction knowledge with the way exam questions are written, while building better habits for navigating approved references under timed conditions.
 
-## Exam Details
-
-The NASCLA Accredited Examination for Commercial General Building Contractors is a standardized trade examination used by participating contractor licensing jurisdictions. It was developed to help reduce duplicate trade testing for contractors who may seek licensure in more than one participating state. Tennessee accepts the NASCLA Commercial General Building Contractor examination for applicable licensing purposes, but Tennessee still controls the license application, classification review, and final approval process.
-
-The exam is intended for contractors working in commercial general building construction. It measures knowledge across many areas of commercial contracting, including project planning, estimating, scheduling, safety, sitework, accessibility, building codes, structural systems, concrete, masonry, steel construction, wood systems, roofing, interior systems, mechanical and electrical coordination, quality control, business practices, and project administration.
-
-Candidates preparing for this exam should expect questions that require both construction knowledge and efficient use of references. The exam is open book, which means candidates can use approved materials, but they must know how to choose the correct reference and locate the answer quickly. A question about building occupancy may point to the International Building Code, while a question about fall protection may require OSHA. A question about reinforcing bars, steel deck, masonry, roofing, stormwater, or project management may require a different reference entirely.
-
-Because the reference list is large, preparation should focus on organization, repetition, and exam-style practice. Candidates should learn how each book is structured, which topics each book supports, and how to use indexes, tables, chapter titles, diagrams, definitions, and headings. The ability to narrow down the correct reference quickly can make open-book testing more manageable.
-
-Passing the NASCLA commercial building exam is an important step for many applicants, but it is not a contractor license by itself. Tennessee applicants must still satisfy the state’s licensing requirements, complete the application process, and receive approval from the Tennessee Board for Licensing Contractors before performing regulated contracting work.
-
-## Open Book Test
-
-The NASCLA Commercial General Building Contractor exam is an open-book test. Candidates are expected to use approved references during the exam, which makes reference familiarity one of the most important parts of preparation. Open book does not mean the exam is simple. The size of the reference list can make the exam challenging for candidates who have not practiced using the books.
-
-For an open-book commercial building exam, students should practice locating information under timed conditions. This includes using the International Building Code, OSHA standards, construction management books, concrete references, masonry references, steel references, roofing materials, accessibility standards, stormwater guidance, and other trade references. Each book has its own structure, and candidates should know where to look before test day.
-
-Online exam prep helps candidates build a more organized approach to open-book study. A useful method is to review a topic, answer practice questions, identify the correct reference, locate the supporting section, and review why the answer is correct. This process helps students learn the content while also building the lookup skills needed for the exam.
-
-Candidates should also follow the current exam rules for approved references, book condition, tabs, highlighting, notes, loose papers, and exam-room materials. Testing programs may have specific rules about what is allowed. The online exam prep supports study and reference navigation, while the current testing instructions determine what candidates may bring to the exam.
-
-## Licensing Steps
-
-Contractors pursuing a Tennessee NASCLA Commercial Building Contractor path should begin by identifying the correct Tennessee license classification for the type of work they intend to perform. Commercial building work can involve broad project scopes, and the classification should match the contractor’s business activity, project type, and contract responsibilities.
-
-After identifying the proper classification, applicants should review the Tennessee Board for Licensing Contractors application requirements. The board controls contractor licensing in Tennessee and determines whether an applicant meets the requirements for the requested classification. The NASCLA commercial building exam may satisfy a trade examination requirement where accepted, but the licensing application remains separate from the exam.
-
-The next step is structured exam preparation. Candidates should gather the required references, review the exam content areas, and begin studying with a plan that includes building code review, OSHA safety, accessibility, commercial construction systems, structural concrete, reinforcing steel, masonry, steel deck, steel joists, roofing, excavation, jobsite management, project management, business law, and stormwater pollution prevention.
-
-After preparing, candidates should schedule and take the required examination according to the current testing instructions. During preparation, students should practice timed questions, reference lookup, topic review, and pacing. Because large open-book exams can involve many references, candidates should learn when to search, when to move on, and when to return to difficult questions later.
-
-After passing the exam, applicants must continue through the Tennessee contractor licensing process. This may include submitting required forms, business information, qualifying agent information, financial documentation, insurance-related materials, or other documents required by the Tennessee Board for Licensing Contractors. Passing the exam is an important part of the path, but it does not replace state review or guarantee license approval.
-
-## State Requirements
-
-Tennessee contractor licensing is administered by the Tennessee Board for Licensing Contractors. Contractors performing commercial building work in Tennessee must follow the state’s licensing laws, classification rules, application procedures, and board requirements. Candidates should make sure the classification they pursue matches the work they plan to perform.
-
-Tennessee accepts the NASCLA Accredited Examination for Commercial General Building Contractors for applicable licensing purposes. The NASCLA exam can be useful for contractors who want an exam result recognized by participating jurisdictions, but each state controls its own licensing requirements. Tennessee applicants must still satisfy Tennessee-specific requirements and receive approval from the board.
-
-State licensing may involve more than the trade exam. Applicants may need to provide business information, identify a qualifying agent, meet financial or documentation requirements, comply with insurance-related rules, satisfy business and law requirements, and submit a complete application for board review. The online exam prep supports preparation for the trade exam, while the state determines licensing eligibility and approval.
-
-Because commercial construction can involve broad scopes of work and different contracting responsibilities, applicants should pay close attention to classification requirements and any limits that may apply to their license. Exam preparation and licensing paperwork should be managed together so candidates are ready for both the test and the application process.
-
 ## Reference Books
 
 - **Mechanical and Electrical Systems for Construction Managers, 4th**
@@ -134,34 +90,6 @@ This manual covers steel deck products, installation practices, fastening, field
 This guide focuses on quality concrete construction practices, including concrete materials, placement, finishing, curing, testing, troubleshooting, and field quality control.
 - **Developing Your Stormwater Pollution Prevention Plan – A Guide for Construction Sites, United States Environmental Protection Agency**
 This guide supports study in stormwater pollution prevention planning, erosion control, site runoff management, construction-site documentation, and environmental protection practices.
-
-## Test Information and Study Materials
-
-A successful study plan for the Tennessee NASCLA Commercial Building Contractor exam should combine topic review, reference practice, and timed exam-style questions. Candidates should avoid studying only one subject area because the commercial building exam covers many construction disciplines. A balanced study routine should include building codes, safety, management, structural systems, sitework, accessibility, and contractor business responsibilities.
-
-The International Building Code should be one of the main study priorities. Candidates should review occupancy classification, construction type, fire-resistance concepts, means of egress, accessibility coordination, special inspections, structural provisions, and general code organization. Familiarity with the code’s table of contents, chapter layout, definitions, tables, and index can make code questions easier to approach.
-
-OSHA construction safety should also receive careful attention. Candidates should study jobsite hazard recognition, worker protection, equipment safety, fall protection concepts, excavation safety, personal protective equipment, material handling, and contractor safety responsibilities. Safety questions often require practical application of standards, not just recognition of terms.
-
-Structural and trade references should be studied as connected systems. Commercial projects often involve concrete, reinforcing steel, masonry, steel joists, steel deck, precast concrete, wood trusses, roofing, gypsum assemblies, mechanical systems, electrical systems, and sitework. Candidates should understand how these systems interact during construction and how sequencing, safety, installation, and quality control affect project outcomes.
-
-Project management and jobsite management topics are also important. Commercial contractors are responsible for schedules, budgets, subcontractors, contracts, documentation, procurement, changes, risk, communication, quality, and closeout. The management references in this exam path help candidates review the business and administrative side of commercial construction.
-
-Accessibility and environmental planning should not be overlooked. ICC A117.1 supports accessibility preparation, while the EPA stormwater guide supports site planning, erosion control, runoff management, and pollution prevention concepts. These topics reflect the broader responsibilities of commercial building contractors beyond basic trade installation.
-
-The online exam prep format helps students organize these subjects into a more manageable study plan. Practice questions can help candidates learn how information may be tested, while review helps reinforce why an answer is correct. Topic-based study also helps candidates understand which reference is most useful for each type of question.
-
-Time management should be part of every preparation plan. Large open-book exams can become difficult when candidates spend too long searching for a single answer. During practice, candidates should learn to answer familiar questions first, mark difficult questions for review, and return to them after completing easier items. Strong reference familiarity helps support this strategy.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps Tennessee NASCLA Commercial Building Contractor candidates prepare with organized online study guidance and exam-focused support. Commercial building exams can feel overwhelming because they cover codes, safety, management, structural systems, building trades, accessibility, environmental controls, and contractor business responsibilities. A structured online preparation approach helps candidates study with more direction.
-
-For open-book exams, Pass Your NASCLA Exam Prep emphasizes reference navigation. Candidates need to understand how to use large construction books, code references, OSHA standards, management texts, and trade manuals under timed conditions. Online exam prep helps students build the habit of identifying the correct reference, locating the right section, and applying the information to exam-style questions.
-
-Trade-focused review helps connect field experience with exam performance. Many commercial building professionals already understand construction from the jobsite, but exam questions often require a standard-based or reference-supported answer. Organized preparation helps bridge the gap between practical construction knowledge and test-taking requirements.
-
-Practice-oriented preparation can also help build confidence before exam day. Timed drills, topic review, reference lookup practice, and exam-style questions help candidates become more comfortable with the open-book format. While no online prep course can guarantee a passing score, licensing approval, or exam outcome, the right study structure can help candidates prepare with more focus, organization, and confidence.
 
 ## Frequently asked questions
 

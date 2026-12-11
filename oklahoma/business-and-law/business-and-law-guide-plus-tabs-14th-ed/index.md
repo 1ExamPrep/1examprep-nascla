@@ -81,113 +81,6 @@ This bundle brings together a recognized business and law study reference and co
 
 The tabs make it easier to move between chapters as you study. Combined with regular reading and practice questions, they support an organized approach to becoming familiar with the publication.
 
-## Exam Details
-
-The **Oklahoma Construction Industries Board** regulates several construction-related trades, including electrical, mechanical, and plumbing contracting.
-
-PSI Services administers examinations associated with the Board's licensing programs. Applicable contractor Business and Law examinations identify the NASCLA Basic 14th Edition among their study references.
-
-**Oklahoma Contractor Business and Law Examination Information:**
-
-- **Licensing Authority:** Oklahoma Construction Industries Board
-- **Testing Provider:** PSI Services
-- **Examination Format:** Open book
-- **NASCLA Reference:** Contractors Guide to Business, Law and Project Management, Basic 14th Edition
-- **Applicable Preparation:** Oklahoma electrical, mechanical, and plumbing Business and Law examinations
-- **Examination Focus:** Business operations, contracts, estimating, project administration, financial management, and applicable contractor regulations
-
-Business and Law examinations emphasize the administrative and legal responsibilities associated with running a contracting business.
-
-Important preparation topics include estimating and bidding, project supervision, contractual obligations, financial management, labor responsibilities, insurance, payroll, and contractor licensing.
-
-Oklahoma also requires technical examination preparation for applicable licensed trades. Electrical candidates study electrical systems and codes, while mechanical and plumbing candidates prepare for technical subjects associated with their classifications.
-
-The NASCLA guide focuses on general contractor business knowledge and complements these trade-specific preparation materials.
-
-## Open Book Test
-
-The **Oklahoma contractor Business and Law examinations are open-book tests**. Candidates may consult designated reference publications according to PSI examination requirements.
-
-The NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th Edition is an identified examination reference for Oklahoma Business and Law preparation.
-
-Open-book testing requires more than having the correct publication. Candidates should understand the examination topics, recognize important terminology, and know where to locate relevant information.
-
-The included quick-reference tabs help you practice navigating the guide before examination day.
-
-**Important Open-Book Examination Preparation Guidelines:**
-
-- Bring only the reference publications authorized for your examination.
-- Become familiar with the table of contents and major chapters.
-- Practice locating information about contracts, licensing, estimating, and financial management.
-- Use permanent reference tabs only when they satisfy the applicable examination rules.
-- Keep the reference book and tab installation in compliance with testing-provider requirements.
-- Do not use unauthorized loose papers or supplemental materials.
-- Follow the testing facility's instructions concerning permitted reference materials.
-
-**IMPORTANT: TESTING FACILITY PROCTOR AND TAB ACCEPTANCEPlease note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.**
-
-Install your permanent-adhesive tabs at least one day before testing and make sure each tab is securely attached to its corresponding page.
-
-Oklahoma Business and Law preparation also includes applicable state-specific regulations. The NASCLA guide covers general construction business principles, while separate Oklahoma references address trade licensing and related legal responsibilities.
-
-## Licensing Steps
-
-The Oklahoma Construction Industries Board administers licensing for regulated construction trades. The applicable process depends on the license classification and trade being pursued.
-
-**Step 1: Select Your Contractor Classification**
-
-Identify the electrical, mechanical, plumbing, or other regulated classification that corresponds to the work you intend to perform.
-
-**Step 2: Review Qualification Requirements**
-
-Become familiar with the Board's applicable experience, examination, and licensing requirements for your selected trade.
-
-**Step 3: Prepare the Required Application**
-
-Complete the appropriate application and gather any supporting documentation required for your classification.
-
-**Step 4: Obtain Examination Eligibility**
-
-Follow the applicable procedures for examination authorization and scheduling.
-
-**Step 5: Study the Business and Law References**
-
-Use the NASCLA Basic 14th Edition and the Oklahoma-specific legal materials designated for your examination.
-
-**Step 6: Prepare for Your Technical Examination**
-
-Study the codes, technical requirements, and trade knowledge associated with your selected contractor classification.
-
-**Step 7: Complete the Required Examinations**
-
-Attend your examinations through the designated testing provider and satisfy the applicable passing requirements.
-
-**Step 8: Complete the Licensing Process**
-
-Provide any remaining documentation and meet the applicable requirements established by the Oklahoma Construction Industries Board.
-
-Contractor licensing involves more than passing an examination. Candidates must satisfy the relevant trade qualifications and licensing obligations before performing regulated work.
-
-## State Requirements
-
-The **Oklahoma Construction Industries Board** oversees licensing requirements for several regulated construction trades.
-
-Oklahoma maintains trade-specific licensing rules governing professional qualifications, examinations, and construction activities.
-
-**Important Oklahoma Contractor Licensing Responsibilities:**
-
-- **Proper Classification:** Obtain the appropriate license for the regulated construction work performed.
-- **Experience Qualifications:** Satisfy the applicable requirements for the selected contractor classification.
-- **Examination Requirements:** Complete the required Business and Law and technical examinations.
-- **Business Responsibilities:** Maintain appropriate business records and professional documentation.
-- **Insurance and Bonding:** Satisfy any requirements associated with the relevant contractor classification.
-- **Regulatory Compliance:** Follow applicable Oklahoma construction laws and Board regulations.
-- **Local Requirements:** Meet applicable municipal permitting, registration, and construction requirements.
-
-Oklahoma does not impose a general statewide contractor license solely for general contracting. However, regulated trade work requires appropriate authorization, and local rules may apply.
-
-The NASCLA Basic 14th Edition helps candidates understand general business principles alongside the state-specific responsibilities associated with licensed contracting.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Basic 14th EditionIncluded Book:** The NASCLA reference supplied with this bundle. It covers business planning, licensing, insurance, estimating, contracts, project scheduling, construction management, workplace safety, financial administration, taxation fundamentals, and lien laws. ISBN: 978-1-948558-39-6.
@@ -195,34 +88,6 @@ The NASCLA Basic 14th Edition helps candidates understand general business princ
 **Included Accessories:** Matching pre-printed permanent-adhesive chapter tabs for the NASCLA Basic 14th Edition.
 
 The package contains the NASCLA reference book and tabs. Oklahoma trade regulations and additional examination references are separate study materials.
-
-## Test Information and Study Materials
-
-The NASCLA Basic 14th Edition is organized into three major sections, making it a practical resource for structured contractor Business and Law preparation.
-
-**Part 1: Business Planning and Startup**
-
-This section introduces the fundamentals of establishing and organizing a construction business.
-
-Topics include developing a business plan, choosing an appropriate business structure, understanding licensing and insurance responsibilities, and developing management and marketing skills.
-
-These subjects help contractors understand important decisions involved in establishing professional business operations.
-
-**Part 2: Construction Business Operations**
-
-This section focuses on the responsibilities associated with operating a construction business and managing projects.
-
-Topics include estimating, contracts, scheduling, project management, workplace safety, environmental considerations, and maintaining professional relationships with employees, subcontractors, and customers.
-
-These concepts provide a foundation for understanding how construction projects are organized, coordinated, and administered.
-
-**Part 3: Business Administration**
-
-The final section addresses financial management, taxation fundamentals, and lien laws.
-
-These subjects introduce essential administrative responsibilities associated with maintaining business records and managing construction finances.
-
-The publication's three-part structure provides a clear study framework. Candidates can review each section separately, identify unfamiliar topics, and return to important chapters throughout preparation.
 
 ## How to Use the Included NASCLA Chapter Tabs
 
@@ -278,20 +143,6 @@ Set aside dedicated time for the electrical, mechanical, or plumbing knowledge r
 Return to unfamiliar topics and practice identifying the relevant chapter before searching for supporting information.
 
 A consistent schedule helps make examination preparation more manageable while building greater familiarity with the reference.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that preparing for an Oklahoma contractor license involves more than technical trade experience. Candidates must also understand business regulations, estimating, construction contracts, financial management, and professional responsibilities.
-
-The Oklahoma NASCLA Contractor's Guide to Business, Law and Project Management, Basic 14th Edition + Tabs Bundle supports these preparation goals by combining an established reference with convenient chapter-navigation accessories.
-
-The matching tabs help candidates organize their book and practice finding important information during study sessions.
-
-Pass Your NASCLA Exam Prep emphasizes organized study guidance, trade-focused review, practice-oriented preparation, reference-navigation skills, and confidence-building study habits.
-
-For experienced construction professionals, business and law subjects may require a different study approach from technical fieldwork. Dedicated preparation helps connect practical trade experience with the administrative responsibilities of managing a contracting business.
-
-Our goal is to help candidates develop productive study routines, strengthen subject familiarity, and approach their licensing examinations with greater confidence.
 
 ## Frequently asked questions
 

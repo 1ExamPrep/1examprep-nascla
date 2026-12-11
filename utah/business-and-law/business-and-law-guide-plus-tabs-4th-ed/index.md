@@ -86,128 +86,6 @@ Using the guide and tabs together supports a practical study routine. Read a cha
 
 Repeated reference navigation helps you become more familiar with the publication while strengthening your understanding of construction business responsibilities.
 
-## Exam Details
-
-The **Utah Division of Professional Licensing (DOPL)**, within the Utah Department of Commerce, administers contractor licensing requirements for regulated construction classifications.
-
-**Prov, Inc.** administers the Utah Contractor Business and Law examination. The examination evaluates knowledge of construction business management, legal responsibilities, and related administrative subjects.
-
-**Utah Contractor Business and Law Examination Information:**
-
-- **Examination:** Utah Contractor Business and Law
-- **Licensing Authority:** Utah Division of Professional Licensing
-- **Testing Provider:** Prov, Inc.
-- **Examination Format:** Open book
-- **Authorized Reference:** NASCLA Contractors Guide to Business, Law and Project Management, Utah, 4th Edition
-
-**Major Examination Subject Areas:**
-
-- Business organization and management
-- Contractor licensing requirements
-- Estimating and bidding
-- Construction contract administration
-- Project management and scheduling
-- Risk management and insurance
-- Occupational safety
-- Labor laws and employment responsibilities
-- Financial management
-- Tax laws
-- Construction lien laws
-
-These subjects address the responsibilities involved in organizing and operating a professional construction business. Understanding each area helps candidates prepare for questions involving both business concepts and legal obligations.
-
-The Business and Law examination applies to specified Utah contractor classifications. Certain classifications also involve additional technical examinations or professional qualifications.
-
-The NASCLA Utah 4th Edition provides the business and law reference material. Technical examination preparation requires studying the subjects and references associated with the applicable trade or classification.
-
-## Open Book Test
-
-The **Utah Contractor Business and Law examination is an open-book test**. Candidates may consult the authorized NASCLA Utah 4th Edition reference during testing.
-
-An open-book examination still requires preparation. Candidates must understand important concepts, recognize the subject of each question, and locate supporting information efficiently.
-
-The included permanent-adhesive tabs provide a convenient way to organize chapters and practice navigating the publication.
-
-**Important Utah Open-Book Examination Guidelines:**
-
-- Bring the authorized NASCLA Utah 4th Edition reference to the examination center.
-- Become familiar with the table of contents and chapter organization before testing.
-- Approved reference books may be highlighted according to examination rules.
-- Permanent tabs may be used when they comply with testing requirements.
-- Removable tabs, including sticky notes, are not permitted.
-- Reference materials are subject to inspection by testing personnel.
-- Only examination-authorized materials may be used in the testing room.
-
-**IMPORTANT: TESTING FACILITY PROCTOR AND TAB ACCEPTANCEPlease note that the Testing Facility Proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.**
-
-Install your chapter tabs at least one day before the examination and make sure each label is securely attached to the correct page.
-
-Practice locating information about licensing, estimating, contracts, insurance, financial management, and lien laws before examination day. Familiarity with the reference makes studying more structured and helps you focus on understanding the material.
-
-## Licensing Steps
-
-The Utah Division of Professional Licensing administers contractor licensing through requirements involving classification selection, education, professional qualifications, examinations, business documentation, and licensing approval.
-
-**Step 1: Identify Your Contractor Classification**
-
-Determine which Utah contractor classification corresponds to the construction services your business intends to provide.
-
-**Step 2: Review Qualification Requirements**
-
-Identify the education, experience, examination, and professional qualifications associated with the requested classification.
-
-**Step 3: Complete Applicable Pre-Licensure Education**
-
-Fulfill the approved contractor education requirement associated with your licensing pathway.
-
-**Step 4: Prepare for Business and Law**
-
-Study the NASCLA Utah 4th Edition, focusing on contractor licensing, estimating, contracts, project management, and financial responsibilities.
-
-**Step 5: Prepare for Any Additional Examination**
-
-Review technical subjects and references when a separate examination applies to your selected classification.
-
-**Step 6: Complete Required Testing**
-
-Schedule and complete the applicable examination through Prov.
-
-**Step 7: Organize Business Documentation**
-
-Prepare required business registration, insurance, and related supporting information.
-
-**Step 8: Submit Your Contractor Application**
-
-Provide the completed application, examination information, education documentation, and other required materials to DOPL.
-
-**Step 9: Complete Licensing Approval**
-
-Satisfy the remaining requirements before performing construction activities requiring a Utah contractor license.
-
-The licensing process depends on the contractor classification and the applicant's qualifications. The NASCLA guide supports preparation for the business responsibilities associated with contractor licensing.
-
-## State Requirements
-
-The **Utah Division of Professional Licensing** regulates contractor licensing and establishes professional requirements for construction businesses operating in applicable classifications.
-
-Utah recognizes general building, residential and small commercial, general engineering, specialty, HVAC, electrical, plumbing, and other contractor classifications.
-
-**Important Utah Contractor Licensing Responsibilities:**
-
-- **Appropriate Classification:** Obtain authorization corresponding to the construction work performed.
-- **Education:** Complete applicable approved pre-licensure education.
-- **Business and Law Examination:** Meet the examination requirement associated with the selected classification.
-- **Technical Qualification:** Satisfy additional trade examination or professional requirements when applicable.
-- **Qualifying Experience:** Meet the experience requirements associated with the requested license.
-- **Business Registration:** Complete applicable Utah business organization requirements.
-- **Insurance:** Maintain required contractor insurance coverage.
-- **Workers' Compensation:** Meet applicable coverage or waiver requirements.
-- **Professional Compliance:** Follow Utah contractor licensing laws and regulations.
-
-Different classifications involve different qualification pathways. General building, residential, specialty, and trade contractors should prepare for the requirements associated with their intended work.
-
-Understanding business and law responsibilities is important for applicants preparing to operate professionally within Utah's construction industry.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Utah, 4th EditionIncluded Book:** The official Utah-specific NASCLA reference covering business planning, contractor licensing, insurance, estimating, contracts, scheduling, project management, workplace safety, environmental responsibilities, financial management, taxation fundamentals, and construction lien laws. ISBN-13: 978-1-948558-15-0.
@@ -215,32 +93,6 @@ Understanding business and law responsibilities is important for applicants prep
 **Included Accessory:** Matching permanent-adhesive chapter tabs designed for the Utah NASCLA 4th Edition.
 
 The tabs are supplied separately for installation. This bundle includes the reference manual and chapter tabs; technical examination books and online courses are separate preparation resources.
-
-## Test Information and Study Materials
-
-The NASCLA Contractor's Guide to Business, Law and Project Management is organized into three major parts covering the responsibilities associated with establishing and managing a construction business.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces business planning, organizational structures, licensing, insurance, management, and marketing fundamentals.
-
-These topics help candidates understand decisions involved in establishing a professional contracting business and organizing its operations.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on managing daily construction activities and coordinating projects.
-
-Topics include estimating, contract administration, scheduling, project management, workplace safety, environmental responsibilities, and relationships with employees, subcontractors, and customers.
-
-These subjects help explain how construction projects are planned, organized, supervised, and administered.
-
-**Part 3: Business Administration**
-
-The third section addresses financial management, taxation fundamentals, and construction lien laws.
-
-These concepts introduce essential responsibilities associated with managing finances, maintaining records, and understanding legal obligations.
-
-The guide's organized structure makes it practical to divide preparation into focused study sessions and review difficult subjects repeatedly.
 
 ## How to Use the Included NASCLA Chapter Tabs
 
@@ -309,20 +161,6 @@ This bundle is designed for individuals preparing for the Utah Contractor Busine
 - Construction business owners studying administrative and legal responsibilities
 
 The package is especially useful for candidates who prefer an organized physical reference with chapter-navigation accessories.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that contractor licensing preparation involves more than technical construction knowledge. Candidates must also understand business regulations, estimating, construction contracts, financial management, and project administration.
-
-The Utah NASCLA Contractor's Guide to Business, Law and Project Management, 4th Edition + Tabs Bundle supports these preparation goals by combining an authorized examination reference with convenient chapter-navigation accessories.
-
-The included tabs help organize the publication and encourage repeated practice locating important information.
-
-Pass Your NASCLA Exam Prep supports students through organized study guidance, trade-focused review, practice-oriented preparation, reference-navigation techniques, and confidence-building study structure.
-
-For experienced construction professionals, Business and Law subjects may require a different study approach from technical fieldwork. Dedicated preparation helps connect practical construction experience with the administrative responsibilities of operating a contracting business.
-
-Our goal is to help candidates build productive study routines, strengthen their understanding of important concepts, and approach Utah contractor licensing examinations with greater confidence.
 
 ## Frequently asked questions
 

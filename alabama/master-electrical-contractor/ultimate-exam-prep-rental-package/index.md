@@ -47,67 +47,6 @@ Because the NASCLA Electrical Contractor examination is open book and timed, can
 
 **Please allow up to 15 business days for Ultimate book package orders.**
 
-## Exam Details
-
-The NASCLA Electrical Contractor examination for Master Electrician and Unlimited Electrician candidates contains 110 questions and allows 4.5 hours of testing time. The examination includes 10 experimental questions.
-
-The published examination subject areas include:
-
-- **Project Design and Management:** 8 questions
-- **Safety:** 9 questions
-- **Electrical Theory & Principles:** 11 questions
-- **General Code Requirements:** 17 questions
-- **Wiring and Protection:** 17 questions
-- **Wiring Methods and Materials:** 16 questions
-- **General Equipment Use:** 13 questions
-- **Special Occupancies, Special Equipment, and Special Conditions:** 8 questions
-- **Communication Systems:** 1 question
-- **Experimental Items:** 10 questions
-
-General Code Requirements and Wiring and Protection each represent 17 questions, while Wiring Methods and Materials represents 16. General Equipment Use accounts for another 13 questions. These categories make familiarity with the National Electrical Code a major part of preparation for the NASCLA Master Electrical Contractor examination.
-
-Electrical Theory and Principles represents 11 questions, Safety represents 9, and Project Design and Management represents 8. A balanced study plan should therefore include code navigation, theory and calculations, workplace safety, equipment knowledge, and contractor-level project responsibilities.
-
-Alabama currently offers the NASCLA Electrical Contractors Exam and the Alabama Electrical Contractor Exam. Candidates who select the NASCLA Electrical Contractor examination route must also satisfy the applicable Alabama Electrical Contractor Business and Law examination requirement before the Electrical Contractor license is issued.
-
-The Alabama Electrical Contractor Business and Law examination contains 40 questions and allows 2 hours. Its published subjects include business organization, contracts, estimating, financial management, labor laws, licensing laws, lien laws, payroll and employment taxes, project management, risk management, and safety and environmental topics.
-
-## Open Book Test
-
-The NASCLA Electrical Contractor examination is an open-book, timed examination. The Alabama Electrical Contractor Business and Law examination is also open book and timed.
-
-Open-book testing requires candidates to understand how their references are organized. Although books are available during the examination, the time limit makes it important to know which reference applies to a question and how to locate the information efficiently.
-
-The highlighted and tabbed preparation included with this Ultimate package supports that process. Highlighting can make important sections easier to recognize, while tabs can help candidates move more efficiently among major chapters, code articles, tables, and subject areas.
-
-Use the books regularly throughout your preparation. Practice identifying the subject of each question before opening a reference. Code-based installation questions may direct you toward the NEC, safety topics may involve OSHA or NFPA 70E, theory questions may require electrical textbooks or field references, and project or business questions may require contractor management materials.
-
-Repeated navigation is important because the examination involves multiple references. Candidates should develop a working familiarity with each book instead of depending on a single publication for every type of question.
-
-## Licensing Steps
-
-Alabama Electrical Contractor licensing is administered by the Alabama Board of Electrical Contractors. The Board describes the Electrical Contractor classification as applying to professionals with the qualifications, training, and technical knowledge to plan, lay out, and supervise electrical installations involving wiring, apparatus, equipment, lighting, heating, power, or controls. The term may also be used interchangeably with Master Electrician.
-
-1. **Determine eligibility for the Electrical Contractor examination.** Review the current Alabama requirements and make sure your qualifying electrical experience meets the standards established by the Board.
-2. **Complete the current examination application.** Candidates must submit the required Electrical Contractor examination application and supporting materials.
-3. **Document qualifying electrical experience.** Provide the employment records, affidavits, or other documentation required for review.
-4. **Receive examination approval.** The application is reviewed before the candidate proceeds with the applicable examination process.
-5. **Complete the NASCLA Electrical Contractor examination.** Candidates choosing the NASCLA examination route must successfully complete the applicable national trade examination.
-6. **Complete the Alabama Business and Law requirement.** Alabama requires the applicable Electrical Contractor Business and Law examination before the license is issued through the NASCLA route.
-7. **Complete the licensing process.** After meeting the required examination conditions, submit the appropriate licensing documents to the Alabama Board of Electrical Contractors.
-
-The Application Service included with this Ultimate package provides support with the application process. Licensing approval remains subject to the Alabama Board of Electrical Contractors and its current eligibility, documentation, examination, and licensing requirements.
-
-## State Requirements
-
-Alabama Electrical Contractor applicants must meet the qualification requirements established by the Alabama Board of Electrical Contractors. Candidates should have the electrical training, experience, and technical knowledge required for contractor-level responsibilities involving electrical construction and supervision.
-
-Applicants must use the Board's current application process and provide the required documentation of qualifying experience. Successfully passing the examination is one part of the process and does not by itself create an Electrical Contractor license.
-
-The Alabama Board currently references the 2023 NFPA 70 National Electrical Code for electrical examinations. The Board has announced that electrical examinations will transition to the 2026 National Electrical Code beginning January 1, 2027. This Ultimate rental package contains the 2023 National Electrical Code.
-
-Alabama candidates using the NASCLA Electrical Contractor examination route must also satisfy the applicable Alabama Business and Law examination requirement. This requirement reflects the business responsibilities associated with electrical contracting in addition to technical electrical knowledge.
-
 ## Reference Books
 
 - **Ala. Supplement to the Contractors Guide to Business, Law and Project Management, 2014Included Rental Book:** This Alabama-specific supplement supports preparation for state contractor Business and Law subjects and is used with the broader NASCLA contractor business reference.
@@ -121,26 +60,6 @@ Alabama candidates using the NASCLA Electrical Contractor examination route must
 - **Ugly's Electrical ReferencesIncluded Rental Book:** Ugly's Electrical References provides commonly used electrical formulas, tables, calculations, conductor information, and practical field-reference material.
 - **Understanding Electrical Theory for NEC ApplicationsIncluded Rental Book:** This electrical theory resource supports review of electrical principles and calculations used when applying NEC concepts to practical electrical work.
 
-## Test Information and Study Materials
-
-The Alabama NASCLA Master Electrical Contractor examination requires candidates to prepare across several technical and professional areas. A productive study plan should combine course review, direct use of the rental references, electrical problem solving, and repeated book-navigation practice.
-
-Begin with the National Electrical Code. General Code Requirements, Wiring and Protection, and Wiring Methods and Materials are among the largest published examination categories. Become familiar with the NEC's organization and practice locating information through chapters, articles, definitions, tables, and the index.
-
-Study subjects such as branch circuits, feeders, services, overcurrent protection, grounding and bonding, conductor requirements, raceways, boxes, equipment, motors, special occupancies, and other installation-related areas. Rather than concentrating entirely on memorizing section numbers, develop an understanding of where major subjects are located.
-
-Electrical theory also deserves focused review. Practice working with voltage, current, resistance, power, circuits, and other electrical relationships. Delmar's Standard Textbook of Electricity, Ugly's Electrical References, and Understanding Electrical Theory for NEC Applications provide resources for reinforcing calculations and electrical concepts.
-
-Safety preparation should include OSHA 29 CFR Part 1926 and NFPA 70E. Become familiar with the purpose and organization of each reference so that you can recognize which source applies to workplace safety and electrical safety questions.
-
-Project Design and Management should be included in the study schedule. Contractor-level responsibilities extend beyond installation, and candidates should understand concepts involving planning, organization, coordination, project processes, and management.
-
-Business and Law preparation should include both the NASCLA Contractors Guide to Business, Law and Project Management and the Alabama supplement. Study business organization, contracts, estimating, financial management, employment topics, licensing, liens, project management, risk management, and contractor safety responsibilities.
-
-The included 1 year of course access gives candidates time to build a structured preparation routine. Use the course alongside the rental books rather than treating the references and course material as separate resources. When reviewing a subject, locate the corresponding material in the applicable book and become familiar with how that information is organized.
-
-As your preparation progresses, introduce mixed practice sessions. Read each question, identify the topic, choose the most appropriate reference, locate the supporting information, and continue efficiently. Timed practice can help develop the pace needed for an open-book examination.
-
 ## Rental Terms and Book Preparation
 
 The rental cost for the Alabama NASCLA Master Electrical Contractor Ultimate Exam Prep Rental Package is **$1,920**. An additional **$850 refundable deposit** is required, bringing the total to **$2,770**.
@@ -150,20 +69,6 @@ The $850 refundable deposit will be returned upon the return of the books in sim
 All books are highlighted and tabbed for exam preparation. This preparation is completed before the rental package is sent. Please allow up to 15 business days for Ultimate book package orders.
 
 The one-year rental period gives candidates an extended opportunity to study with the books, develop reference familiarity, complete course preparation, and use the same organized study materials throughout their exam-preparation process.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports Alabama NASCLA Master Electrical Contractor candidates through an organized combination of study guidance, reference navigation, trade-focused review, practice-oriented preparation, and application support.
-
-This Ultimate package brings the major parts of preparation together. Candidates receive highlighted and tabbed rental references, 1 year of course access, and Application Service. Instead of approaching code study, electrical theory, Business and Law, and application preparation as unrelated tasks, candidates can follow a more structured process.
-
-Trade-focused review helps connect electrical theory with practical electrical work and code requirements. Candidates can reinforce wiring concepts, calculations, safety procedures, equipment requirements, project responsibilities, and contractor business topics while working directly with the references used during preparation.
-
-Reference-navigation practice is especially important for an open-book examination. Candidates should repeatedly identify the subject of a question, choose the appropriate book, locate the relevant section or concept, and apply the information. Repetition can make the reference library feel more familiar and manageable.
-
-Practice-oriented preparation can also help identify weaker subjects. Candidates who are comfortable with code navigation may need additional electrical theory review, while others may want to devote more study time to project management, safety, or Business and Law.
-
-The included course access provides a study structure that can be used throughout the rental period, while Application Service supports candidates as they work through the licensing application process. The objective is to provide a comprehensive preparation package that supports both exam study and the steps associated with pursuing Alabama Electrical Contractor licensure.
 
 ## Frequently asked questions
 

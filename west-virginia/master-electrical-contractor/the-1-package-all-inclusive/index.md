@@ -49,54 +49,6 @@ This package brings the major pieces together in one organized solution. You rec
 - **Package Price:** $2,551 plus an $850 refundable book deposit, for a total initial payment of $3,401.
 - **Order Processing:** Please allow up to 15 business days for The 1 Package book orders.
 
-## Exam Details
-
-The NASCLA Accredited Electrical Examination Program includes a standardized trade examination for **Electrical Contractors, Master Electricians, and Unlimited Electricians**. West Virginia is a participating jurisdiction that accepts the Electrical Contractor/Master Electrician examination.
-
-The NASCLA electrical examination program is designed to evaluate knowledge expected of experienced electrical professionals across participating jurisdictions. Major knowledge areas include electrical theory, project design and management, safety, National Electrical Code requirements, wiring and protection, wiring methods and materials, general-use equipment, special occupancies and equipment, and communication systems.
-
-The NASCLA Electrical Contractor/Master Electrician examination is administered through the NASCLA Accredited Examination Program. Candidates first complete the applicable NASCLA examination application process and then schedule the examination through the approved testing provider after receiving authorization.
-
-Passing the NASCLA examination can satisfy the electrical trade examination component for participating agencies such as the West Virginia Contractors Licensing Board. Candidates must still complete West Virginia's own contractor licensing requirements before a license is issued.
-
-West Virginia also requires contractors to pass the state's **Business and Law examination** in addition to an applicable trade examination. The current West Virginia Business and Law examination contains **50 questions** with **3 hours** allowed for completion. The examination covers business management and legal topics associated with running a contracting business, including business organization, contracts, estimating and bidding, financial management, labor law, licensing, lien law, project management, risk management, safety, and tax law.
-
-## Open Book Test
-
-The NASCLA Accredited Electrical Contractor/Master Electrician examination is an **open book test**. West Virginia's Business and Law examination is also open book.
-
-An open-book examination still requires substantial preparation. Candidates must be able to identify what a question is asking, determine which reference contains the answer, locate the correct section, and apply the information efficiently. Strong reference-navigation skills can make a significant difference when working through a timed trade examination.
-
-Your included books are **highlighted and tabbed** to create a more organized study experience. Rather than beginning with completely unprepared references, you can focus on learning the structure of the books, practicing how to move between topics, and developing familiarity with common code sections, safety material, electrical theory, and project-management information.
-
-For the West Virginia Business and Law examination, approved references may be prepared according to the testing provider's current rules. Permanent tabs and highlighting are permitted within applicable restrictions. Candidates should use the same organized navigation habits when preparing for both the electrical trade examination and the state Business and Law examination.
-
-## Licensing Steps
-
-The West Virginia contractor licensing process involves more than passing a single examination. The NASCLA examination can satisfy the electrical trade examination requirement, but candidates must also complete West Virginia's licensing procedures and state Business and Law requirement.
-
-1. **Determine the applicable West Virginia contractor classification.** Confirm that the electrical contractor classification matches the work your business intends to perform.
-2. **Prepare for the NASCLA Electrical Contractor/Master Electrician examination.** Study electrical theory, safety, NEC requirements, wiring, project-management material, special systems, and other tested areas using the included course and references.
-3. **Apply for the NASCLA examination.** Complete the required NASCLA examination application process through the National Examination Database.
-4. **Schedule and take the electrical examination.** After approval, complete the scheduling process with the NASCLA testing provider and take the accredited Electrical Contractor/Master Electrician examination.
-5. **Prepare for the West Virginia Business and Law examination.** West Virginia requires contractors to pass the Business and Law examination in addition to the applicable trade examination.
-6. **Complete the West Virginia licensing application.** Submit the required contractor licensing materials to the West Virginia Contractors Licensing Board and satisfy the state's applicable requirements.
-7. **Establish your business entity.** The 1 Package includes Business Formation assistance for an LLC or corporation so your contracting business can be formally structured.
-8. **Obtain an EIN.** EIN filing with the IRS is included, helping establish the federal tax identification number used for business banking, tax administration, hiring employees, and other business functions.
-9. **Address contractor compliance requirements.** The included Contractor Compliance Guidance supports your understanding of requirements connected with operating a contracting business in West Virginia.
-
-## State Requirements
-
-West Virginia contractor licensing is administered through the West Virginia Division of Labor and the Contractor Licensing Board. Candidates seeking an electrical contractor license must satisfy the requirements associated with the applicable contractor classification.
-
-West Virginia accepts the NASCLA Accredited Electrical Contractor/Master Electrician examination. The NASCLA examination serves as an accepted trade examination; however, it is not a national license and does not replace West Virginia's licensing application. Candidates still work directly with the West Virginia licensing agency to complete state requirements.
-
-West Virginia requires contractors to take and pass the **Business and Law examination** in addition to trade examinations when applicable. The Business and Law test evaluates knowledge needed to operate a construction business and covers legal and management responsibilities such as contracts, licensing, labor law, tax law, risk management, financial management, bidding, and project management.
-
-After passing the NASCLA electrical examination, candidates can use the NASCLA National Examination Database process to make their examination results available to participating regulatory agencies. West Virginia then applies its own licensing standards and application procedures before issuing a contractor license.
-
-The business setup portion of The 1 Package is designed to complement the licensing process. Business Formation assistance helps establish an LLC or corporation, EIN Filing creates the federal tax identification foundation needed for common business operations, and Contractor Compliance Guidance supports a more organized transition from exam preparation into operating a professional electrical contracting company.
-
 ## Reference Books
 
 The 1 Package includes the following highlighted and tabbed books for your electrical exam preparation and West Virginia licensing study:
@@ -111,30 +63,6 @@ The 1 Package includes the following highlighted and tabbed books for your elect
 - **Ugly's Electrical ReferencesIncluded Book:** A compact electrical reference containing frequently used formulas, calculations, tables, and practical field information.
 - **Understanding Electrical Theory for NEC ApplicationsIncluded Book:** A study reference focused on connecting electrical theory with practical National Electrical Code applications.
 - **West Virginia Contractor Licensing Act Study GuideIncluded Book:** A West Virginia-focused licensing study resource included with the package for preparation related to contractor business and licensing requirements.
-
-## Test Information and Study Materials
-
-A productive NASCLA Master Electrical Contractor study plan should combine electrical knowledge with regular reference-navigation practice. The examination spans multiple subject areas, so candidates should avoid focusing entirely on the NEC while neglecting theory, safety, project management, or specialized electrical subjects.
-
-Begin by becoming familiar with the layout of the **2023 National Electrical Code**. Practice locating articles through the index, moving between referenced sections, using tables, and recognizing where major requirements are organized. Open-book testing rewards candidates who understand the structure of the reference instead of searching randomly for individual words.
-
-Electrical theory should be studied alongside code work. Use the electrical theory references to strengthen understanding of voltage, current, resistance, power, circuits, calculations, conductors, loads, and practical applications. Knowing the principles behind a calculation can make it easier to recognize which formula and code requirements apply.
-
-Safety preparation should include both construction safety and electrical workplace safety. OSHA 29 CFR Part 1926 and NFPA 70E provide different but complementary perspectives on workplace hazards, electrical safety practices, and contractor responsibilities.
-
-Project design, estimating, management, and business knowledge should also be incorporated into the study schedule. This is especially important because West Virginia requires a separate Business and Law examination. Candidates pursuing the full contractor license need to understand both the technical side of electrical contracting and the responsibilities involved in operating a contracting business.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep brings exam preparation, reference materials, licensing support, and business setup into one organized package. Instead of treating the electrical examination, West Virginia Business and Law requirement, contractor application, and company setup as unrelated tasks, The 1 Package helps create a structured path from preparation to business launch.
-
-All included books are highlighted and tabbed, allowing you to spend more time learning the material and practicing navigation. The course includes **1 year of access**, giving you time to work through electrical theory, NEC navigation, safety, wiring requirements, project-management topics, and practice-oriented review according to your schedule.
-
-**Application Service is included**, supporting the licensing process alongside your exam preparation. The package also extends beyond exam study through Business Formation, EIN Filing, and Contractor Compliance Guidance.
-
-Business Formation assistance helps establish an LLC or corporation for your electrical contracting operation. EIN Filing with the IRS provides the federal employer identification number commonly used to open business bank accounts, manage taxes properly, hire employees, and operate the business professionally. Contractor Compliance Guidance helps you better understand the compliance responsibilities connected with running a contracting company in West Virginia.
-
-The goal is to create an organized progression: prepare for the examination, build confidence navigating the required material, complete applicable licensing steps, establish the business entity, obtain the EIN, and move forward with a stronger understanding of contractor compliance responsibilities.
 
 ## Is the NASCLA Master Electrical Contractor exam open book?
 

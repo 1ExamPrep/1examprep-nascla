@@ -37,71 +37,6 @@ The NASCLA examination is open book, making familiarity with the reference mater
 
 The North Carolina NASCLA Master Electrical Contractor Exam Book Package gives candidates a reference foundation for structured study. By using these books consistently before test day, candidates can strengthen technical knowledge, practice Code navigation, review calculations, and develop a repeatable approach to finding information under timed examination conditions.
 
-## Exam Details
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is designed for Electrical Contractors, Master Electricians, and Unlimited Electricians. It is a standardized professional electrical trade examination accepted by participating licensing agencies, including the North Carolina State Board of Examiners of Electrical Contractors.
-
-- **Examination:** NASCLA Accredited Trade Examination for Electrical Contractors
-- **Classification:** Electrical Contractors / Master Electricians / Unlimited Electricians
-- **Scored Questions:** 100
-- **Additional Experimental Questions:** 10 non-scored questions may be included
-- **Minimum Passing Score:** 70
-- **Time Allowed:** 270 minutes
-- **Exam Type:** Open book
-- **Testing Provider:** PSI
-
-The current examination content outline covers a broad range of electrical contractor knowledge. The subjects include electrical theory, personal and jobsite safety, project design, estimating and management, grounding and bonding, special systems and special equipment installations, tools and test equipment, circuit protection and installation, wiring methods and practices, equipment for general use, and energy efficiency or management.
-
-Wiring methods, circuit protection, grounding and bonding, and equipment represent major parts of the examination. Candidates should be prepared to work through NEC requirements involving branch circuits, feeders, services, conductor sizing, raceways, cables, overcurrent protection, grounding electrodes, equipment grounding conductors, bonding, motors, transformers, and other electrical equipment.
-
-Electrical theory also requires active preparation. Questions may require a candidate to recognize electrical relationships, perform calculations, interpret circuit conditions, or connect theoretical principles with Code requirements. Safety subjects can involve both construction jobsite requirements and electrical workplace safety standards.
-
-Because the examination covers a broad collection of subjects, candidates benefit from studying with the actual references instead of relying exclusively on notes or summaries. The books provide the detailed provisions, formulas, tables, standards, and terminology needed to build examination familiarity.
-
-## Open Book Test
-
-The NASCLA Accredited Trade Examination for Electrical Contractors is an open-book examination. Candidates may use approved reference materials during testing according to current NASCLA and PSI examination-center rules.
-
-An open-book examination still demands significant preparation. The reference collection contains thousands of pages of technical information, and candidates have a fixed amount of testing time. Searching through unfamiliar books can consume valuable minutes, especially on questions involving several related Code provisions or calculations.
-
-National Electrical Code navigation should be practiced repeatedly. Candidates should become comfortable with the NEC index, Article 100 definitions, chapter organization, tables, exceptions, notes, and cross-references. Frequently encountered topics can include services, feeders, branch circuits, conductor ampacity, overcurrent protection, grounding and bonding, raceways, cables, boxes, motors, transformers, and equipment.
-
-Supporting references deserve the same attention. OSHA Part 1926 addresses construction safety. NFPA 70E focuses on electrical workplace safety. Electrical theory references support calculations and fundamental concepts. Project-management references address planning, coordination, estimating, risk, and professional project responsibilities. Energy-efficiency standards add another specialized area of study.
-
-Reference preparation should follow current testing rules. Candidates should make sure any highlighting, underlining, indexing, or tabbing complies with the requirements in effect for their scheduled examination. Study sessions should use the books in a configuration similar to what will be permitted at the testing center.
-
-## Licensing Steps
-
-1. **Determine the North Carolina electrical contracting classification you want.** North Carolina offers Limited, Intermediate, Unlimited, and several Special Restricted electrical contracting classifications.
-2. **Review the qualification requirements.** Applicants must satisfy the experience and application requirements established by the North Carolina State Board of Examiners of Electrical Contractors for the classification being pursued.
-3. **Take the NASCLA Electrical Contractor/Master Electrician examination.** North Carolina accepts this NASCLA examination for applicants seeking eligible electrical contracting classifications.
-4. **Prepare with the examination references.** Study electrical theory, Code requirements, safety, wiring methods, equipment, grounding and bonding, circuit protection, project management, and supporting technical subjects.
-5. **Pass the NASCLA examination.** After passing, the examination result is maintained through the NASCLA National Examination Database.
-6. **Send the NASCLA transcript to the North Carolina Board.** North Carolina requires NASCLA-qualified applicants to have their NASCLA examination transcript electronically transmitted to the North Carolina State Board of Examiners of Electrical Contractors.
-7. **Select the eligible North Carolina license classification.** A candidate who has passed the NASCLA Electrical Contractor/Master Electrician examination may apply for eligible North Carolina classifications including Limited, Intermediate, Unlimited, and applicable Special Restricted classifications.
-8. **Complete the North Carolina license application.** Submit the applicable application, qualification information, business information, and other required documentation to the Board.
-9. **Satisfy activation requirements.** The business must meet North Carolina's requirements for listed qualified individuals and any financial or bonding ability requirements applicable to the license classification.
-
-## State Requirements
-
-Electrical contracting in North Carolina is regulated by the North Carolina State Board of Examiners of Electrical Contractors. The Board issues Limited, Intermediate, Unlimited, and Special Restricted electrical contracting licenses and establishes the experience and qualification standards associated with each classification.
-
-North Carolina accepts the NASCLA Electrical Contractor/Master Electrician examination for multiple license classifications. Applicants who have passed this NASCLA examination may apply for Special Restricted, Limited, Intermediate, or Unlimited electrical contracting licensure, provided they meet the requirements associated with the desired classification.
-
-North Carolina requires at least 3,000 hours of qualifying experience for the Limited classification. At least 2,000 of those hours must consist of primary experience. Primary experience generally involves direct electrical installation work governed by the National Electrical Code.
-
-The Intermediate classification requires at least 5,750 hours of qualifying experience, including at least 5,000 hours of primary experience. The Intermediate license allows the licensee to engage in electrical contracting projects within the project-value limitations established for that classification.
-
-The Unlimited classification requires at least 9,000 hours of qualifying experience, including at least 8,000 hours of primary experience. Unlimited applicants must also provide statements from two persons knowledgeable about the applicant's electrical experience that address the applicant's ability to supervise and direct electrical wiring or installation work performed by an electrical contracting business.
-
-The Unlimited classification allows a licensed electrical contracting business to undertake electrical contracting projects without a project-value limitation. The Limited and Intermediate classifications operate under the project limits established by North Carolina law and Board rules.
-
-North Carolina requires an electrical contracting licensee to have at least one listed qualified individual who is regularly employed and has responsibility and authority to supervise and direct the electrical contracting work performed under the license. Businesses with separate places of business must comply with the Board's requirements for qualified individuals.
-
-Intermediate and Unlimited license applicants must also satisfy North Carolina's bonding ability or financial qualification requirements. These requirements are part of license activation and are separate from passing the NASCLA trade examination.
-
-A passing NASCLA examination result is not itself a North Carolina electrical contracting license. The NASCLA examination can satisfy the accepted trade-examination component, but applicants must still send the required transcript and complete the North Carolina licensing process.
-
 ## Reference Books
 
 This North Carolina NASCLA Master Electrical Contractor Exam Book Package includes the following reference materials for examination preparation:
@@ -124,32 +59,6 @@ An electrical workplace-safety standard addressing practices intended to reduce 
 A compact electrical field reference containing commonly used formulas, calculations, conversions, tables, and technical information useful for electrical problem solving.
 - **Understanding Electrical Theory for NEC Applications**
 A study reference connecting electrical theory, calculations, and fundamental electrical principles with practical National Electrical Code applications.
-
-## Test Information and Study Materials
-
-A strong preparation plan uses the books actively rather than saving them for examination day. Begin by learning which reference is most useful for each major subject. This can help reduce time spent searching in the wrong book when working through practice questions.
-
-Spend significant time with the 2023 National Electrical Code. Practice finding requirements involving services, feeders, branch circuits, conductor sizing, overcurrent protection, grounding and bonding, raceways, cables, boxes, motors, transformers, and electrical equipment. Pay attention to definitions, exceptions, tables, and cross-referenced provisions.
-
-Electrical theory should be practiced through calculations. Use the theory references to reinforce circuit relationships and calculation methods. A consistent process can include identifying the information given, determining what must be solved, selecting the appropriate formula, maintaining correct units, completing the calculation, and then checking for applicable Code requirements.
-
-Safety preparation should involve both OSHA and NFPA 70E. Learn the function and organization of each reference so you can determine which source is appropriate when a question addresses jobsite safety, electrical hazards, or workplace electrical practices.
-
-Project design, estimating, and management also deserve focused preparation. Electrical contractors work within larger construction projects involving planning, communication, scheduling, coordination, risk management, documentation, and business responsibilities. These areas extend examination preparation beyond installation skills alone.
-
-Timed reference-navigation exercises can help bring the material together. Choose practice questions from different subjects, identify the appropriate reference, locate the controlling information, and measure the time required. Repeated practice can reveal which books or topics need additional study.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep helps electrical professionals organize their preparation around the references and technical subjects associated with the North Carolina NASCLA Master Electrical Contractor examination pathway.
-
-Having the reference books is an important first step, but candidates also need a structured method for using them. Trade-focused study can reinforce the relationship between electrical theory and Code requirements, while practice-oriented preparation can develop the navigation skills needed for an open-book examination.
-
-Reference familiarity can help candidates recognize where to search for information. Learning how the NEC is organized, where safety requirements are located, and which references address project-management or theory topics can reduce unnecessary searching during the examination.
-
-Practice also helps identify weak areas. A candidate may be comfortable with wiring methods but need additional work with grounding and bonding. Another candidate may understand Code requirements but need stronger calculation skills. A structured study approach makes it easier to recognize these differences and devote additional attention where needed.
-
-Pass Your NASCLA Exam Prep supports candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and a confidence-building study structure. The objective is to help candidates approach exam preparation with stronger familiarity and better organization without guaranteeing examination results or licensing approval.
 
 ## Frequently asked questions
 

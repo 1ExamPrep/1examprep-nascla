@@ -82,118 +82,6 @@ The Mississippi contractor licensing process requires knowledge of business regu
 
 The combination of highlighting, tabs, and flash cards encourages active learning and helps candidates establish a consistent preparation routine.
 
-## Exam Details
-
-The Mississippi State Board of Contractors oversees licensing requirements for covered residential, commercial, and specialty construction activities. PSI Services administers the required examinations for eligible applicants.
-
-The Mississippi Law and Business Management examination evaluates knowledge of contractor business operations, legal responsibilities, and administrative management.
-
-- **Examination Name:** Mississippi Law and Business Management
-- **Licensing Authority:** Mississippi State Board of Contractors
-- **Testing Provider:** PSI Services
-- **Examination Format:** Computer-based testing
-- **Number of Questions:** 50
-- **Time Allowed:** 120 minutes
-- **Examination Type:** Open book
-- **Approved Reference:** NASCLA Contractors Guide to Business, Law and Project Management, Mississippi, 6th Edition
-
-**Mississippi Law and Business Management Examination Subjects:**
-
-- Contractor licensing requirements
-- Business organization and management
-- Estimating and bidding
-- Construction contracts
-- Project management and scheduling
-- Financial management and tax laws
-- Labor laws and employee responsibilities
-- Insurance and risk management
-- Environmental and workplace safety
-- Lien laws
-
-These subjects reflect the business and administrative knowledge necessary for understanding professional construction operations. Candidates should develop familiarity with the terminology, responsibilities, and management concepts covered in the NASCLA guide.
-
-Depending on the requested contractor classification, applicants may also need to complete a separate trade examination. The NASCLA publication focuses on business and law preparation rather than replacing technical trade references.
-
-## Open Book Test
-
-The Mississippi Law and Business Management examination is an **open-book test**. Candidates may use approved reference materials according to PSI examination requirements.
-
-The NASCLA Contractors Guide to Business, Law and Project Management, Mississippi, 6th Edition, is a designated reference for the business and law examination.
-
-Open-book testing requires candidates to understand the material and navigate the reference efficiently. The ability to recognize a question's subject and locate relevant information is an important part of examination preparation.
-
-The highlighted and tabbed edition helps readers identify important passages and navigate between chapters during study sessions.
-
-**Important Examination Reference Rules:**
-
-- Only approved reference materials may be used during the examination.
-- Reference books and indexing tabs must comply with PSI testing requirements.
-- Unauthorized loose papers and supplemental study materials are not permitted.
-- Removable notes and temporary indexing markers are not acceptable substitutes for permitted permanent tabs.
-- Tabs must remain securely attached to the reference pages.
-- The testing facility proctor determines whether reference materials and tabs comply with examination rules.
-
-**Important Tab Acceptance Notice**
-
-The testing facility proctor is the deciding factor on whether or not tabs will be accepted and allowed into the exam. If the tabs do not adhere properly, they will not be accepted.
-
-**Flash Cards:** The included flash cards are supplemental study materials intended for use before examination day. They are not approved examination-room reference materials.
-
-Using the highlighted and tabbed publication consistently during preparation helps candidates build reference familiarity while reinforcing their understanding of business and law concepts.
-
-## Licensing Steps
-
-Obtaining a Mississippi contractor license involves completing the applicable application, examination, and approval requirements established by the Mississippi State Board of Contractors.
-
-**Step 1: Determine Your Contractor Classification**
-
-Identify the appropriate residential, commercial, or specialty classification for the construction work you intend to perform. Different classifications may involve different technical examination requirements.
-
-**Step 2: Review Licensing Qualifications**
-
-Review the Board's requirements for your selected classification, including qualifying-party information, business documentation, financial responsibilities, and insurance requirements.
-
-**Step 3: Complete the Contractor License Application**
-
-Prepare the appropriate licensing application and gather the supporting documentation required by the Mississippi State Board of Contractors.
-
-**Step 4: Obtain Examination Authorization**
-
-Submit the completed application for review. After determining examination eligibility, the Board provides the necessary authorization information to PSI.
-
-**Step 5: Prepare for the Required Examinations**
-
-Study the highlighted and tabbed Mississippi NASCLA 6th Edition for the Law and Business Management examination. Use the flash cards for additional concept review and prepare separately for any required technical trade examination.
-
-**Step 6: Complete Your Examinations**
-
-Schedule and attend the PSI examinations. Bring the required identification and permitted reference materials, and follow testing center procedures.
-
-**Step 7: Complete the Licensing Process**
-
-After satisfying examination requirements, complete any remaining documentation and Board review procedures before the applicable contractor license is issued.
-
-## State Requirements
-
-The Mississippi State Board of Contractors regulates covered residential and commercial construction activities throughout Mississippi.
-
-Contractor licensing requirements depend on the construction work performed, requested license classification, and applicant's business structure.
-
-**Important Mississippi Contractor Licensing Requirements:**
-
-- **License Classification:** Applicants must select the appropriate contractor classification.
-- **Licensing Application:** Complete and submit the applicable application with supporting documentation.
-- **Qualifying Party:** Identify the individual responsible for satisfying applicable examination and qualification requirements.
-- **Business and Law Examination:** Complete the Mississippi Law and Business Management examination.
-- **Trade Examination:** Additional technical examinations may apply depending on the classification.
-- **Financial Documentation:** Provide the financial information required for the applicable licensing category.
-- **Insurance:** Maintain the coverage required under Mississippi contractor licensing rules.
-- **Business Compliance:** Satisfy applicable registration, regulatory, and professional obligations.
-
-Professional contractors must also understand contracts, estimating, project scheduling, financial administration, employee responsibilities, and construction safety.
-
-The NASCLA guide addresses these subjects and provides valuable business management information for individuals preparing to operate construction businesses.
-
 ## Reference Books
 
 - **NASCLA Contractors Guide to Business, Law and Project Management, Mississippi, 6th EditionIncluded Book:** The professionally highlighted and tabbed NASCLA publication supplied in this bundle. It covers business planning, licensing, insurance, estimating, contracts, project scheduling, project management, workplace safety, environmental responsibilities, financial administration, taxation fundamentals, and lien laws. ISBN: 978-1-948558-33-4.
@@ -201,34 +89,6 @@ The NASCLA guide addresses these subjects and provides valuable business managem
 **Included Study Materials:** The highlighted and tabbed Mississippi NASCLA 6th Edition reference book and supplemental flash cards.
 
 Additional trade examination reference books and online course access are not included in the stated bundle.
-
-## Test Information and Study Materials
-
-The Mississippi NASCLA Contractors Guide to Business, Law and Project Management, 6th Edition, is organized into three major parts addressing business planning, construction operations, and business administration.
-
-**Part 1: Business Planning and Startup**
-
-The first section introduces essential subjects involved in establishing and organizing a construction business.
-
-Topics include creating a business plan, selecting a business structure, understanding licensing and insurance responsibilities, and developing basic management and marketing skills.
-
-These subjects help candidates understand important decisions associated with operating a professional contracting business.
-
-**Part 2: Construction Business Operations**
-
-The second section focuses on construction business operations and management responsibilities.
-
-Topics include estimating, contract management, scheduling, project management, safety, environmental responsibilities, and professional relationships with employees, subcontractors, and customers.
-
-Understanding these subjects helps contractors develop familiarity with project organization and professional construction management practices.
-
-**Part 3: Business Administration**
-
-The third section covers financial management, taxation fundamentals, and lien laws.
-
-These subjects help readers understand important administrative obligations associated with operating a construction business.
-
-The guide's three-part structure supports organized examination preparation by dividing complex business and law subjects into manageable study areas.
 
 ## How to Study with the Included Flash Cards
 
@@ -280,20 +140,6 @@ Review flash cards, identify unfamiliar concepts, and locate the corresponding i
 Develop an efficient approach to identifying subjects and locating relevant material.
 
 Combining these techniques encourages consistent studying and helps candidates build familiarity with the examination reference.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-At **Pass Your NASCLA Exam Prep**, we understand that contractor licensing preparation requires more than hands-on construction experience. Candidates must also develop familiarity with business regulations, contracts, estimating, financial administration, workplace safety, and professional management responsibilities.
-
-The Mississippi NASCLA Highlighted & Tabbed Guide + Flash Cards Bundle supports these preparation goals by combining an approved reference publication with complementary study resources.
-
-Professionally highlighted information helps direct attention toward important subjects, chapter tabs support efficient navigation, and flash cards encourage repeated concept review.
-
-Pass Your NASCLA Exam Prep promotes a structured approach built around organized study guidance, trade-focused learning, practice-oriented preparation, and effective reference-navigation techniques.
-
-For experienced construction professionals, business and law examination subjects may differ from the technical knowledge used during everyday fieldwork. Dedicated study helps bridge the gap between practical construction experience and administrative responsibilities.
-
-Our goal is to help candidates develop productive study habits, strengthen subject familiarity, and approach their licensing examinations with greater confidence.
 
 ## Frequently asked questions
 

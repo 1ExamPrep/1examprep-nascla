@@ -49,81 +49,6 @@ Together, these books support preparation across residential services, feeders, 
 
 The references cover electrical code navigation, construction safety, workplace electrical safety, electrical formulas and theory, contractor operations, residential building requirements, fire alarm and signaling systems, and product safety communication. Using the references together gives candidates a broad study library for residential electrical contractor preparation.
 
-## Exam Details
-
-The NASCLA Accredited Electrical Examination Program includes examinations for Electrical Contractors or Master Electricians, Journeyman Electricians, and **Residential Electrical Contractors**. The Residential Electrical Contractor examination is designed around technical and professional knowledge associated with residential electrical work.
-
-Florida's Electrical Contractors' Licensing Board recognizes the NASCLA Residential Electrical Exam as substantially similar to Florida's Residential Specialty technical examination for endorsement. The Florida endorsement determination dates to May 2020.
-
-Florida's recognition of the NASCLA examination applies to endorsement rather than providing an automatic Florida license. Applicants must complete the endorsement process and satisfy the remaining Florida requirements before certification is issued.
-
-Residential electrical preparation should address subjects such as:
-
-- Electrical theory and practical calculations
-- Residential plans and specifications
-- Project design and management
-- Personal and jobsite safety
-- General electrical code requirements
-- Grounding and bonding
-- Wiring and protection
-- Residential wiring methods and materials
-- Services, feeders, and branch circuits
-- Equipment for general use
-- Special systems and equipment
-- Electrical testing and troubleshooting
-- Fire alarm and signaling systems
-- Product safety signs and labels
-- Residential construction requirements
-- Business, law, and project management
-
-Candidates should develop strong familiarity with residential National Electrical Code requirements. Preparation can include service and feeder calculations, required branch circuits, dwelling-unit receptacle and lighting provisions, conductor sizing, overcurrent protection, grounding and bonding, wiring methods, raceways, cables, boxes, appliances, motors, and equipment.
-
-The NASCLA Residential Electrical Contractor examination also requires candidates to think beyond simple code lookup. Electrical theory, calculations, safety, project management, troubleshooting, and practical interpretation of installation requirements are important parts of residential contractor preparation.
-
-## Open Book Test
-
-The NASCLA Residential Electrical Contractor examination is an **open book test**. NASCLA identifies its accredited Residential Electrical Contractor examination as an open-book electrical trade examination using authorized references under the applicable testing rules.
-
-Because the examination is open book, effective reference navigation should be part of regular preparation. Candidates should know how to identify the subject of a question, determine which reference is most appropriate, find the relevant code provision, table, formula, definition, or technical requirement, and apply that information correctly.
-
-The **National Electrical Code, NEC, 2023** should receive substantial study time. Practice using the NEC index, Article 100 definitions, individual articles, tables, exceptions, and cross-references. Learn the overall organization of the Code so that questions involving services, feeders, branch circuits, grounding and bonding, equipment, wiring methods, and special installations can be approached efficiently.
-
-The other books in the package serve different purposes. OSHA 29 CFR Part 1926 supports construction-safety preparation, NFPA 70E addresses electrical workplace safety, NFPA 72 supports fire alarm and signaling-system study, and the International Residential Code provides residential construction context.
-
-Ugly's Electrical References and Understanding Electrical Theory for NEC Applications support theory and calculation work. ANSI Z535.4-2023 addresses product safety signs and labels, while the NASCLA Contractors Guide supports contractor business, law, and project-management study.
-
-A strong open-book preparation routine is to answer practice-oriented questions with the references nearby. Determine the subject first, choose the appropriate reference, locate the supporting information, and then complete the problem. Repeating this method builds technical knowledge and reference familiarity at the same time.
-
-## Licensing Steps
-
-Passing the NASCLA Residential Electrical Contractor examination does not automatically issue a Florida Residential Electrical Specialty Contractor certification. Florida uses the NASCLA examination as part of an endorsement pathway.
-
-1. **Confirm the Florida endorsement pathway applies.** Florida recognizes the NASCLA Residential Electrical Exam as substantially similar to the Florida Residential Specialty technical examination.
-2. **Hold an appropriate out-of-state license.** Endorsement based on the NASCLA examination requires an applicant to hold a license from another jurisdiction that is similar in scope to the Florida classification being requested.
-3. **Review Florida experience qualifications.** Applicants must satisfy the experience or education requirements applicable to Florida electrical contractor certification.
-4. **Prepare for the NASCLA Residential Electrical Contractor examination.** Study the NEC, electrical theory, calculations, safety, residential construction, fire alarm systems, business and project management, and the other reference topics associated with the examination.
-5. **Take and pass the NASCLA examination.** Follow the current examination procedures and authorized-reference rules.
-6. **Complete the Florida Business examination requirement.** Florida's current endorsement determination recognizes the NASCLA Residential Electrical Exam as the Residential Specialty technical examination, while applicants must still complete the Florida Business examination for licensure.
-7. **Submit the Florida endorsement application.** Provide the examination, license, experience, financial, and other supporting documentation required by the Electrical Contractors' Licensing Board.
-8. **Complete remaining licensing requirements.** Florida reviews the applicant's qualifications before issuing certification.
-9. **Obtain certification before contracting statewide.** A Florida certified specialty electrical contractor license authorizes work statewide within its approved scope.
-
-## State Requirements
-
-The **Florida Electrical Contractors' Licensing Board** regulates electrical contractors and certified specialty electrical contractors. Certified licenses are statewide, allowing a properly licensed contractor to work within the authorized classification throughout Florida.
-
-The Florida Residential Electrical Contractor specialty scope includes installation, repair, alteration, addition to, replacement of, or design of electrical wiring, fixtures, appliances, apparatus, raceways, conduit, and related electrical components in **one-, two-, three-, or four-family residences not exceeding two stories in height**, including accessory-use structures associated with those residences.
-
-The electrical service within the Residential Electrical Contractor specialty scope is limited to a **single-phase, 400-ampere single service**.
-
-Florida recognizes the NASCLA Residential Electrical Exam as substantially similar to the Residential Specialty technical examination for endorsement. Applicants using this substantially similar examination pathway must also hold an out-of-state license associated with a comparable scope and satisfy Florida's certification requirements.
-
-Florida law provides several possible experience and education pathways for electrical contractor certification. These include at least three years of qualifying management experience in the trade within the preceding six years, with permitted educational equivalency; four years of qualifying supervisory or contractor experience within the preceding eight years; or six years of qualifying comprehensive training, technical education, or supervisory experience within the preceding 12 years. Additional qualifying pathways exist for certain professional engineers and combinations of eligible experience and education.
-
-Applicants for Florida certification must also satisfy applicable character, financial responsibility, credit, insurance, business, and application requirements. The Electrical Contractors' Licensing Board reviews the application and supporting documentation before certification is issued.
-
-Florida's NASCLA endorsement pathway should not be confused with automatic reciprocity. The Electrical Contractors' Licensing Board does not treat NASCLA examination passage alone as automatic authorization to perform electrical contracting work in Florida.
-
 ## Reference Books
 
 - **National Electrical Code, NEC, 2023**
@@ -144,34 +69,6 @@ A study resource focused on electrical theory and the practical relationship bet
 A standard addressing product safety signs and labels used to communicate hazards, warnings, cautions, and other important safety information.
 - **International Residential Code (IRC), 2024**
 A residential construction code reference supporting understanding of dwelling construction and the building conditions in which residential electrical systems and equipment are installed.
-
-## Test Information and Study Materials
-
-A productive Florida NASCLA Residential Electrician study plan should combine code navigation, electrical theory, calculations, safety, residential construction, and contractor business knowledge. The books in this package provide references for each of those areas.
-
-Start with the **2023 NEC**. Study dwelling-unit services, feeders, branch circuits, load calculations, conductor sizing, overcurrent protection, grounding and bonding, receptacles, lighting outlets, wiring methods, cables, raceways, boxes, appliances, motors, and electrical equipment.
-
-Electrical theory should be reviewed alongside code study. Practice voltage, current, resistance, power, Ohm's law, series and parallel circuits, alternating-current principles, transformers, motors, electrical loads, and commonly used calculations. Ugly's Electrical References and Understanding Electrical Theory for NEC Applications provide additional support for this area.
-
-Use OSHA 29 CFR Part 1926 for construction-jobsite safety and NFPA 70E for electrical workplace safety. NFPA 72 supports fire alarm and signaling-system preparation, while ANSI Z535.4-2023 adds product safety sign and labeling concepts.
-
-The International Residential Code provides broader residential construction context. Understanding how residential structures are built helps candidates recognize how electrical requirements interact with building conditions, spaces, components, and installations.
-
-The NASCLA Contractors Guide to Business, Law and Project Management supports the professional side of contracting. Study project management, contracts, estimating, financial topics, employment responsibilities, business organization, and safety management.
-
-For open-book preparation, avoid relying solely on memorization. Practice identifying the technical subject first, locating it in the appropriate reference, and applying the information to the question. This creates a repeatable method that can be used across code, theory, safety, residential construction, and business topics.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports residential electrical candidates through organized study guidance, trade-focused review, practice-oriented preparation, reference navigation, and confidence-building study structure. This Florida NASCLA Residential Electrician Exam Book Package provides the reference foundation for candidates who want to prepare systematically for the NASCLA Residential Electrical Contractor examination.
-
-Using the complete package makes it easier to connect related topics. A residential service problem may require electrical theory, load calculations, conductor sizing, grounding and bonding, overcurrent protection, NEC navigation, and knowledge of residential installation conditions. Studying with the references together supports that integrated approach.
-
-Practice-oriented study can also help candidates identify weaker areas. Services, feeders, grounding and bonding, branch circuits, wiring methods, safety, electrical calculations, fire alarm systems, residential construction, or contractor business topics can receive additional review when needed.
-
-Reference navigation is a major part of open-book preparation. Regularly working with the NEC, OSHA material, NFPA standards, IRC, contractor guide, and theory references helps candidates develop a consistent process for locating and applying technical information.
-
-Pass Your NASCLA Exam Prep's study structure is designed to help candidates strengthen residential electrical knowledge, organize their reference materials, and develop practical preparation habits for the NASCLA Residential Electrical Contractor examination.
 
 ## Does Florida accept the NASCLA Residential Electrical Contractor examination?
 

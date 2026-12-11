@@ -45,62 +45,6 @@ A realistic prep method built around the references allowed into the exam so you
 - **Contractor-minded coverage**
 Electrical theory, safety, and project management concepts presented through the lens of contractor responsibilities and field application.
 
-## Exam Details
-
-- **Exam:** NASCLA-Accredited Trade Examination for Electrical Contractor (Master/Unlimited)
-- **Number of questions:** 100
-- **Passing score:** 75 correct answers required to pass
-- **Time allowed:** 270 minutes
-- **Pretest items:** The exam includes additional non-scored pretest questions, and the time to answer them is included in the overall time allowance.
-- **Exam fee (testing):** $125
-- **Calculator:** A silent, nonprinting, nonprogrammable calculator is permitted in the examination center.
-- **On-site materials:** A physical diagram/blueprint packet is handed out at the testing center.
-
-## Open Book Test
-
-This examination is **OPEN BOOK**. Success depends on knowing how to work your references under time pressure. That means practicing:
-
-- **NEC navigation** (Articles, Parts, Sections, Tables, and Exceptions)
-- **OSHA lookups** (finding the right standard and matching it to the scenario)
-- **Safety interpretation** (NFPA 70E concepts and how they apply to contractor responsibility)
-- **Project and business decisions** (contracts, scheduling, documentation, and management fundamentals)
-
-Open-book exams reward speed with accuracy. The goal is not to memorize the entire NEC—it’s to learn where the answer lives and how to confirm it quickly and confidently.
-
-## Licensing Steps
-
-Missouri’s statewide electrical contractor licensing process involves both the state application process and the NASCLA examination program. While every applicant’s background is different, a typical pathway looks like this:
-
-1. **Request the Missouri statewide electrical contractor application materials**
-Start by obtaining the application and instructions from the Missouri Office of Statewide Electrical Contractors (OSEC).
-2. **Complete and submit your application to the state**
-The state reviews your submission to determine eligibility for a license and/or approval to test.
-3. **Receive approval to schedule the NASCLA exam**
-Once approved by OSEC, you’ll receive scheduling instructions for the examination through the state’s contracted testing provider.
-4. **Pay for and schedule your exam appointment**
-Schedule at an authorized computer-based testing center and plan your test-day logistics early.
-5. **Take and pass the NASCLA Master/Unlimited Electrical Contractor exam**
-Use your allowed references effectively and manage time across the full exam.
-6. **Submit any remaining items to finalize licensure**
-This commonly includes proof of insurance, bonding requirements where applicable, and documentation supporting your experience/education path.
-
-## State Requirements
-
-Missouri issues a statewide electrical contractor license through the Office of Statewide Electrical Contractors (OSEC). Key requirements include proof of insurance, examination, and experience/education qualifications. Highlights of commonly required elements include:
-
-- **Liability insurance:** Proof of liability insurance of at least **$500,000** (submitted as a Certificate of Insurance issued by an insurance company authorized to do business in Missouri).
-- **Bonding:** Proof that **bonds required by any political subdivision** have been posted (requirements can vary depending on where you work).
-- **Examination:** A passing score on a **division-approved examination** (the NASCLA Master/Unlimited Electrical Contractor exam is part of the NASCLA examination program administered for Missouri through the contracted testing provider).
-- **Experience/education:** Missouri recognizes multiple pathways. Examples include:
-
-  - **12,000** verifiable practical hours installing equipment and associated wiring; or
-  - **10,000** verifiable practical hours plus evidence of a U.S. Department of Labor-approved electrical apprenticeship journeyman certificate; or
-  - **8,000** verifiable practical hours plus an associate’s degree from a state-accredited program; or
-  - **4,000** verifiable practical hours supervising installation work plus a qualified four-year electrical engineering degree; or
-  - A qualifying, verified local license path as recognized by the state’s rules.
-
-Because Missouri is a “home-rule” state in many trades, local cities and counties may also have their own licensing or registration requirements. The statewide electrical contractor license is an important credential, and many contractors also maintain local credentials where required to operate.
-
 ## Reference Books
 
 The exam is built around specific references. Your prep is strongest when your study routine matches your test-day workflow: identify the likely reference, locate the correct section, and confirm the answer directly from the book. The following references are central to the Missouri NASCLA Master/Unlimited Electrical Contractor exam preparation:
@@ -148,54 +92,6 @@ Electrical calculations and quick-reference tables.
 Electrical theory reference tied to NEC applications.
 
 **Also provided at the test center:** A physical diagram/blueprint packet is handed out onsite for exam use.
-
-## Test Information and Study Materials
-
-The Electrical Contractor (Master/Unlimited) exam content outline covers a wide range of contractor-level responsibilities and technical knowledge areas. Your study plan should reflect how questions are distributed across major topics. The outline includes:
-
-- **Project Design & Management**
-Interpreting project needs, planning work, managing documentation, and applying project management fundamentals in a contractor setting.
-- **Safety**
-Workplace and jobsite safety expectations, safe work practices, and hazard awareness tied to industry standards and OSHA/NFPA concepts.
-- **Electrical Theory and Principles**
-Fundamentals that support calculations, system behavior, and correct code application.
-- **General Code Requirements**
-NEC structure, general requirements, definitions, and the rules that apply broadly across installations.
-- **Wiring and Protection**
-Overcurrent protection, conductor selection, and protective strategies aligned with NEC requirements.
-- **Wiring Methods & Materials**
-Raceways, cables, boxes, fittings, supports, and installation methods.
-- **General Equipment Use**
-Equipment requirements, installation rules, and general-use electrical equipment considerations.
-- **Special Occupancies, Special Equipment, and Special Conditions**
-Targeted NEC areas where special rules apply and details matter.
-- **Communication Systems**
-Limited but important coverage—knowing where to find communication-related code requirements.
-
-To study efficiently, practice “reference-first” habits:
-
-- **Start with the NEC index and chapter structure** so you can narrow the search quickly.
-- **Use tables, exceptions, and notes carefully**—many questions are designed to test whether you noticed them.
-- **Practice calculation pathways** with Ugly’s Electrical References for speed, then confirm code allowances in the NEC when needed.
-- **Pair OSHA concepts with real scenarios** so CFR lookups feel natural instead of overwhelming.
-- **Use NFPA 70E to reinforce safety reasoning** that may show up in decision-based questions.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Passing an open-book electrical contractor exam takes more than familiarity—it takes a repeatable method. Pass Your NASCLA Exam Prep supports your goal by helping you study with intention and structure, so your prep time translates into test-day performance.
-
-- **Organized study guidance**
-Instead of bouncing between topics, you follow a structured approach that keeps you moving forward while reinforcing what matters most for the NASCLA contractor-level exam.
-- **Trade-focused review**
-You’ll spend your time on contractor-relevant decision points: code compliance, safety responsibilities, and project execution fundamentals.
-- **Practice-oriented preparation**
-Your prep emphasizes application—finding answers in the allowed references, interpreting what you find, and selecting the best response under time pressure.
-- **Reference navigation confidence**
-Open-book success depends on speed and accuracy. You build familiarity with where key rules live across the NEC, OSHA standards, NFPA 70E, and management references.
-- **Confidence-building study structure**
-When your study plan is consistent, your confidence grows naturally. You’ll walk into the exam knowing you have a process to rely on for every question type.
-
-Ready to start? Visit [1examprep.com](https://1examprep.com) to continue your exam prep journey.
 
 ## Frequently asked questions
 

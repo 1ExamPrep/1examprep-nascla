@@ -33,51 +33,6 @@ On a timed, open-book electrical contractor exam, many candidates already unders
 
 **Book-only package:** This product is **just the books** listed below (no course access and no add-on services unless stated elsewhere). It’s ideal for candidates who already have a study plan and want the correct, exam-approved references in hand.
 
-## Exam Details
-
-- **State program:** Missouri Division of Professional Registration – Office of Statewide Electrical Contractors (OSEC)
-- **Exam administrator:** PSI Services LLC
-- **Exam:** NASCLA-Accredited Trade Examination for Electrical Contractor (Master/Unlimited)
-- **Exam fee (paid to PSI):** $125
-- **Number of questions:** 100
-- **Time limit:** 270 minutes
-- **Passing requirement:** 75 correct answers
-- **Calculator:** Silent, nonprinting, non-programmable calculator permitted
-- **Testing center materials:** A physical diagram/blueprint packet is handed out onsite at the testing center
-
-These details are published in PSI’s Missouri OSEC Candidate Information Bulletin for the NASCLA examination program.
-
-## Open Book Test
-
-This examination is verified as an **OPEN BOOK** test. PSI states that the reference materials listed for this exam are allowed in the examination center, and that code questions are based only on the listed code-book editions.
-
-Open-book exams reward candidates who can do three things consistently:
-
-- **Recognize the topic quickly** (what reference controls the question).
-- **Navigate efficiently** (index/table of contents → section → exception/table/note).
-- **Verify details** (exceptions, table notes, conditions, and definitions before committing to an answer).
-
-## Licensing Steps
-
-1. **Request an application:** Request an application and instructions from the Missouri Office of Statewide Electrical Contractors (OSEC).
-2. **Submit your application to OSEC:** Complete the application and return it to OSEC. Missouri determines your eligibility for a license.
-3. **Receive approval to test:** Once approved, you will receive a notification with instructions on how to pay and schedule the examination. PSI is also notified of your approval.
-4. **Pay and schedule with PSI:** After approval, pay the PSI exam fee and schedule your computer-based exam appointment.
-5. **Take the exam:** Sit for the NASCLA Electrical Contractor (Master/Unlimited) examination at a PSI testing center using the approved open-book references.
-
-These steps and the two-year eligibility window after approval are outlined in PSI’s Missouri OSEC bulletin.
-
-## State Requirements
-
-- **Licensing authority:** Missouri Division of Professional Registration – Office of Statewide Electrical Contractors (OSEC)
-- **Mailing address:** 3605 Missouri Boulevard, P.O. Box 1335, Jefferson City, MO 65102-1335
-- **Phone:** 573-522-3280
-- **Fax:** 573-751-6301
-- **Email:** OSEC@pr.mo.gov
-- **Testing eligibility window:** After OSEC approval, eligibility is valid for 2 years, and candidates may test unlimited times during that period if needed.
-
-OSEC contact information and the eligibility window are listed in PSI’s Missouri bulletin.
-
 ## Reference Books
 
 The following references are included in this **Missouri NASCLA Master/Unlimited Electrical Contractor Exam Book Package**. PSI identifies these references as allowed in the examination center for the NASCLA Electrical Contractor (Master/Unlimited) exam program in Missouri.
@@ -102,24 +57,6 @@ Quick-reference formulas, tables, and calculation support used to verify common 
 Helps connect theory to NEC-style application, supporting calculation questions and code-interpretation reasoning.
 
 All reference titles and listed editions above are drawn from PSI’s Missouri NASCLA bulletin reference list for the Electrical Contractor (Master/Unlimited) exam.
-
-## Test Information and Study Materials
-
-PSI’s bulletin includes an exam content outline for the NASCLA Electrical Contractor (Master/Unlimited) examination in Missouri. Major content areas include project design/management, safety, electrical theory and principles, general code requirements, wiring and protection, wiring methods/materials, general equipment use, special occupancies/special equipment/special conditions, and communication systems.
-
-**How to study effectively with a book-only package:**
-
-- **Practice “topic-first”:** Before opening a book, label the topic (NEC requirement, OSHA safety, NFPA 70E safety, project management). This prevents random searching.
-- **Train NEC navigation daily:** Use the index and table of contents to locate the controlling section quickly, then verify exceptions and table notes.
-- **Use timed mini-sets:** Run short timed question blocks to build pace and reduce exam-day stress. Track what slows you down (tables, special conditions, calculations) and drill those areas.
-- **Verify calculations:** Use Ugly’s to confirm common formulas and values, then validate that your answer matches the scenario conditions and NEC requirements.
-- **Don’t skip safety references:** When a question is clearly safety-focused, go directly to OSHA or NFPA 70E instead of trying to force everything into the NEC.
-
-## How Pass Your NASCLA Exam Prep Helps You Reach Your Goal
-
-Pass Your NASCLA Exam Prep supports your goal with a trade-focused approach that emphasizes the skills open-book licensing exams reward most: organized study guidance, practical review, practice-oriented preparation, and confidence-building structure. Even with a book-only package, the right study plan helps you turn references into a system—so you can locate answers efficiently, verify details accurately, and maintain better pacing under a real exam time limit.
-
-Our approach is designed to help you build a repeatable method: identify the topic quickly, choose the correct reference, locate the governing rule, confirm exceptions and details, and move forward with confidence—without guaranteeing outcomes or promising results.
 
 ## Frequently asked questions
 

@@ -1,13 +1,13 @@
 ---
 title: New Mexico Journeyman Books & Courses Rental Package
 url: https://passyournasclaexam.com/new-mexico/journeyman-electrician/books-and-courses-rental-package/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the New Mexico NASCLA Journeyman Electrician examination with a structured combination of online exam preparation and a complete highlighted and.
 ---
 
 [Home](https://passyournasclaexam.com/) · [New Mexico](https://passyournasclaexam.com/new-mexico/) · [Journeyman Electrician](https://passyournasclaexam.com/new-mexico/journeyman-electrician/) Books & Courses Rental Package
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 [New Mexico](https://passyournasclaexam.com/new-mexico/) · [Journeyman](https://passyournasclaexam.com/new-mexico/journeyman-electrician/)
 

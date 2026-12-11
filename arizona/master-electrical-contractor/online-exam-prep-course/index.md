@@ -1,13 +1,13 @@
 ---
 title: Arizona Online Exam Prep Course | NASCLA Master Electrical
 url: https://passyournasclaexam.com/arizona/master-electrical-contractor/online-exam-prep-course/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the Arizona NASCLA Accredited Trade Examination for Electrical Contractors (C-11) (CR-11) with online exam preparation from 1 Exam Prep. Designed.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Arizona](https://passyournasclaexam.com/arizona/) · [Master Electrical Contractor](https://passyournasclaexam.com/arizona/master-electrical-contractor/) Online Exam Prep Course
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 [Arizona](https://passyournasclaexam.com/arizona/) · [Master Electrical](https://passyournasclaexam.com/arizona/master-electrical-contractor/)
 

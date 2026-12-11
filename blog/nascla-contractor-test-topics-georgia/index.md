@@ -1,13 +1,13 @@
 ---
 title: Topics Covered in Georgia NASCLA Contractor Test | Study Gui
 url: https://passyournasclaexam.com/blog/nascla-contractor-test-topics-georgia/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your NASCLA Exam Prep
 description: Discover the key topics on the Georgia NASCLA contractor exam. Focus on construction and business law essentials to pass your test confidently.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Blog](https://passyournasclaexam.com/blog/) What Topics Are Covered in the NASCLA Contractor Test for Georgia? A Step-by-Step Study Guide
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 # What Topics Are Covered in the NASCLA Contractor Test for Georgia? A Step-by-Step Study Guide
 

@@ -1,13 +1,13 @@
 ---
 title: North Carolina Book | NASCLA Commercial GC
 url: https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/book/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the North Carolina NASCLA General Contractor examination with the from 1 Exam Prep. Discover a personalized approach to studying commercial.
 ---
 
 [Home](https://passyournasclaexam.com/) · [North Carolina](https://passyournasclaexam.com/north-carolina/) · [Commercial General Building Contractor](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/) Book
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 [North Carolina](https://passyournasclaexam.com/north-carolina/) · [Commercial GC](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/)
 

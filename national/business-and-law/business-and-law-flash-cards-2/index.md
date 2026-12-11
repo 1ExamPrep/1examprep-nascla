@@ -1,13 +1,13 @@
 ---
 title: NASCLA Business & Law Flash Cards (Option 2)
 url: https://passyournasclaexam.com/national/business-and-law/business-and-law-flash-cards-2/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your NASCLA Exam Prep
 description: Take the next step toward becoming a licensed contractor with the from 1 Exam Prep. This convenient contractor exam preparation package includes 150 NASCLA.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Business and Law](https://passyournasclaexam.com/national/business-and-law/) Business & Law Flash Cards
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Business & Law](https://passyournasclaexam.com/national/business-and-law/)
 

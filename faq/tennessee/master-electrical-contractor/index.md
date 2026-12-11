@@ -1,13 +1,13 @@
 ---
 title: Tennessee NASCLA Master Electrical FAQ
 url: https://passyournasclaexam.com/faq/tennessee/master-electrical-contractor/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your NASCLA Exam Prep
 description: 25 answers about the Tennessee master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Tennessee Master Electrical
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 # Tennessee Master Electrical Contractor exam: frequently asked questions
 

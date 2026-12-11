@@ -1,13 +1,13 @@
 ---
 title: Register for the NASCLA Exam in Alabama - Easy Step-by-Step
 url: https://passyournasclaexam.com/blog/how-to-register-nascla-exam-alabama/
-updated: 2026-12-10
+updated: 2026-12-11
 site: Pass Your NASCLA Exam Prep
 description: Learn how to register for the NASCLA exam in Alabama with our easy, step-by-step guide. Get tips on applications, scheduling, and next steps.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Blog](https://passyournasclaexam.com/blog/) How to Register for the NASCLA Exam in Alabama: Step-by-Step Guide
-Updated December 10, 2026 · prices checked against the 1 Exam Prep store
+Updated December 11, 2026 · prices checked against the 1 Exam Prep store
 
 # How to Register for the NASCLA Exam in Alabama: Step-by-Step Guide
 

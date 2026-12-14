@@ -1,13 +1,13 @@
 ---
 title: Arkansas NASCLA Commercial GC Exam Prep
 url: https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
 description: Arkansas commercial general building contractor exam prep: 6 products from $395.00 to $4,669.00. Book packages, highlighted and tabbed sets, rentals and online courses. One click to checkout.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Arkansas](https://passyournasclaexam.com/arkansas/) Commercial General Building Contractor
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 # Arkansas Commercial General Building Contractor Exam Prep
 
@@ -44,7 +44,7 @@ Arkansas · Commercial GC
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/online-exam-prep-course/)
 
-Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with an organized online exam prep course designed around commercial construction knowledge, reference…
+Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with Pass Your NASCLA Exam Prep and develop the construction knowledge, reference book…
 
 $395.00 (was $440.00) Save 10% options to $695.00
 [Buy now](https://1examprep.com/cart/45333789868089:1) · [Details](https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/online-exam-prep-course/)
@@ -94,23 +94,33 @@ Prepare for Arkansas commercial contractor licensing with an all-inclusive packa
 $4,669.00 (was $5,170.00) Save 10%
 [Buy now](https://1examprep.com/cart/46435654369337:1) · [Details](https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/the-1-package-all-inclusive/)
 
-## Questions
+## Arkansas Commercial GC questions
 
-### Is the NASCLA exam open book?
+### What is the NASCLA Commercial General Building Contractor exam?
 
-Yes. You bring the approved reference books, so knowing where things are in the books matters as much as knowing the material.
+It is an accredited commercial construction trade examination that participating licensing agencies may accept as part of their commercial general building contractor qualification requirements.
 
-### Are these the actual exam questions?
+### How many questions are on the NASCLA Commercial General Building Contractor exam?
 
-No. Real exam questions are confidential. Practice questions are original material written to the same subjects and format, with explanations.
+The examination contains 115 scored questions. Candidates must correctly answer at least 81 questions to pass.
 
-### When will I get it?
+### Does Arkansas accept the NASCLA Commercial General Building Contractor examination?
 
-Online courses are delivered by email after purchase. Books ship from our fulfillment center, 1 Exam Prep; shipping options are shown at checkout.
+Yes. Arkansas participates in the NASCLA Accredited Examination Program for Commercial General Building Contractors and accepts qualifying examination results for applicable trade examination requirements.
 
-### Does buying make me eligible to test?
+### Does Arkansas require a separate Business and Law examination?
 
-No. NASCLA approves you to sit the exam and your state board decides on your license. This package gets you ready for the test itself.
+Yes. The Arkansas Business and Law examination is separate from the national NASCLA commercial construction trade examination.
+
+### Does passing the NASCLA exam automatically grant an Arkansas contractor license?
+
+No. Applicants must also satisfy the applicable Arkansas Contractors Licensing Board requirements and receive licensing approval.
+
+### Can I use my NASCLA examination results in other states?
+
+Yes. Passing NASCLA examination results may be submitted to participating licensing jurisdictions. Each jurisdiction maintains its own licensing requirements and application procedures.
+
+[All 7 answers for Arkansas Commercial GC](https://passyournasclaexam.com/faq/arkansas/commercial-general-building-contractor/)
 
 ### Other Arkansas exams
 
@@ -127,6 +137,11 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 - [Mississippi](https://passyournasclaexam.com/mississippi/commercial-general-building-contractor/)
 - [Nevada](https://passyournasclaexam.com/nevada/commercial-general-building-contractor/)
 - [All states for this exam](https://passyournasclaexam.com/commercial-general-building-contractor/)
+
+### Questions
+
+- [Arkansas Commercial GC FAQ (7 answers)](https://passyournasclaexam.com/faq/arkansas/commercial-general-building-contractor/)
+- [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---
 

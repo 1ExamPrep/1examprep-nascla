@@ -1,13 +1,13 @@
 ---
 title: NASCLA Residential Electrical H&T Book Package
 url: https://passyournasclaexam.com/national/residential-electrical-contractor/highlighted-and-tabbed-book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
 description: The from Pass Your NASCLA Exam Prep includes all required reference materials for the NASCLA Residential Electrical Contractor exam, professionally.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Residential Electrical Contractor](https://passyournasclaexam.com/national/residential-electrical-contractor/) Highlighted & Tabbed Book Package
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Residential Electrical](https://passyournasclaexam.com/national/residential-electrical-contractor/)
 
@@ -91,6 +91,11 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 - [North Carolina](https://passyournasclaexam.com/north-carolina/residential-electrical-contractor/)
 - [South Carolina](https://passyournasclaexam.com/south-carolina/residential-electrical-contractor/)
 - [All states for this exam](https://passyournasclaexam.com/residential-electrical-contractor/)
+
+### Questions
+
+- [Nationwide Residential Electrical FAQ (5 answers)](https://passyournasclaexam.com/faq/national/residential-electrical-contractor/)
+- [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---
 

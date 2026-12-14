@@ -1,13 +1,13 @@
 ---
 title: Arkansas Complete Book Set | NASCLA Commercial GC
 url: https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/complete-book-set/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with a comprehensive reference library covering commercial.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Arkansas](https://passyournasclaexam.com/arkansas/) · [Commercial General Building Contractor](https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/) Complete Book Set
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 [Arkansas](https://passyournasclaexam.com/arkansas/) · [Commercial GC](https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/)
 
@@ -196,6 +196,11 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 - [Mississippi](https://passyournasclaexam.com/mississippi/commercial-general-building-contractor/)
 - [Nevada](https://passyournasclaexam.com/nevada/commercial-general-building-contractor/)
 - [All states for this exam](https://passyournasclaexam.com/commercial-general-building-contractor/)
+
+### Questions
+
+- [Arkansas Commercial GC FAQ (7 answers)](https://passyournasclaexam.com/faq/arkansas/commercial-general-building-contractor/)
+- [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---
 

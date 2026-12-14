@@ -1,13 +1,13 @@
 ---
 title: NASCLA Residential Electrical Contractor Exam Prep
 url: https://passyournasclaexam.com/residential-electrical-contractor/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
 description: Prep for NASCLA accredited residential electrical contractor exams, with book packages, highlighted and. 48 products across 7 states, from $0.00.
 ---
 
 [Home](https://passyournasclaexam.com/) Residential Electrical Contractor
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 NASCLA accredited residential electrical exam
 
 # NASCLA Residential Electrical Contractor Exam Prep
@@ -49,7 +49,7 @@ Nationwide · Residential Electrical
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/national/residential-electrical-contractor/online-exam-prep-course/)
 
-The NASCLA Residential Electrical Online Exam Prep Course from Pass Your NASCLA Exam Prep is designed to prepare electricians for the NASCLA-accredited residential electrical…
+Prepare for the NASCLA Accredited Examination for Residential Electrical Contractors with Pass Your NASCLA Exam Prep and develop the electrical trade knowledge, National Electrical…
 
 $350.00 (was $389.00) Save 10%
 [Buy now](https://1examprep.com/cart/41314834153529:1) · [Details](https://passyournasclaexam.com/national/residential-electrical-contractor/online-exam-prep-course/)

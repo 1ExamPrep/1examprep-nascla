@@ -118,6 +118,7 @@ faq/alabama/master-electrical-contractor
 faq/arizona/commercial-general-building-contractor
 faq/arizona/master-electrical-contractor
 faq/arizona/residential-electrical-contractor
+faq/arkansas/commercial-general-building-contractor
 faq/california/commercial-general-building-contractor
 faq/connecticut/business-and-law
 faq/florida/business-and-law
@@ -139,7 +140,9 @@ faq/mississippi/master-electrical-contractor
 faq/missouri/master-electrical-contractor
 faq/national/business-and-law
 faq/national/commercial-general-building-contractor
+faq/national/journeyman-electrician
 faq/national/master-electrical-contractor
+faq/national/residential-electrical-contractor
 faq/nebraska/master-electrical-contractor
 faq/new-jersey/business-and-law
 faq/new-mexico/business-and-law

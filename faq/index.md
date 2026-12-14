@@ -1,23 +1,23 @@
 ---
-title: NASCLA Exam FAQ: 1151 Answers
+title: NASCLA Exam FAQ: 1171 Answers
 url: https://passyournasclaexam.com/faq/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
-description: 1151 answers about NASCLA exams: the commercial exam format, which states accept it, licensing, open-book study and ordering, plus state-specific answers.
+description: 1171 answers about NASCLA exams: the commercial exam format, which states accept it, licensing, open-book study and ordering, plus state-specific answers.
 ---
 
 [Home](https://passyournasclaexam.com/) FAQ
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 # NASCLA exam FAQ
 
-1151 answers about NASCLA exams: what NASCLA is, the commercial exam, licensing, studying and ordering, plus 1129 state-specific answers.
+1171 answers about NASCLA exams: what NASCLA is, the commercial exam, licensing, studying and ordering, plus 1149 state-specific answers.
 
-About NASCLA 5The commercial exam 5Licensing 4Studying 5Ordering 3State by state 1129
+About NASCLA 5The commercial exam 5Licensing 4Studying 5Ordering 3State by state 1149
 
 ## Key takeaways
 
-- 1151 answers in all: 22 about NASCLA exams in general and 1129 for individual states and exams.
+- 1171 answers in all: 22 about NASCLA exams in general and 1149 for individual states and exams.
 - The NASCLA commercial exam is 115 scored questions in 330 minutes, open book, with 70% to pass.
 - Accepted in 16 states and the U.S. Virgin Islands: Alabama, Arizona, Arkansas, Florida, Georgia, Louisiana, Mississippi, Nevada, New Mexico, North Carolina, Oregon, South Carolina, Tennessee, Utah, Virginia, West Virginia.
 - Most states that accept NASCLA still require their own business and law exam.
@@ -126,6 +126,7 @@ Answers for each state and exam, taken from our product descriptions: who issues
 
 - [Alabama](https://passyournasclaexam.com/faq/alabama/commercial-general-building-contractor/) [Commercial GC 17](https://passyournasclaexam.com/faq/alabama/commercial-general-building-contractor/) · [Master Electrical 19](https://passyournasclaexam.com/faq/alabama/master-electrical-contractor/) · [Journeyman 16](https://passyournasclaexam.com/faq/alabama/journeyman-electrician/) · [Business & Law 30](https://passyournasclaexam.com/faq/alabama/business-and-law/)
 - [Arizona](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/) [Commercial GC 21](https://passyournasclaexam.com/faq/arizona/commercial-general-building-contractor/) · [Master Electrical 25](https://passyournasclaexam.com/faq/arizona/master-electrical-contractor/) · [Residential Electrical 38](https://passyournasclaexam.com/faq/arizona/residential-electrical-contractor/)
+- [Arkansas](https://passyournasclaexam.com/faq/arkansas/commercial-general-building-contractor/) [Commercial GC 7](https://passyournasclaexam.com/faq/arkansas/commercial-general-building-contractor/)
 - [California](https://passyournasclaexam.com/faq/california/commercial-general-building-contractor/) [Commercial GC 14](https://passyournasclaexam.com/faq/california/commercial-general-building-contractor/)
 - [Connecticut](https://passyournasclaexam.com/faq/connecticut/business-and-law/) [Business & Law 23](https://passyournasclaexam.com/faq/connecticut/business-and-law/)
 - [Florida](https://passyournasclaexam.com/faq/florida/commercial-general-building-contractor/) [Commercial GC 31](https://passyournasclaexam.com/faq/florida/commercial-general-building-contractor/) · [Residential Electrical 21](https://passyournasclaexam.com/faq/florida/residential-electrical-contractor/) · [Business & Law 17](https://passyournasclaexam.com/faq/florida/business-and-law/)
@@ -150,7 +151,7 @@ Answers for each state and exam, taken from our product descriptions: who issues
 - [Utah](https://passyournasclaexam.com/faq/utah/commercial-general-building-contractor/) [Commercial GC 21](https://passyournasclaexam.com/faq/utah/commercial-general-building-contractor/) · [Business & Law 13](https://passyournasclaexam.com/faq/utah/business-and-law/)
 - [Virginia](https://passyournasclaexam.com/faq/virginia/commercial-general-building-contractor/) [Commercial GC 21](https://passyournasclaexam.com/faq/virginia/commercial-general-building-contractor/) · [Master Electrical 31](https://passyournasclaexam.com/faq/virginia/master-electrical-contractor/) · [Business & Law 18](https://passyournasclaexam.com/faq/virginia/business-and-law/)
 - [West Virginia](https://passyournasclaexam.com/faq/west-virginia/commercial-general-building-contractor/) [Commercial GC 18](https://passyournasclaexam.com/faq/west-virginia/commercial-general-building-contractor/) · [Master Electrical 32](https://passyournasclaexam.com/faq/west-virginia/master-electrical-contractor/)
-- [Nationwide](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/) [Commercial GC 18](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/) · [Master Electrical 17](https://passyournasclaexam.com/faq/national/master-electrical-contractor/) · [Business & Law 11](https://passyournasclaexam.com/faq/national/business-and-law/)
+- [Nationwide](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/) [Commercial GC 18](https://passyournasclaexam.com/faq/national/commercial-general-building-contractor/) · [Master Electrical 17](https://passyournasclaexam.com/faq/national/master-electrical-contractor/) · [Journeyman 8](https://passyournasclaexam.com/faq/national/journeyman-electrician/) · [Residential Electrical 5](https://passyournasclaexam.com/faq/national/residential-electrical-contractor/) · [Business & Law 11](https://passyournasclaexam.com/faq/national/business-and-law/)
 
 Ready to study?
 

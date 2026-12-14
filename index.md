@@ -1,7 +1,7 @@
 ---
 title: NASCLA Exam Prep: Commercial, Electrical, Business & Law
 url: https://passyournasclaexam.com/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
 description: NASCLA exam prep for the commercial general building contractor exam accepted in 16 states, plus NASCLA electrical and business and law exams. Books, tabbed sets, rentals and online courses by state.
 ---
@@ -234,7 +234,7 @@ Use the editions named in the current NASCLA candidate information. Questions ar
 
 The same reference books, already tabbed and highlighted so you can flip to the right section fast. Most people find it saves hours of setup and a lot of time on exam day.
 
-[All 1151 questions](https://passyournasclaexam.com/faq/)
+[All 1171 questions](https://passyournasclaexam.com/faq/)
 
 Talk to an advisor
 

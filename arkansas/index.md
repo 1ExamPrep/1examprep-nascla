@@ -1,13 +1,13 @@
 ---
 title: Arkansas NASCLA Exam: Commercial License and Prep Guide
 url: https://passyournasclaexam.com/arkansas/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
 description: How the Arkansas NASCLA exam fits the commercial contractor license: ACLB rules, the $84 Business and Law test, net worth, bond, steps and prep packages.
 ---
 
 [Home](https://passyournasclaexam.com/) Arkansas
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 # Arkansas NASCLA Exam and Commercial Contractor License Guide
 
@@ -192,7 +192,7 @@ Yes. Both PSI exams allow highlighting and permanent tabs applied before test da
 
 ## Sources
 
-Facts on this page come from these official sources, checked December 11, 2026. Rules and fees change, so confirm with the board before you apply.
+Facts on this page come from these official sources, checked December 14, 2026. Rules and fees change, so confirm with the board before you apply.
 
 1. [NASCLA: Commercial Exam Participating Agencies](https://www.nascla.org/page/ParticipatingAgencies)
 2. [NASCLA: Apply for NASCLA Exams](https://www.nascla.org/apply-nascla-exams)
@@ -237,7 +237,7 @@ Arkansas · Commercial GC
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/online-exam-prep-course/)
 
-Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with an organized online exam prep course designed around commercial construction knowledge, reference…
+Prepare for the NASCLA Accredited Examination for Commercial General Building Contractors with Pass Your NASCLA Exam Prep and develop the construction knowledge, reference book…
 
 $395.00 (was $440.00) Save 10% options to $695.00
 [Buy now](https://1examprep.com/cart/45333789868089:1) · [Details](https://passyournasclaexam.com/arkansas/commercial-general-building-contractor/online-exam-prep-course/)

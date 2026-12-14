@@ -1,13 +1,13 @@
 ---
 title: NASCLA Books & Courses Rental Package | NASCLA Journeyman
 url: https://passyournasclaexam.com/national/journeyman-electrician/books-and-courses-rental-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Journeyman Electrical open-book exam with a complete rental package that combines the required reference books with an online trade.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Journeyman Electrician](https://passyournasclaexam.com/national/journeyman-electrician/) Books & Courses Rental Package
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Journeyman](https://passyournasclaexam.com/national/journeyman-electrician/)
 
@@ -179,6 +179,11 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 - [Tennessee](https://passyournasclaexam.com/tennessee/journeyman-electrician/)
 - [Virginia](https://passyournasclaexam.com/virginia/journeyman-electrician/)
 - [All states for this exam](https://passyournasclaexam.com/journeyman-electrician/)
+
+### Questions
+
+- [Nationwide Journeyman FAQ (8 answers)](https://passyournasclaexam.com/faq/national/journeyman-electrician/)
+- [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---
 

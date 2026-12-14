@@ -1,13 +1,13 @@
 ---
 title: NASCLA Highlighted & Tabbed Book Package | NASCLA Journeyman
 url: https://passyournasclaexam.com/national/journeyman-electrician/highlighted-and-tabbed-book-package/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Examination for Journeyman Electricians with a coordinated package of electrical code, workplace safety, fire alarm, field.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Journeyman Electrician](https://passyournasclaexam.com/national/journeyman-electrician/) Highlighted & Tabbed Book Package
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Journeyman](https://passyournasclaexam.com/national/journeyman-electrician/)
 
@@ -152,6 +152,11 @@ No. NASCLA approves you to sit the exam and your state board decides on your lic
 - [Tennessee](https://passyournasclaexam.com/tennessee/journeyman-electrician/)
 - [Virginia](https://passyournasclaexam.com/virginia/journeyman-electrician/)
 - [All states for this exam](https://passyournasclaexam.com/journeyman-electrician/)
+
+### Questions
+
+- [Nationwide Journeyman FAQ (8 answers)](https://passyournasclaexam.com/faq/national/journeyman-electrician/)
+- [Nationwide NASCLA FAQ](https://passyournasclaexam.com/faq/)
 
 ---
 

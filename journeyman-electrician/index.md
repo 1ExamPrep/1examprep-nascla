@@ -1,13 +1,13 @@
 ---
 title: NASCLA Journeyman Electrician Exam Prep
 url: https://passyournasclaexam.com/journeyman-electrician/
-updated: 2026-12-11
+updated: 2026-12-14
 site: Pass Your NASCLA Exam Prep
 description: Prep for NASCLA accredited journeyman electrician exams in the states that use them, with the reference. 51 products across 9 states, from $0.00.
 ---
 
 [Home](https://passyournasclaexam.com/) Journeyman Electrician
-Updated December 11, 2026 · prices checked against the 1 Exam Prep store
+Updated December 14, 2026 · prices checked against the 1 Exam Prep store
 NASCLA accredited journeyman exam
 
 # NASCLA Journeyman Electrician Exam Prep
@@ -51,7 +51,7 @@ Nationwide · Journeyman
 
 ### [Online Exam Prep Course](https://passyournasclaexam.com/national/journeyman-electrician/online-exam-prep-course/)
 
-Prepare for the NASCLA Accredited Examination for Journeyman Electricians with an online exam prep course built around organized study, electrical trade knowledge, code navigation,…
+Prepare for the NASCLA Accredited Examination for Journeyman Electricians with Pass Your NASCLA Exam Prep and develop the electrical trade knowledge, code navigation skills,…
 
 $395.00 (was $495.00) Save 20% options to $595.00
 [Buy now](https://1examprep.com/cart/46432396967993:1) · [Details](https://passyournasclaexam.com/national/journeyman-electrician/online-exam-prep-course/)

@@ -132,6 +132,12 @@ FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="p
 
 PUBLISHER = clean({"@type": "Organization", "name": BRAND, "url": SITE, "logo": {"@type": "ImageObject", "url": CFG.get("logo")}, "telephone": CFG.get("phoneTel"), "email": CFG.get("email"),
                    "parentOrganization": {"@type": "Organization", "name": FUL["name"], "url": FUL["url"]}})
+def oai_pixel():
+    """OpenAI ads pixel, set by site-config.json oaiPixelId (oaiPixelDebug turns on debug mode)"""
+    if not CFG.get("oaiPixelId"): return ""
+    return ('<script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");'
+            'oaiq("init",{pixelId:%s,debug:%s});</script>' % (json.dumps(CFG["oaiPixelId"]), "true" if CFG.get("oaiPixelDebug") else "false"))
+
 def head(path, title, desc, image, rel, noindex=False, lds=()):
     desc = trim_desc(desc); url = absurl(path) if SITE else None
     md_link = ""
@@ -153,6 +159,7 @@ def head(path, title, desc, image, rel, noindex=False, lds=()):
     if CFG.get("gtagId"): h.append('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","%s");</script>' % (CFG["gtagId"], CFG["gtagId"]))
     if CFG.get("gtmId"): h.append("<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','%s');</script>" % CFG["gtmId"])
     if CFG.get("metaPixelId"): h.append("<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','%s');fbq('track','PageView');</script>" % CFG["metaPixelId"])
+    h.append(oai_pixel())
     h.append('<script>window.SITE=%s;</script>' % json.dumps({"brand": BRAND, "storeUrl": CFG["storeUrl"], "fulfillment": FUL["name"]}))
     for o in lds: h.append(ld(o))
     if url and not noindex:
@@ -918,6 +925,7 @@ nf = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="vi
       '<body><main id="main" class="sec"><div class="wrap" style="max-width:720px"><span class="eyebrow">404</span><h1>That page moved or never existed.</h1><p style="color:var(--muted)">Taking you to the closest match. If nothing happens, start from the <a href="%s">home page</a>.</p></div></main>'
       '<script>(function(){var K=%s;var parts=location.pathname.split("/").filter(Boolean).map(function(x){return x.toLowerCase();});for(var i=0;i<parts.length;i++){if(K.indexOf(parts[i])>-1){var pre="/"+parts.slice(0,i).join("/");if(pre!=="/")pre+="/";var tgt=pre+parts[i]+"/";if(K.indexOf(parts[i+1])>-1)tgt+=parts[i+1]+"/";location.replace(tgt);return;}}})();</script></body></html>'
       % (esc(BRAND), FONTS, SITE or "/", SITE or "/", json.dumps(known)))
+nf = nf.replace("</head>", oai_pixel() + "</head>", 1)
 open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8").write(nf)
 
 # ---------- icons, social card, manifest ----------

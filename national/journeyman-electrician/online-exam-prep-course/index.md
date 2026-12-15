@@ -1,13 +1,13 @@
 ---
 title: NASCLA Online Exam Prep Course | NASCLA Journeyman
 url: https://passyournasclaexam.com/national/journeyman-electrician/online-exam-prep-course/
-updated: 2026-12-14
+updated: 2026-12-15
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Examination for Journeyman Electricians with Pass Your NASCLA Exam Prep and develop the electrical trade knowledge, code.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Journeyman Electrician](https://passyournasclaexam.com/national/journeyman-electrician/) Online Exam Prep Course
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Journeyman](https://passyournasclaexam.com/national/journeyman-electrician/)
 

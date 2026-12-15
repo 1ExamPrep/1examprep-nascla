@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam Prep Blog
 url: https://passyournasclaexam.com/blog/
-updated: 2026-12-14
+updated: 2026-12-15
 site: Pass Your NASCLA Exam Prep
 description: Study plans, licensing steps and exam strategy for NASCLA commercial, electrical and business and law exams.
 ---
 
 [Home](https://passyournasclaexam.com/) Blog
-Updated December 14, 2026 · prices checked against the 1 Exam Prep store
+Updated December 15, 2026 · prices checked against the 1 Exam Prep store
 
 # The NASCLA Exam Prep Blog
 
@@ -17,12 +17,20 @@ Study plans for open-book NASCLA exams, state licensing steps, business and law 
 
 ## Key takeaways
 
-- 8 posts on NASCLA study plans, state licensing steps and the business and law exam.
+- 9 posts on NASCLA study plans, state licensing steps and the business and law exam.
 - The NASCLA commercial exam is 115 scored questions in 330 minutes, open book, with 70% to pass.
 - Prep for 29 states plus nationwide editions is on the exam and state pages.
 - Every Buy now button opens secure checkout at our fulfillment center, 1 Exam Prep.
 
 [
+Cost of NASCLA Exam in Alabama: Fees & Registration Info
+
+December 15, 2026 12 min read
+
+## Cost of NASCLA Exam in Alabama: Fees & Registration Info
+
+If you’re gearing up to take the NASCLA exam in Alabama, understanding all the costs involved is key to making a smooth and successful license application. The main exam fee for NASCLA tests, whether you’re applying as a Commercial General Building Contractor or an Electrical Contractor, usually sit
+](https://passyournasclaexam.com/blog/nascla-exam-cost-alabama/) · [
 How to Register for the NASCLA Exam in Arizona: Step-by-Step
 
 December 10, 2026 9 min read

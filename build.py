@@ -132,11 +132,13 @@ FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="p
 
 PUBLISHER = clean({"@type": "Organization", "name": BRAND, "url": SITE, "logo": {"@type": "ImageObject", "url": CFG.get("logo")}, "telephone": CFG.get("phoneTel"), "email": CFG.get("email"),
                    "parentOrganization": {"@type": "Organization", "name": FUL["name"], "url": FUL["url"]}})
-def oai_pixel():
-    """OpenAI ads pixel, set by site-config.json oaiPixelId (oaiPixelDebug turns on debug mode)"""
-    if not CFG.get("oaiPixelId"): return ""
+def oai_pixel(pid=None, debug=None):
+    """OpenAI ads pixel, set by site-config.json oaiPixelId (oaiPixelDebug turns on debug mode). Pass pid/debug for a page-specific pixel."""
+    pid = pid or CFG.get("oaiPixelId")
+    if not pid: return ""
+    if debug is None: debug = CFG.get("oaiPixelDebug")
     return ('<script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");'
-            'oaiq("init",{pixelId:%s,debug:%s});</script>' % (json.dumps(CFG["oaiPixelId"]), "true" if CFG.get("oaiPixelDebug") else "false"))
+            'oaiq("init",{pixelId:%s,debug:%s});</script>' % (json.dumps(pid), "true" if debug else "false"))
 
 def head(path, title, desc, image, rel, noindex=False, lds=()):
     desc = trim_desc(desc); url = absurl(path) if SITE else None
@@ -911,6 +913,11 @@ def thank_you_page():
             % (esc(FUL["name"]), CFG["phoneTel"], esc(CFG["phone"])))
     write(["thank-you"], body, "Thank You | %s" % BRAND, "Thanks for contacting %s. A NASCLA exam advisor will reply, usually within one business day." % BRAND,
           None, (), noindex=True, cta=("../#exams", "Find my exam"), sitemap=False)
+    # thank-you-only OpenAI pixel (site-config.json oaiThankYouPixelId), in the head after the site-wide one
+    if CFG.get("oaiThankYouPixelId"):
+        f = os.path.join(ROOT, "thank-you", "index.html"); html = open(f, encoding="utf-8").read()
+        html = html.replace("</head>", oai_pixel(CFG["oaiThankYouPixelId"], CFG.get("oaiThankYouPixelDebug", True)) + "\n</head>", 1)
+        open(f, "w", encoding="utf-8").write(html)
 thank_you_page()
 
 # ---------- search ----------

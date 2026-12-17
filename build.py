@@ -913,11 +913,6 @@ def thank_you_page():
             % (esc(FUL["name"]), CFG["phoneTel"], esc(CFG["phone"])))
     write(["thank-you"], body, "Thank You | %s" % BRAND, "Thanks for contacting %s. A NASCLA exam advisor will reply, usually within one business day." % BRAND,
           None, (), noindex=True, cta=("../#exams", "Find my exam"), sitemap=False)
-    # thank-you-only OpenAI pixel (site-config.json oaiThankYouPixelId), in the head after the site-wide one
-    if CFG.get("oaiThankYouPixelId"):
-        f = os.path.join(ROOT, "thank-you", "index.html"); html = open(f, encoding="utf-8").read()
-        html = html.replace("</head>", oai_pixel(CFG["oaiThankYouPixelId"], CFG.get("oaiThankYouPixelDebug", True)) + "\n</head>", 1)
-        open(f, "w", encoding="utf-8").write(html)
 thank_you_page()
 
 # ---------- search ----------

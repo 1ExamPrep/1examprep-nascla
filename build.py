@@ -132,13 +132,19 @@ FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="p
 
 PUBLISHER = clean({"@type": "Organization", "name": BRAND, "url": SITE, "logo": {"@type": "ImageObject", "url": CFG.get("logo")}, "telephone": CFG.get("phoneTel"), "email": CFG.get("email"),
                    "parentOrganization": {"@type": "Organization", "name": FUL["name"], "url": FUL["url"]}})
-def oai_pixel(pid=None, debug=None):
-    """OpenAI ads pixel, set by site-config.json oaiPixelId (oaiPixelDebug turns on debug mode). Pass pid/debug for a page-specific pixel."""
-    pid = pid or CFG.get("oaiPixelId")
+def oai_pixel(path=None):
+    """OpenAI ads pixel, set by site-config.json oaiPixelId (oaiPixelDebug turns on debug mode).
+    Custom events: oaiPhoneEvent fires on any tap of a tel: link (every page); oaiThankYouEvent fires when /thank-you/ loads."""
+    pid = CFG.get("oaiPixelId")
     if not pid: return ""
-    if debug is None: debug = CFG.get("oaiPixelDebug")
-    return ('<script>!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");'
-            'oaiq("init",{pixelId:%s,debug:%s});</script>' % (json.dumps(pid), "true" if debug else "false"))
+    js = ('!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");'
+          'oaiq("init",{pixelId:%s,debug:%s});' % (json.dumps(pid), "true" if CFG.get("oaiPixelDebug") else "false"))
+    ev = 'oaiq("measure","custom",{type:"custom"},{custom_event_name:%s});'
+    if CFG.get("oaiPhoneEvent"):
+        js += ('document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest(\'a[href^="tel:"]\');if(a){' + ev + '}},true);') % json.dumps(CFG["oaiPhoneEvent"])
+    if path == "thank-you/" and CFG.get("oaiThankYouEvent"):
+        js += ev % json.dumps(CFG["oaiThankYouEvent"])
+    return "<script>%s</script>" % js
 
 def head(path, title, desc, image, rel, noindex=False, lds=()):
     desc = trim_desc(desc); url = absurl(path) if SITE else None
@@ -161,7 +167,7 @@ def head(path, title, desc, image, rel, noindex=False, lds=()):
     if CFG.get("gtagId"): h.append('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","%s");</script>' % (CFG["gtagId"], CFG["gtagId"]))
     if CFG.get("gtmId"): h.append("<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','%s');</script>" % CFG["gtmId"])
     if CFG.get("metaPixelId"): h.append("<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','%s');fbq('track','PageView');</script>" % CFG["metaPixelId"])
-    h.append(oai_pixel())
+    h.append(oai_pixel(path))
     h.append('<script>window.SITE=%s;</script>' % json.dumps({"brand": BRAND, "storeUrl": CFG["storeUrl"], "fulfillment": FUL["name"]}))
     for o in lds: h.append(ld(o))
     if url and not noindex:

@@ -35,6 +35,8 @@
   "gtmId": "",
   "oaiPixelId": "4HD3gAuinzqD68sYYx3poy",
   "oaiPixelDebug": true,
+  "oaiThankYouEvent": "thankyounascla",
+  "oaiPhoneEvent": "phonecall",
   "metaPixelId": "",
   "ga4PropertyId": "",
   "googleOAuthClientId": "",

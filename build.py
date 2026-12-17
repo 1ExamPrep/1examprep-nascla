@@ -139,11 +139,14 @@ def oai_pixel(path=None):
     if not pid: return ""
     js = ('!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");'
           'oaiq("init",{pixelId:%s,debug:%s});' % (json.dumps(pid), "true" if CFG.get("oaiPixelDebug") else "false"))
-    ev = 'oaiq("measure","custom",{type:"custom"},{custom_event_name:%s});'
+    # each event in site-config.json is [event name, params, optional extra]; a plain string means a custom event of that name
+    def ev(e):
+        if isinstance(e, str): e = ["custom", {"type": "custom"}, {"custom_event_name": e}]
+        return 'oaiq("measure",%s);' % ",".join(json.dumps(x) for x in e)
     if CFG.get("oaiPhoneEvent"):
-        js += ('document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest(\'a[href^="tel:"]\');if(a){' + ev + '}},true);') % json.dumps(CFG["oaiPhoneEvent"])
+        js += 'document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest(\'a[href^="tel:"]\');if(a){' + ev(CFG["oaiPhoneEvent"]) + '}},true);'
     if path == "thank-you/" and CFG.get("oaiThankYouEvent"):
-        js += ev % json.dumps(CFG["oaiThankYouEvent"])
+        js += ev(CFG["oaiThankYouEvent"])
     return "<script>%s</script>" % js
 
 def head(path, title, desc, image, rel, noindex=False, lds=()):

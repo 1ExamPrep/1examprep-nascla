@@ -1,13 +1,13 @@
 ---
 title: Nationwide NASCLA Exam Prep Editions
 url: https://passyournasclaexam.com/national/
-updated: 2026-12-15
+updated: 2026-12-17
 site: Pass Your NASCLA Exam Prep
 description: NASCLA exam prep for Nationwide: Commercial GC, Master Electrical, Journeyman, Residential Electrical, Business & Law. 34 products from $19.95.
 ---
 
 [Home](https://passyournasclaexam.com/) Nationwide
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 17, 2026 · prices checked against the 1 Exam Prep store
 
 # Nationwide NASCLA Exam Prep
 

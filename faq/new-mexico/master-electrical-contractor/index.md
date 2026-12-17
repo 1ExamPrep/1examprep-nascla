@@ -1,13 +1,13 @@
 ---
 title: New Mexico NASCLA Master Electrical FAQ
 url: https://passyournasclaexam.com/faq/new-mexico/master-electrical-contractor/
-updated: 2026-12-15
+updated: 2026-12-17
 site: Pass Your NASCLA Exam Prep
 description: 39 answers about the New Mexico master electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) New Mexico Master Electrical
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 17, 2026 · prices checked against the 1 Exam Prep store
 
 # New Mexico Master Electrical Contractor exam: frequently asked questions
 

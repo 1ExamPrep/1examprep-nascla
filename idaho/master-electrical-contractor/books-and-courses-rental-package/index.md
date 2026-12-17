@@ -1,13 +1,13 @@
 ---
 title: Idaho Master Electrical Books & Courses Rental Package
 url: https://passyournasclaexam.com/idaho/master-electrical-contractor/books-and-courses-rental-package/
-updated: 2026-12-15
+updated: 2026-12-17
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Trade Examination for Electrical Contractors and the Idaho electrical licensing process with a comprehensive rental package.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Idaho](https://passyournasclaexam.com/idaho/) · [Master Electrical Contractor](https://passyournasclaexam.com/idaho/master-electrical-contractor/) Books & Courses Rental Package
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 17, 2026 · prices checked against the 1 Exam Prep store
 
 [Idaho](https://passyournasclaexam.com/idaho/) · [Master Electrical](https://passyournasclaexam.com/idaho/master-electrical-contractor/)
 

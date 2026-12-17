@@ -1,13 +1,13 @@
 ---
 title: Nationwide NASCLA Residential Electrical FAQ
 url: https://passyournasclaexam.com/faq/national/residential-electrical-contractor/
-updated: 2026-12-15
+updated: 2026-12-17
 site: Pass Your NASCLA Exam Prep
 description: 5 answers about the Nationwide residential electrical contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Nationwide Residential Electrical
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 17, 2026 · prices checked against the 1 Exam Prep store
 
 # Nationwide Residential Electrical Contractor exam: frequently asked questions
 

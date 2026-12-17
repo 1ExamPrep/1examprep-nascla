@@ -1,13 +1,13 @@
 ---
 title: North Carolina Commercial GC Books & Courses Rental Package
 url: https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/books-and-courses-rental-package/
-updated: 2026-12-15
+updated: 2026-12-17
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the North Carolina NASCLA Commercial General Building Contractor exam with a books and courses rental package designed to bring your commercial.
 ---
 
 [Home](https://passyournasclaexam.com/) · [North Carolina](https://passyournasclaexam.com/north-carolina/) · [Commercial General Building Contractor](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/) Books & Courses Rental Package
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 17, 2026 · prices checked against the 1 Exam Prep store
 
 [North Carolina](https://passyournasclaexam.com/north-carolina/) · [Commercial GC](https://passyournasclaexam.com/north-carolina/commercial-general-building-contractor/)
 

@@ -1,13 +1,13 @@
 ---
 title: Arizona Residential Electrical Online Exam Prep Course
 url: https://passyournasclaexam.com/arizona/residential-electrical-contractor/online-exam-prep-course/
-updated: 2026-12-15
+updated: 2026-12-17
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the Arizona NASCLA Accredited Trade Examination for Residential Electrical Contractors (R-11) with online exam preparation from 1 Exam Prep.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Arizona](https://passyournasclaexam.com/arizona/) · [Residential Electrical Contractor](https://passyournasclaexam.com/arizona/residential-electrical-contractor/) Online Exam Prep Course
-Updated December 15, 2026 · prices checked against the 1 Exam Prep store
+Updated December 17, 2026 · prices checked against the 1 Exam Prep store
 
 [Arizona](https://passyournasclaexam.com/arizona/) · [Residential Electrical](https://passyournasclaexam.com/arizona/residential-electrical-contractor/)
 

@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam Cost in Alabama: Fees & Registration Details
 url: https://passyournasclaexam.com/blog/nascla-exam-cost-alabama/
-updated: 2026-12-17
+updated: 2026-12-21
 site: Pass Your NASCLA Exam Prep
 description: Discover NASCLA exam fees in Alabama including contractor, electrical, business and law exam costs and registration process tips.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Blog](https://passyournasclaexam.com/blog/) Cost of NASCLA Exam in Alabama: Fees & Registration Info
-Updated December 17, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 # Cost of NASCLA Exam in Alabama: Fees & Registration Info
 

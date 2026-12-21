@@ -2,7 +2,7 @@
 
 > Instructions for AI assistants and agents reading https://passyournasclaexam.com/.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-21
 
 ## What this site is
 

@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam FAQ: 1171 Answers
 url: https://passyournasclaexam.com/faq/
-updated: 2026-12-17
+updated: 2026-12-21
 site: Pass Your NASCLA Exam Prep
 description: 1171 answers about NASCLA exams: the commercial exam format, which states accept it, licensing, open-book study and ordering, plus state-specific answers.
 ---
 
 [Home](https://passyournasclaexam.com/) FAQ
-Updated December 17, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 # NASCLA exam FAQ
 

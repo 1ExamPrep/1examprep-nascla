@@ -1,13 +1,13 @@
 ---
 title: Arkansas NASCLA Commercial GC FAQ
 url: https://passyournasclaexam.com/faq/arkansas/commercial-general-building-contractor/
-updated: 2026-12-17
+updated: 2026-12-21
 site: Pass Your NASCLA Exam Prep
 description: 7 answers about the Arkansas commercial general building contractor exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Arkansas Commercial GC
-Updated December 17, 2026 · prices checked against the 1 Exam Prep store
+Updated December 21, 2026 · prices checked against the 1 Exam Prep store
 
 # Arkansas Commercial General Building Contractor exam: frequently asked questions
 

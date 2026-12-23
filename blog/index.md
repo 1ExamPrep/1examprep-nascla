@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam Prep Blog
 url: https://passyournasclaexam.com/blog/
-updated: 2026-12-21
+updated: 2026-12-23
 site: Pass Your NASCLA Exam Prep
 description: Study plans, licensing steps and exam strategy for NASCLA commercial, electrical and business and law exams.
 ---
 
 [Home](https://passyournasclaexam.com/) Blog
-Updated December 21, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 # The NASCLA Exam Prep Blog
 
@@ -17,12 +17,20 @@ Study plans for open-book NASCLA exams, state licensing steps, business and law 
 
 ## Key takeaways
 
-- 9 posts on NASCLA study plans, state licensing steps and the business and law exam.
+- 10 posts on NASCLA study plans, state licensing steps and the business and law exam.
 - The NASCLA commercial exam is 115 scored questions in 330 minutes, open book, with 70% to pass.
 - Prep for 29 states plus nationwide editions is on the exam and state pages.
 - Every Buy now button opens secure checkout at our fulfillment center, 1 Exam Prep.
 
 [
+Cost of NASCLA Exam in Arizona: Updated 2024 Fees & Details
+
+December 23, 2026 11 min read
+
+## Cost of NASCLA Exam in Arizona: Updated 2024 Fees & Details
+
+Preparing to take the NASCLA exam in Arizona means understanding a multi-step process with several fees involved. The core exam costs $106, payable to the testing service PSI, but this is just one cost in your licensing journey. Before you can schedule the exam, you must obtain pre-approval through
+](https://passyournasclaexam.com/blog/cost-of-nascla-exam-arizona-2024/) · [
 Cost of NASCLA Exam in Alabama: Fees & Registration Info
 
 December 15, 2026 12 min read

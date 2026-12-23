@@ -1,13 +1,13 @@
 ---
 title: Differences Between NASCLA General Building and Electrical E
 url: https://passyournasclaexam.com/blog/nascla-exams-general-building-vs-electrical/
-updated: 2026-12-21
+updated: 2026-12-23
 site: Pass Your NASCLA Exam Prep
 description: Learn how NASCLA exams differ for general building vs electrical contractors in content, focus, and state requirements.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Blog](https://passyournasclaexam.com/blog/) How Do the NASCLA Exams Differ for General Building and Electrical Contractors?
-Updated December 21, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 # How Do the NASCLA Exams Differ for General Building and Electrical Contractors?
 
@@ -182,6 +182,14 @@ Book packages, tabbed sets, rentals and online courses.
 ## Keep reading
 
 [
+Cost of NASCLA Exam in Arizona: Updated 2024 Fees & Details
+
+December 23, 2026 11 min read
+
+## Cost of NASCLA Exam in Arizona: Updated 2024 Fees & Details
+
+Preparing to take the NASCLA exam in Arizona means understanding a multi-step process with several fees involved. The core exam costs $106, payable to the testing service PSI, but this is just one cost in your licensing journey. Before you can schedule the exam, you must obtain pre-approval through
+](https://passyournasclaexam.com/blog/cost-of-nascla-exam-arizona-2024/) · [
 Cost of NASCLA Exam in Alabama: Fees & Registration Info
 
 December 15, 2026 12 min read
@@ -197,15 +205,7 @@ December 10, 2026 9 min read
 ## How to Register for the NASCLA Exam in Arizona: Step-by-Step Guide
 
 If you’re looking to become a licensed commercial building or electrical contractor in Arizona using the NASCLA exam, this guide simplifies the registration steps. The NASCLA exam is a key part of licensing, accepted in multiple states including Arizona and designed to test your knowledge of constru
-](https://passyournasclaexam.com/blog/how-to-register-nascla-exam-arizona/) · [
-How to Register for the NASCLA Exam in Alabama: Step-by-Step
-
-December 7, 2026 10 min read
-
-## How to Register for the NASCLA Exam in Alabama: Step-by-Step Guide
-
-Getting ready to register for the NASCLA exam in Alabama? This process is essential for contractors and electrical professionals aiming to become licensed in the state. To start off, you need basic details like your full name, valid email, and ready payment for the $65 application fee. The exam you
-](https://passyournasclaexam.com/blog/how-to-register-nascla-exam-alabama/)
+](https://passyournasclaexam.com/blog/how-to-register-nascla-exam-arizona/)
 
 ---
 

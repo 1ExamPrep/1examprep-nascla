@@ -1,13 +1,13 @@
 ---
 title: Nationwide NASCLA Journeyman FAQ
 url: https://passyournasclaexam.com/faq/national/journeyman-electrician/
-updated: 2026-12-21
+updated: 2026-12-23
 site: Pass Your NASCLA Exam Prep
 description: 8 answers about the Nationwide journeyman electrician exam: open-book rules, reference books, licensing steps, the business and law exam and more.
 ---
 
 [Home](https://passyournasclaexam.com/) · [FAQ](https://passyournasclaexam.com/faq/) Nationwide Journeyman
-Updated December 21, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 # Nationwide Journeyman Electrician exam: frequently asked questions
 

@@ -1,13 +1,13 @@
 ---
 title: NASCLA Residential Electrical Online Exam Prep Course
 url: https://passyournasclaexam.com/national/residential-electrical-contractor/online-exam-prep-course/
-updated: 2026-12-21
+updated: 2026-12-23
 site: Pass Your NASCLA Exam Prep
 description: Prepare for the NASCLA Accredited Examination for Residential Electrical Contractors with Pass Your NASCLA Exam Prep and develop the electrical trade.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Nationwide](https://passyournasclaexam.com/national/) · [Residential Electrical Contractor](https://passyournasclaexam.com/national/residential-electrical-contractor/) Online Exam Prep Course
-Updated December 21, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 [Nationwide](https://passyournasclaexam.com/national/) · [Residential Electrical](https://passyournasclaexam.com/national/residential-electrical-contractor/)
 

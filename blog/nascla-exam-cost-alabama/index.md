@@ -1,13 +1,13 @@
 ---
 title: NASCLA Exam Cost in Alabama: Fees & Registration Details
 url: https://passyournasclaexam.com/blog/nascla-exam-cost-alabama/
-updated: 2026-12-21
+updated: 2026-12-23
 site: Pass Your NASCLA Exam Prep
 description: Discover NASCLA exam fees in Alabama including contractor, electrical, business and law exam costs and registration process tips.
 ---
 
 [Home](https://passyournasclaexam.com/) · [Blog](https://passyournasclaexam.com/blog/) Cost of NASCLA Exam in Alabama: Fees & Registration Info
-Updated December 21, 2026 · prices checked against the 1 Exam Prep store
+Updated December 23, 2026 · prices checked against the 1 Exam Prep store
 
 # Cost of NASCLA Exam in Alabama: Fees & Registration Info
 
@@ -208,6 +208,14 @@ Book packages, tabbed sets, rentals and online courses.
 ## Keep reading
 
 [
+Cost of NASCLA Exam in Arizona: Updated 2024 Fees & Details
+
+December 23, 2026 11 min read
+
+## Cost of NASCLA Exam in Arizona: Updated 2024 Fees & Details
+
+Preparing to take the NASCLA exam in Arizona means understanding a multi-step process with several fees involved. The core exam costs $106, payable to the testing service PSI, but this is just one cost in your licensing journey. Before you can schedule the exam, you must obtain pre-approval through
+](https://passyournasclaexam.com/blog/cost-of-nascla-exam-arizona-2024/) · [
 How to Register for the NASCLA Exam in Arizona: Step-by-Step
 
 December 10, 2026 9 min read
@@ -223,15 +231,7 @@ December 7, 2026 10 min read
 ## How to Register for the NASCLA Exam in Alabama: Step-by-Step Guide
 
 Getting ready to register for the NASCLA exam in Alabama? This process is essential for contractors and electrical professionals aiming to become licensed in the state. To start off, you need basic details like your full name, valid email, and ready payment for the $65 application fee. The exam you
-](https://passyournasclaexam.com/blog/how-to-register-nascla-exam-alabama/) · [
-How to Choose and Use NASCLA Study Materials to Pass Your Co
-
-December 4, 2026 10 min read
-
-## How to Choose and Use NASCLA Study Materials to Pass Your Contractor Exam
-
-Passing your NASCLA contractor or electrical exam starts with picking the right study materials. NASCLA exams allow open books, but only specific, approved references. That means using the official code books, business and law guides, and other materials your state authorizes. Many candidates find t
-](https://passyournasclaexam.com/blog/choose-use-nascla-study-materials/)
+](https://passyournasclaexam.com/blog/how-to-register-nascla-exam-alabama/)
 
 ---
 
